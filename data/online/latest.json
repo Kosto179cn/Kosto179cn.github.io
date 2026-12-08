@@ -1,32 +1,32 @@
 {
-  "ts": "2026-12-08T07:30:32Z",
-  "ts_local": "2026-12-08T15:30:32+08:00",
+  "ts": "2026-12-08T08:30:33Z",
+  "ts_local": "2026-12-08T16:30:33+08:00",
   "date": "2026-12-08",
-  "hour": 15,
+  "hour": 16,
   "timezone": "Asia/Shanghai",
   "serverNamespace": "CN",
   "serverVersion": "850",
   "total": {
-    "online": 504,
-    "inbattles": 268,
-    "my_4399_com": 93
+    "online": 499,
+    "inbattles": 296,
+    "my_4399_com": 97
   },
   "nodes": [
     {
       "id": "cn-main.c1",
       "host": "c1.3dtank.com",
       "status": "NORMAL",
-      "online": 245,
-      "inbattles": 124,
-      "my_4399_com": 42
+      "online": 281,
+      "inbattles": 174,
+      "my_4399_com": 48
     },
     {
       "id": "cn-main.c2",
       "host": "c2.3dtank.com",
       "status": "NORMAL",
-      "online": 259,
-      "inbattles": 144,
-      "my_4399_com": 51
+      "online": 218,
+      "inbattles": 122,
+      "my_4399_com": 49
     }
   ]
 }
