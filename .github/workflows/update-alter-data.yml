@@ -1,0 +1,88 @@
+name: Update Alter Data (CN Wiki)
+
+# 每天抓一次国服 wiki「装备改造」页，生成：
+#   data/alter-all.json   （全量原始记录）
+#   data/alter-data.json  （Kosto 脚本内置表格式）
+#   data/alter-all.csv    （表格导出）
+# 只有内容真的变了才 commit/push；alter-all.json 里的 fetched 时间戳不算变化。
+on:
+  # 配置自检：改动本文件时跑一次，确认抓取链路可用。
+  # 数据提交只改 data/alter-*，不匹配这里的 paths，不会自触发。
+  push:
+    paths:
+      - '.github/workflows/update-alter-data.yml'
+  schedule:
+    # 每天 UTC 19:17 = 北京时间 03:17，避开整点/半点的小时级任务
+    - cron: '17 19 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+# 和 update-pages-json / collect-online-stats 的 push 错开，避免并发写冲突
+concurrency:
+  group: kosto-alter-data
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Fetch alteration data from CN wiki
+        run: |
+          python scripts/parse_alterations_wiki.py
+
+      - name: Check for real changes (ignore fetched timestamp)
+        id: diff
+        run: |
+          python - <<'PY' >> "$GITHUB_OUTPUT"
+          import json, subprocess, sys
+          def load_committed():
+              raw = subprocess.run(['git', 'show', 'HEAD:data/alter-all.json'],
+                                   capture_output=True, text=True, check=True).stdout
+              return json.loads(raw)
+          try:
+              old = load_committed()
+              new = json.load(open('data/alter-all.json', encoding='utf-8'))
+              old.pop('fetched', None)
+              new.pop('fetched', None)
+              changed = (old != new)
+              print('changed=' + ('1' if changed else '0'))
+              print('records:', len(new.get('records', [])), file=sys.stderr)
+          except Exception as e:
+              print('no committed alter-all.json, treat as changed:', e, file=sys.stderr)
+              print('changed=1')
+          PY
+
+      - name: Build derived files
+        if: steps.diff.outputs.changed == '1'
+        run: |
+          python scripts/build_alter_derived.py
+
+      - name: Commit and push
+        if: steps.diff.outputs.changed == '1'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git pull --rebase --autostash origin "${GITHUB_REF_NAME}" || true
+          git add data/alter-all.json data/alter-data.json data/alter-all.csv
+          if [ -z "$(git status --porcelain data/alter-all.json data/alter-data.json data/alter-all.csv)" ]; then
+            echo "无实际变化，跳过提交"
+            exit 0
+          fi
+          git commit -m "chore(data): update CN wiki alteration data $(date -u +'%Y-%m-%d')"
+          git push
+
+      - name: No changes
+        if: steps.diff.outputs.changed != '1'
+        run: echo "国服 wiki 装备改造数据无变化，跳过。"

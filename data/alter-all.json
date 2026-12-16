@@ -1,25 +1,25 @@
 {
  "source": "https://wiki.3dtank.net/装备改造",
- "fetched": "2026-12-14 21:09:37",
+ "fetched": "2026-12-16 14:31:13",
  "turrets": {
-  "Template:底盘": 20,
-  "冰风暴": 14,
-  "极速炮": 18,
-  "海啸": 20,
-  "滑膛炮": 23,
-  "激光炮": 22,
   "火焰炮": 13,
-  "火箭炮": 21,
-  "火龙珠": 18,
-  "特斯拉": 18,
-  "电磁炮": 19,
+  "冰风暴": 14,
   "磁力炮": 15,
+  "特斯拉": 18,
+  "滑膛炮": 23,
   "离子炮": 17,
-  "蝎子": 19,
+  "火龙珠": 18,
+  "极速炮": 18,
   "轰天炮": 19,
-  "镭射炮": 18,
+  "火箭炮": 21,
   "雷暴炮": 22,
-  "马格南": 19
+  "海啸": 20,
+  "蝎子": 19,
+  "马格南": 19,
+  "激光炮": 22,
+  "电磁炮": 19,
+  "镭射炮": 18,
+  "底盘": 20
  },
  "records": [
   {
@@ -29,7 +29,7 @@
    "published": "2020.06.04",
    "image": "Alteration_firebird_adrenaline.png",
    "price": "245 000 水晶",
-   "container": "",
+   "container": "rare",
    "desc": "当坦克严重受损时提升炮塔伤害。\n高额伤害调制器的备用电池。仅在最极端的情况下（即坦克底盘严重受损时）才会启动。同时由两个电源为伤害调制器供电并不安全——可能会发生爆炸。显然，只有在严重受损时才允许激活的要求，是为了规避保修责任。",
    "pro": [
     "基础与暴击伤害：",
@@ -39,7 +39,7 @@
     "伤害加成仅在生命值满足以下条件时激活：≤35%",
     "受到状态效果 “冷冻”影响时效果失效"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/5/52/Alteration_firebird_adrenaline.png"
   },
   {
    "turret": "火焰炮",
@@ -48,7 +48,7 @@
    "published": "2016.12.23",
    "image": "Alteration_firebird_high_pressure_pump.png",
    "price": "245 000 水晶",
-   "container": "",
+   "container": "rare",
    "desc": "大幅提升对远距目标的伤害效果：喷射火柱触及范围更远，完全伤害距离增加。需要更精准的指向瞄准。",
    "pro": [
     "较弱伤害距离：+50%",
@@ -59,7 +59,7 @@
    "con": [
     "扇面角度：–75%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/a/af/Alteration_firebird_high_pressure_pump.png"
   },
   {
    "turret": "火焰炮",
@@ -68,7 +68,7 @@
    "published": "2016.09.22",
    "image": "Alteration_firebird_compact_fuel_tanks.png",
    "price": "245 000 水晶",
-   "container": "",
+   "container": "rare",
    "desc": "专为热爱“点一把火转身就跑”游击打法的玩家设计：通过加快燃剂消耗，换取目标加热升温速度的成倍飙升。",
    "pro": [
     "加热速度：+100%",
@@ -78,7 +78,7 @@
     "重新装填时间：+100%",
     "能量消耗：+50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/a/a3/Alteration_firebird_compact_fuel_tanks.png"
   },
   {
    "turret": "火焰炮",
@@ -87,7 +87,7 @@
    "published": "2018.10.31",
    "image": "Alteration_firebird_incendiary_mix.png",
    "price": "245 000 水晶",
-   "container": "",
+   "container": "rare",
    "desc": "铝热剂混合配方能够强行熔穿坦克装甲并造成巨额直接伤害，但不会使目标持续着火。加热状态效果被完全关闭。",
    "pro": [
     "伤害：+20%",
@@ -96,7 +96,7 @@
    "con": [
     "点燃着火效果：已关闭"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/f/fc/Alteration_firebird_incendiary_mix.png"
   },
   {
    "turret": "火焰炮",
@@ -105,17 +105,18 @@
    "published": "2022.03.18",
    "image": "Alteration_firebird_magnetic_mix.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "在燃料混合物中加入磁性反应剂。当达到暴击浓度时，反应剂会引发目标当前生效道具的全面瘫痪失效，在此期间暴击伤害和升温速度有所降低。",
    "pro": [
     "暴击伤害对敌方坦克施加状态效果 “电磁脉冲”",
-    "  持续时间：=1 秒"
+    "  持续时间：=1 秒",
+    "暴击率：+9% 最大和初始暴击率改变了 +10% — 从 5% 到 5.5%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +9% — 从 4.76% 到 5.21%。（i）"
    ],
    "con": [
     "暴击伤害：-50%",
     "加热速度：-70%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/b/bf/Alteration_firebird_magnetic_mix.png"
   },
   {
    "turret": "火焰炮",
@@ -124,17 +125,18 @@
    "published": "2022.02.11",
    "image": "Alteration_firebird_paralyzing_mix.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "在燃料混合物中加入致瘫反应剂。当达到暴击浓度时，反应剂会短暂瘫痪目标的所有系统，暴击伤害与加热速度有所降低。",
    "pro": [
     "暴击伤害对敌方坦克施加状态效果 “眩晕”",
-    "  持续时间：=0.4 秒"
+    "  持续时间：=0.4 秒",
+    "暴击率：+9% 最大和初始暴击率改变了 +10% — 从 5% 到 5.5%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +9% — 从 4.76% 到 5.21%。（i）"
    ],
    "con": [
     "暴击伤害：-50%",
     "加热速度：-70%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/f/f8/Alteration_firebird_paralyzing_mix.png"
   },
   {
    "turret": "火焰炮",
@@ -143,17 +145,18 @@
    "published": "2022.05.13",
    "image": "Alteration_firebird_penetration_mix.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "在燃料混合物中融合腐蚀性剧毒成分。承受暴击火焰冲击的坦克在短时间内将完全无法获得防御护甲庇护，暴击伤害与加热速度有所削减。",
    "pro": [
     "暴击伤害对敌方坦克施加状态效果 “穿甲”",
-    "  持续时间：=1.5 秒"
+    "  持续时间：=1.5 秒",
+    "暴击率：+9% 最大和初始暴击率改变了 +10% — 从 5% 到 5.5%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +9% — 从 4.76% 到 5.21%。（i）"
    ],
    "con": [
     "暴击伤害：-50%",
     "加热速度：-70%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/4/47/Alteration_firebird_penetration_mix.png"
   },
   {
    "turret": "火焰炮",
@@ -162,7 +165,7 @@
    "published": "2022.02.18",
    "image": "Alteration_firebird_jamming_mix.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "在燃料中添加带静电的干扰粉末。遭受暴击灼烧的坦克无法激活终极技能或使用无人机协助战斗，暴击伤害与加热速度有所降低。",
    "pro": [
     "暴击伤害对敌方坦克施加状态效果 “干扰器”",
@@ -172,7 +175,7 @@
     "暴击伤害：-50%",
     "加热速度：-70%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/6/69/Alteration_firebird_jamming_mix.png"
   },
   {
    "turret": "火焰炮",
@@ -191,9 +194,10 @@
     "  “干扰器”：=3 秒"
    ],
    "con": [
-    "暴击伤害：-90%"
+    "暴击伤害：-90%",
+    "暴击率：-24% 最大和初始暴击率改变了 -25% — 从 5% 到 3.75%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 -24% — 从 4.76% 到 3.61%。（i）"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/f/f6/Alteration_firebird_pulsar.png"
   },
   {
    "turret": "火焰炮",
@@ -202,7 +206,7 @@
    "published": "2025.06.04",
    "image": "Alteration_firebird_camper.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "当坦克受损极微时提升炮塔伤害。\n连接在主电源旁的高额伤害调制器备用电池，通过搭载人工智能元件的控制系统进行管理。该系统可以在确保系统完整性的前提下，安全地将炮塔伤害提升至超越标准调制器的水平。如果人工智能检测到底盘完整性受损，备用电池将被立即切断。当然，这一切都是为了避免产生保修纠纷。",
    "pro": [
     "基础伤害：+90% 伤害提升仅对基础伤害有效。（i）"
@@ -211,7 +215,7 @@
     "伤害加成在生命值满足以下条件时失效：≤50%",
     "受到状态效果 “冷冻”影响时效果失效"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/7/7f/Alteration_firebird_camper.png"
   },
   {
    "turret": "火焰炮",
@@ -220,13 +224,14 @@
    "published": "2024.06.07",
    "image": "Alteration_firebird_critical_mix.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "暴击伤害与暴击概率大幅提升。\n向常规燃料中混入高杀伤性的催化混合液。此混合物造成的喷射伤害远胜常规火焰。组装调试阶段工程师不慎配错了混比浓度，反而促成了暴击伤害以远超设计预期的超高频率疯狂爆发。",
    "pro": [
-    "暴击伤害：+50%"
+    "暴击伤害：+50%",
+    "暴击率：+320% 最大和初始暴击率改变了 +400% — 从 5% 到 25%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +320% — 从 4.76% 到 20%。（i）"
    ],
    "con": [],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/b/be/Alteration_firebird_critical_mix.png"
   },
   {
    "turret": "火焰炮",
@@ -243,7 +248,7 @@
     "回转加速度：+15%"
    ],
    "con": [],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/3/38/Alteration_firebird_excelsior.png"
   },
   {
    "turret": "火焰炮",
@@ -258,10 +263,11 @@
     "获得的声望分数：+40%",
     "伤害：+15%",
     "暴击伤害：+15%",
+    "暴击率：+28% 最大和初始暴击率改变了 +30% — 从 5% 到 6.5%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +28% — 从 4.76% 到 6.1%。（i）",
     "射程：+10%"
    ],
    "con": [],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/d/d2/Alteration_firebird_phoenix.png"
   },
   {
    "turret": "冰风暴",
@@ -270,7 +276,7 @@
    "published": "2020.06.04",
    "image": "Alteration_freeze_Adrenaline.png",
    "price": "245 000 水晶",
-   "container": "",
+   "container": "rare",
    "desc": "当坦克受到严重损坏时增加炮塔伤害。\n 伤害提升调制器的备用电池。仅在最极端的情况下，即坦克底盘严重受损时才会启动。使用两个电源为伤害调制器供电是不安全的——它可能会爆炸。显然，只有在严重受损时才激活的要求，是为了避免出现保修情况。",
    "pro": [
     "标准和暴击伤害：",
@@ -280,7 +286,7 @@
     "伤害加成仅在生命值：≤35% 时激活",
     "受到状态效果 “冷冻”影响时效果失效"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/c/cc/Alteration_freeze_Adrenaline.png"
   },
   {
    "turret": "冰风暴",
@@ -289,7 +295,7 @@
    "published": "2016.09.22",
    "image": "Alteration_freeze_High_pressure_pump.png",
    "price": "245 000 水晶",
-   "container": "",
+   "container": "rare",
    "desc": "提升对远距离目标的杀伤：氟利昂喷流射程更远，最大杀伤距离增加。需要更精准的瞄准。",
    "pro": [
     "微弱杀伤距离：+50%",
@@ -300,7 +306,7 @@
    "con": [
     "锥角：–75%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/f/fc/Alteration_freeze_High_pressure_pump.png"
   },
   {
    "turret": "冰风暴",
@@ -309,7 +315,7 @@
    "published": "2016.12.23",
    "image": "Alteration_freeze_Corrosive_mix.png",
    "price": "245 000 水晶",
-   "container": "",
+   "container": "rare",
    "desc": "将制冷剂替换为酸性混合物，可在几秒钟内腐蚀即使最坚固的装甲。冷冻效果已禁用。",
    "pro": [
     "每秒伤害：+10%",
@@ -318,7 +324,7 @@
    "con": [
     "冷冻效果：已禁用"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/e/e9/Alteration_freeze_Corrosive_mix.png"
   },
   {
    "turret": "冰风暴",
@@ -327,7 +333,7 @@
    "published": "2018.10.31",
    "image": "Alteration_freeze_Shock_freeze.png",
    "price": "245 000 水晶",
-   "container": "",
+   "container": "rare",
    "desc": "快速有效地将坦克变成静止的冰块。在炮塔内部空间有限的条件下，不得不移除部分战斗部件，导致伤害降低。",
    "pro": [
     "冷冻速度：+100%"
@@ -336,7 +342,7 @@
     "伤害：-10%",
     "暴击伤害：无"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/3/39/Alteration_freeze_Shock_freeze.png"
   },
   {
    "turret": "冰风暴",
@@ -345,17 +351,18 @@
    "published": "2022.01.21",
    "image": "Alteration_freeze_Magnetic_mix.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "在制冷剂中补充磁性试剂。在暴击浓度下，试剂会导致目标的已激活道具被禁用，同时暴击伤害和冷冻速度减半。",
    "pro": [
     "暴击伤害对敌方坦克施加状态效果 “电磁脉冲”",
-    "  持续时间：=1 秒"
+    "  持续时间：=1 秒",
+    "暴击率：+10% 最大和初始暴击率改变了 +10% — 从 3% 到 3.3%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +10% — 从 2.91% 到 3.19%。（i）"
    ],
    "con": [
     "暴击伤害：-50%",
     "冷冻速度：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/d/d3/Alteration_freeze_Magnetic_mix.png"
   },
   {
    "turret": "冰风暴",
@@ -364,17 +371,18 @@
    "published": "2022.03.04",
    "image": "Alteration_freeze_Paralyzing_mix.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "在制冷剂中补充麻痹试剂。在暴击浓度下，试剂会导致目标所有系统短暂瘫痪，同时暴击伤害和冷冻速度减半。",
    "pro": [
     "暴击伤害对敌方坦克施加状态效果 “眩晕”",
-    "  持续时间：=0.4 秒"
+    "  持续时间：=0.4 秒",
+    "暴击率：+10% 最大和初始暴击率改变了 +10% — 从 3% 到 3.3%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +10% — 从 2.91% 到 3.19%。（i）"
    ],
    "con": [
     "暴击伤害：-50%",
     "冷冻速度：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/e/ee/Alteration_freeze_Paralyzing_mix.png"
   },
   {
    "turret": "冰风暴",
@@ -383,17 +391,18 @@
    "published": "2020.10.29",
    "image": "Alteration_freeze_Toxic_mix.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "在制冷剂中补充有毒混合物。受到暴击混合物影响的坦克在短时间内无法使用护甲防御，同时暴击伤害和冷冻速度降低。",
    "pro": [
     "暴击伤害对敌方坦克施加状态效果 “穿甲”",
-    "  持续时间：=1.5 秒"
+    "  持续时间：=1.5 秒",
+    "暴击率：+10% 最大和初始暴击率改变了 +10% — 从 3% 到 3.3%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +10% — 从 2.91% 到 3.19%。（i）"
    ],
    "con": [
     "暴击伤害：-50%",
     "冷冻速度：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/f/fb/Alteration_freeze_Toxic_mix.png"
   },
   {
    "turret": "冰风暴",
@@ -402,7 +411,7 @@
    "published": "2021.12.24",
    "image": "Alteration_freeze_Jamming_mix.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "在制冷剂中补充静电混合物。受到此混合物影响的坦克无法激活终极技能或使用无人机。",
    "pro": [
     "暴击伤害对敌方坦克施加状态效果 “干扰器”",
@@ -412,7 +421,7 @@
     "暴击伤害：-50%",
     "冷冻速度：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/2/27/Alteration_freeze_Jamming_mix.png"
   },
   {
    "turret": "冰风暴",
@@ -431,9 +440,10 @@
     "  “干扰器”：=3 秒"
    ],
    "con": [
-    "暴击伤害：-90%"
+    "暴击伤害：-90%",
+    "暴击率：-29% 最大和初始暴击率改变了 -30% — 从 3% 到 2.1%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 -29% — 从 2.91% 到 2.06%。（i）"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/2/2c/Alteration_freeze_Pulsar.png"
   },
   {
    "turret": "冰风暴",
@@ -442,7 +452,7 @@
    "published": "2025.10.03",
    "image": "Alteration_freeze_Camper.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "当坦克受损最轻时增加炮塔伤害。\n伤害提升调制器的备用电池，通过带有 AI 元素的控制系统与主电源并联。该系统允许在超出伤害调制器标准能力的情况下安全提高炮塔伤害，但前提是保持系统完整性。如果人工智能怀疑坦克底盘失去了完整性，备用电池将被立即断开。当然，这是为了避免出现保修情况。",
    "pro": [
     "标准伤害：+90% 伤害提升仅对标准伤害生效。（i）"
@@ -451,7 +461,7 @@
     "当生命值：≤50% 时伤害加成失效",
     "受到状态效果 “冷冻”影响时效果失效"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/1/1a/Alteration_freeze_Camper.png"
   },
   {
    "turret": "冰风暴",
@@ -460,13 +470,15 @@
    "published": "2024.11.15",
    "image": "Alteration_freeze_Critical_mix.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "暴击伤害几率增加。冷冻力度降低。在冷冻混合物中补充了致命混合物。在组装装备改造时，工程师们弄错了混合物的比例，导致暴击伤害造成的频率远高于开发此改装时的计划。但也有负面影响：制冷剂的比例变小了。",
-   "pro": [],
+   "pro": [
+    "暴击率：+424% 最大和初始暴击率改变了 +500% — 从 3% 到 18%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +424% — 从 2.91% 到 15.25%。（i）"
+   ],
    "con": [
     "冷冻速度：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/b/b1/Alteration_freeze_Critical_mix.png"
   },
   {
    "turret": "冰风暴",
@@ -475,7 +487,7 @@
    "published": "2025.02.14",
    "image": "Alteration_freeze_Stable_mix.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "冷冻力度降低，但攻击射程和储气罐容量显著增加。\n此装备改造将你的武器转变为战术控制工具。通过削弱冷冻，它换来了增加的射程和燃料储备，使你能够在安全距离轻松牵制敌人。有了它，在较远距离上伤害仍能保持稳定，并显著提高你的战斗效率。",
    "pro": [
     "微弱杀伤距离：+50%",
@@ -486,7 +498,7 @@
     "装填时间：+50%",
     "冷冻速度：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/3/3b/Alteration_freeze_Stable_mix.png"
   },
   {
    "turret": "冰风暴",
@@ -503,7 +515,7 @@
     "回转加速度：+15%"
    ],
    "con": [],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/8/8d/Alteration_freeze_Excelsior.png"
   },
   {
    "turret": "冰风暴",
@@ -518,10 +530,11 @@
     "获得的声望分数：+40%",
     "伤害：+15%",
     "暴击伤害：+15%",
+    "暴击率：+29% 最大和初始暴击率改变了 +30% — 从 3% 到 3.9%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +29% — 从 2.91% 到 3.75%。（i）",
     "射程：+10%"
    ],
    "con": [],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/b/bb/Alteration_freeze_Phoenix.png"
   },
   {
    "turret": "磁力炮",
@@ -530,7 +543,7 @@
    "published": "2020.06.04",
    "image": "Alteration_isida_Adrenaline.png",
    "price": "245 000 水晶",
-   "container": "",
+   "container": "rare",
    "desc": "当坦克严重受损时提升炮塔伤害。\n高额伤害调制器的备用电池。仅在最极端的情况下（即坦克底盘严重受损时）才会启动。同时由两个电源为伤害调制器供电并不安全——可能会发生爆炸。显然，只有在严重受损时才允许激活的要求，是为了规避保修责任。",
    "pro": [
     "基础与暴击伤害：",
@@ -540,7 +553,7 @@
     "伤害加成仅在生命值满足以下条件时激活：≤35%",
     "受到状态效果 “冷冻”影响时效果失效"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/3/35/Alteration_isida_Adrenaline.png"
   },
   {
    "turret": "磁力炮",
@@ -549,7 +562,7 @@
    "published": "2016.09.22",
    "image": "Alteration_isida_Broadband_radiators.png",
    "price": "245 000 水晶",
-   "container": "",
+   "container": "rare",
    "desc": "射程变短但攻击扇面更宽的发射器，使近战瞄准变得极其轻松。",
    "pro": [
     "扇面角度：+125%"
@@ -557,7 +570,7 @@
    "con": [
     "杀伤距离：-30%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/e/e9/Alteration_isida_Broadband_radiators.png"
   },
   {
    "turret": "磁力炮",
@@ -566,7 +579,7 @@
    "published": "2016.12.23",
    "image": "Alteration_isida_Support_nanobots.png",
    "price": "245 000 水晶",
-   "container": "",
+   "container": "rare",
    "desc": "一部分破坏型纳米机器人被重新设置为修复模式。减少了用于维修盟友时的能量消耗，代价是降低了对敌人的伤害输出。\n装配此配件后，你将更少把时间耗费在能量装填上，而你的队友们也能减少在掩体后苦苦等待救援的时间。",
    "pro": [
     "治疗模式能量消耗：-50%"
@@ -574,7 +587,7 @@
    "con": [
     "每秒伤害：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/7/7f/Alteration_isida_Support_nanobots.png"
   },
   {
    "turret": "磁力炮",
@@ -583,13 +596,13 @@
    "published": "2018.10.31",
    "image": "Alteration_isida_Nanomass_reactor.png",
    "price": "245 000 水晶",
-   "container": "",
+   "container": "rare",
    "desc": "在攻击模式下消耗更多能量，但在消灭对手时能够立即为炮塔能量槽补充 50% 的能量。\n收到击杀目标的反馈信号后，反应器会迅速转化收集到的纳米质量，从而补充武器自身的部分能量储备。转化的运行机制增大了发射器的基础能耗。",
    "pro": [
     "消灭目标时能量恢复：+50%"
    ],
    "con": [],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/7/70/Alteration_isida_Nanomass_reactor.png"
   },
   {
    "turret": "磁力炮",
@@ -598,16 +611,17 @@
    "published": "2023.08.04",
    "image": "Alteration_isida_Magnetic_nanobots.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "暴击伤害会对敌方坦克施加短暂的“电磁脉冲”状态效果。一部分破坏型纳米机器人带有强磁性。这不会对治疗友方坦克产生任何负面影响，但会成为敌人的噩梦。纳米机器人渗入对手坦克内部机械后，将在数秒内阻断并禁用其所有的主动道具。",
    "pro": [
     "暴击伤害对敌方坦克施加状态效果 “电磁脉冲”",
-    "  持续时间：=1 秒"
+    "  持续时间：=1 秒",
+    "暴击率：+10% 最大和初始暴击率改变了 +10% — 从 3% 到 3.3%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +10% — 从 2.91% 到 3.19%。（i）"
    ],
    "con": [
     "暴击伤害：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/e/eb/Alteration_isida_Magnetic_nanobots.png"
   },
   {
    "turret": "磁力炮",
@@ -616,16 +630,17 @@
    "published": "2023.11.10",
    "image": "Alteration_isida_Stunning_nanobots.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "暴击伤害会对敌方坦克施加短暂的“眩晕”状态效果。一部分破坏型纳米机器人装载了超声波模块。这不影响对友军的修复支援，但能给对手迎头痛击。纳米机器人侵入敌方精密部件后，会令其车体完全瘫痪，短时间内无法开火、激活道具、释放终极技能或自毁。",
    "pro": [
     "暴击伤害对敌方坦克施加状态效果 “眩晕”",
-    "  持续时间：=0.4 秒"
+    "  持续时间：=0.4 秒",
+    "暴击率：+10% 最大和初始暴击率改变了 +10% — 从 3% 到 3.3%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +10% — 从 2.91% 到 3.19%。（i）"
    ],
    "con": [
     "暴击伤害：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/a/a4/Alteration_isida_Stunning_nanobots.png"
   },
   {
    "turret": "磁力炮",
@@ -634,16 +649,17 @@
    "published": "2023.12.01",
    "image": "Alteration_isida_Toxic_nanobots.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "暴击命中会使敌人受到“穿甲”状态效果影响。暴击伤害本身大幅降低。\n一部分破坏型纳米机器人携带有剧烈腐蚀性物质。它对盟军修复完全无害，但会让敌人措手不及。深入敌方机件后，纳米机器人会释放有毒酸性液体，在一段时间内完全失效目标身上装配的所有护甲增益。",
    "pro": [
     "暴击伤害对敌方坦克施加状态效果 “穿甲”",
-    "  持续时间：=1.5 秒"
+    "  持续时间：=1.5 秒",
+    "暴击率：+10% 最大和初始暴击率改变了 +10% — 从 3% 到 3.3%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +10% — 从 2.91% 到 3.19%。（i）"
    ],
    "con": [
     "暴击伤害：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/9/93/Alteration_isida_Toxic_nanobots.png"
   },
   {
    "turret": "磁力炮",
@@ -652,7 +668,7 @@
    "published": "2023.03.31",
    "image": "Alteration_isida_Jamming_nanobots.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "暴击伤害会使敌人受到“干扰器”状态效果影响。一部分破坏型纳米机器人加装了微型无线电干扰模组。在对友方车辆进行维修时不会产生负面效应，但对敌方坦克而言却是致命的灾难。纳米机器人潜入敌人内部后会释放强烈干扰波，封锁其施放终极技能的权限，并在一段时间内彻底剥夺无人机及其各项强化效果。",
    "pro": [
     "暴击伤害对敌方坦克施加状态效果 “干扰器”",
@@ -661,7 +677,7 @@
    "con": [
     "暴击伤害：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/8/86/Alteration_isida_Jamming_nanobots.png"
   },
   {
    "turret": "磁力炮",
@@ -680,9 +696,10 @@
     "  “干扰器”：=3 秒"
    ],
    "con": [
-    "暴击伤害：-90%"
+    "暴击伤害：-90%",
+    "暴击率：-29% 最大和初始暴击率改变了 -30% — 从 3% 到 2.1%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 -29% — 从 2.91% 到 2.06%。（i）"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/f/fc/Alteration_isida_Pulsar.png"
   },
   {
    "turret": "磁力炮",
@@ -691,7 +708,7 @@
    "published": "2025.09.26",
    "image": "Alteration_isida_Camper.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "当坦克受损极微时提升炮塔伤害。\n连接在主电源旁的高额伤害调制器备用电池，通过搭载人工智能元件的控制系统进行管理。该系统可以在确保系统完整性的前提下，安全地将炮塔伤害提升至超越标准调制器的水平。如果人工智能检测到底盘完整性受损，备用电池将被立即切断。当然，这一切都是为了避免产生保修纠纷。",
    "pro": [
     "基础伤害：+90% 伤害提升仅对基础伤害有效。（i）"
@@ -700,7 +717,7 @@
     "伤害加成在生命值满足以下条件时失效：≤50%",
     "受到状态效果 “冷冻”影响时效果失效"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/5/5a/Alteration_isida_Camper.png"
   },
   {
    "turret": "磁力炮",
@@ -709,7 +726,7 @@
    "published": "2021.04.30",
    "image": "Alteration_isida_Vampire_nanobots.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "在攻击敌人时能够反哺修复自身坦克。\n安装此装置后，你将无法再有效地为队友提供维修，但却能将掠夺来的装甲修复自身！虽然吸血转化率有限，但在残酷的近身厮杀中，比敌人多存活一秒就意味着彻底胜利。暴击伤害已被完全移除。切勿无端空耗能量。",
    "pro": [
     "所造成伤害的 35% 将转化为自身生命值恢复",
@@ -722,7 +739,7 @@
     "空转状态下的能量消耗：+200%",
     "攻击模式下的能量消耗：+300%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/a/a7/Alteration_isida_Vampire_nanobots.png"
   },
   {
    "turret": "磁力炮",
@@ -731,7 +748,7 @@
    "published": "2024.05.03",
    "image": "Alteration_isida_Sustainable_nanobots.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "在治疗友军时消耗更少能量，但在攻击时消耗大幅增加。射程有所延长，但水平与垂直瞄准角有所减小。\n更新后的纳米机器人固件大幅提升了对友方单位的战术支援效率。在治疗坦克时，优化的损管流程让能量消耗大幅降低。然而一旦投入攻击，能量消耗将急剧飙升。此外，这些微型机器人配备了独特的抗干扰技术，确保光束高度凝聚稳定，从而换取了更长射程与极高的定位精度。",
    "pro": [
     "射程：+60%",
@@ -743,7 +760,7 @@
     "空转状态下的能量消耗：+100%",
     "攻击模式下的能量消耗：+100%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/d/d3/Alteration_isida_Sustainable_nanobots.png"
   },
   {
    "turret": "磁力炮",
@@ -752,7 +769,7 @@
    "published": "2024.11.29",
    "image": "Alteration_isida_Shock_nanobots_injection.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "提高被你治疗的盟友的伤害输出。为盟友恢复生命值的速度变慢。\n\n维修模式升级为全面强化模式：被输送至友方坦克的纳米机器人在修复其装甲的同时，还会智能化干预并增强目标的火控系统，从而全方位提升友军造成的伤害。",
    "pro": [
     "治疗会给友方坦克施加 “额外伤害”效果 该效果提升友军 25% 的伤害与治疗量（i）",
@@ -763,7 +780,7 @@
     "暴击治疗量 (hp)：-95%",
     "该效果可通过状态效果 “冷冻”暂时禁用"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/8/88/Alteration_isida_Shock_nanobots_injection.png"
   },
   {
    "turret": "磁力炮",
@@ -780,7 +797,7 @@
     "炮塔回转速度与加速度：+15%"
    ],
    "con": [],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/0/08/Alteration_isida_Excelsior.png"
   },
   {
    "turret": "磁力炮",
@@ -795,10 +812,11 @@
     "获得的声望分数：+40%",
     "伤害：+15%",
     "暴击伤害：+15%",
+    "暴击率：+29% 最大和初始暴击率改变了 +30% — 从 3% 到 3.9%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +29% — 从 2.91% 到 3.75%。（i）",
     "射程：+10%"
    ],
    "con": [],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/7/7b/Alteration_isida_Phoenix.png"
   },
   {
    "turret": "特斯拉",
@@ -807,7 +825,7 @@
    "published": "2021.06.18",
    "image": "Alteration_tesla_Adrenaline.png",
    "price": "245 000 水晶",
-   "container": "",
+   "container": "rare",
    "desc": "当坦克受到严重损坏时增加炮塔伤害。\n 伤害提升调制器的备用电池。仅在最极端的情况下，即坦克底盘严重受损时才会启动。使用两个电源为伤害调制器供电是不安全的——它可能会爆炸。显然，只有在严重受损时才激活的要求，是为了避免出现保修情况。",
    "pro": [
     "标准和暴击伤害：",
@@ -817,7 +835,7 @@
     "伤害加成仅在生命值：≤35% 时激活",
     "受到状态效果 “冷冻”影响时效果失效"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/1/1b/Alteration_tesla_Adrenaline.png"
   },
   {
    "turret": "特斯拉",
@@ -826,7 +844,7 @@
    "published": "2021.08.06",
    "image": "Alteration_tesla_Minus_field.png",
    "price": "245 000 水晶",
-   "container": "",
+   "container": "rare",
    "desc": "有了这个装备改造，球状闪电获得了从火龙珠借来的额外负能量场。这不仅使炮塔在战斗中更加多面，而且使用更安全。意外射向墙壁不再对自己的坦克造成伤害，因为电球只会从墙壁弹开。",
    "pro": [
     "电球从墙壁跳弹",
@@ -834,7 +852,7 @@
     "  跳弹次数少于 10 次时无自伤"
    ],
    "con": [],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/f/fd/Alteration_tesla_Minus_field.png"
   },
   {
    "turret": "特斯拉",
@@ -843,14 +861,14 @@
    "published": "2021.08.06",
    "image": "Alteration_tesla_Accelerated_lightning.png",
    "price": "245 000 水晶",
-   "container": "",
+   "container": "rare",
    "desc": "专为喜欢快速突击的人设计的改装。该装备改造增加了电球的速度和最大射程。很难逃脱这种特斯拉的攻击。",
    "pro": [
     "电球速度：+100%",
     "电球飞行距离：+100%"
    ],
    "con": [],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/c/cd/Alteration_tesla_Accelerated_lightning.png"
   },
   {
    "turret": "特斯拉",
@@ -859,7 +877,7 @@
    "published": "2021.08.06",
    "image": "Alteration_tesla_Slowing_protocol.png",
    "price": "245 000 水晶",
-   "container": "",
+   "container": "rare",
    "desc": "球状闪电的速度和飞行距离降低。球状闪电的装填时间变长。\n这种改装适合顽强防守。它可以稳定球状闪电的电压并显著减慢其速度，从而更容易构建连锁闪电并瘫痪更多敌方坦克。但重要的是要知道，现在球状闪电的装填时间变长了。",
    "pro": [
     "电球速度：1 米/秒"
@@ -868,7 +886,7 @@
     "电球飞行距离：30 米",
     "球状闪电装填时间：+50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/2/24/Alteration_tesla_Slowing_protocol.png"
   },
   {
    "turret": "特斯拉",
@@ -877,20 +895,21 @@
    "published": "2021.09.16",
    "image": "Alteration_tesla_Exothermic_lightning.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "通过该装备改造，球状闪电获得了在触碰时点燃目标的能力，并且能从障碍物跳弹。暴击伤害也会造成着火。明智地使用该装备改造，以对敌人造成最大伤害。",
    "pro": [
     "球状闪电和暴击伤害在充分接触时对敌方坦克施加状态效果 “着火” 在 12 米半径内（i）",
     "  持续时间：",
     "    暴击伤害：=4 秒",
     "    球状闪电：=10 秒",
-    "最大跳弹次数：=10"
+    "最大跳弹次数：=10",
+    "暴击率：+8% 最大和初始暴击率改变了 +10% — 从 17% 到 18.7%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +8% — 从 14.53% 到 15.75%。（i）"
    ],
    "con": [
     "暴击伤害：-50%",
     "球状闪电加入闪电链半径：=1 米"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/0/08/Alteration_tesla_Exothermic_lightning.png"
   },
   {
    "turret": "特斯拉",
@@ -899,20 +918,21 @@
    "published": "2021.10.01",
    "image": "Alteration_tesla_Endothermic_lightning.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "如果闪电击中氟利昂罐会发生什么？——一个触碰即冰冻的冰球。暴击伤害也会施加冷冻效果。面对这样的特斯拉，对手会吓出一身冷汗，因为他们很难跑远。",
    "pro": [
     "球状闪电和暴击伤害在充分接触时对敌方坦克施加状态效果 “冷冻” 在 12 米半径内（i）",
     "  持续时间：",
     "    暴击伤害：=10 秒",
     "    球状闪电：=10 秒",
-    "最大跳弹次数：=10"
+    "最大跳弹次数：=10",
+    "暴击率：+8% 最大和初始暴击率改变了 +10% — 从 17% 到 18.7%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +8% — 从 14.53% 到 15.75%。（i）"
    ],
    "con": [
     "暴击伤害：-50%",
     "球状闪电加入闪电链半径：=1 米"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/5/5e/Alteration_tesla_Endothermic_lightning.png"
   },
   {
    "turret": "特斯拉",
@@ -921,20 +941,21 @@
    "published": "2021.11.04",
    "image": "Alteration_tesla_Superconducting_discharge.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "有了这个装备改造，电流放电变得非常强大，以至于坦克电子设备无法承受并关闭已激活道具。该效果对自己和友军不构成威胁：创新的瞄准系统阻止电球对“己方”产生影响。球状闪电和暴击伤害在充分接触时对敌方坦克施加状态效果“电磁脉冲”。",
    "pro": [
     "球状闪电和暴击伤害在充分接触时对敌方坦克施加状态效果 “电磁脉冲” 在 12 米半径内（i）",
     "  持续时间：",
     "    暴击伤害：=2 秒",
     "    球状闪电：=3 秒",
-    "最大跳弹次数：=10"
+    "最大跳弹次数：=10",
+    "暴击率：+8% 最大和初始暴击率改变了 +10% — 从 17% 到 18.7%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +8% — 从 14.53% 到 15.75%。（i）"
    ],
    "con": [
     "暴击伤害：-50%",
     "球状闪电加入闪电链半径：=1 米"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/e/ea/Alteration_tesla_Superconducting_discharge.png"
   },
   {
    "turret": "特斯拉",
@@ -943,20 +964,21 @@
    "published": "2021.10.15",
    "image": "Alteration_tesla_Stun_lightning.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "厌倦了对手从你身边逃跑？需要迅速制动敌人？此装备改造将对你有所帮助。球状闪电和暴击伤害在充分接触时对敌方坦克施加状态效果“眩晕”，敌人将不知所措，而你将抓住机会。",
    "pro": [
     "球状闪电和暴击伤害在充分接触时对敌方坦克施加状态效果 “眩晕” 在 12 米半径内（i）",
     "  持续时间：",
     "    暴击伤害：=1 秒",
     "    球状闪电：=1.5 秒",
-    "最大跳弹次数：=10"
+    "最大跳弹次数：=10",
+    "暴击率：+8% 最大和初始暴击率改变了 +10% — 从 17% 到 18.7%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +8% — 从 14.53% 到 15.75%。（i）"
    ],
    "con": [
     "暴击伤害：-50%",
     "球状闪电加入闪电链半径：=1 米"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/d/d2/Alteration_tesla_Stun_lightning.png"
   },
   {
    "turret": "特斯拉",
@@ -965,20 +987,21 @@
    "published": "2021.10.08",
    "image": "Alteration_tesla_Armor_piercing_discharge.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "使对手更容易受到后续攻击的改装。球状闪电和暴击伤害在充分接触时对敌方坦克施加状态效果“穿甲”。",
    "pro": [
     "球状闪电和暴击伤害在充分接触时对敌方坦克施加状态效果 “穿甲” 在 12 米半径内（i）",
     "  持续时间：",
     "    暴击伤害：=5 秒",
     "    球状闪电：=9 秒",
-    "最大跳弹次数：=10"
+    "最大跳弹次数：=10",
+    "暴击率：+8% 最大和初始暴击率改变了 +10% — 从 17% 到 18.7%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +8% — 从 14.53% 到 15.75%。（i）"
    ],
    "con": [
     "暴击伤害：-50%",
     "球状闪电加入闪电链半径：=1 米"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/6/6d/Alteration_tesla_Armor_piercing_discharge.png"
   },
   {
    "turret": "特斯拉",
@@ -987,7 +1010,7 @@
    "published": "2021.10.22",
    "image": "Alteration_tesla_Jammer_discharge.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "在此改装中，任何伤害都会对敌方坦克施加状态效果“干扰器”。这将瞬间打破那些决定使用其终极能力和无人机的对手的计划。",
    "pro": [
     "任何伤害在充分接触时对敌方坦克施加状态效果 “干扰器” 在 12 米半径内（i）",
@@ -997,7 +1020,7 @@
    "con": [
     "暴击伤害：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/e/ef/Alteration_tesla_Jammer_discharge.png"
   },
   {
    "turret": "特斯拉",
@@ -1017,9 +1040,10 @@
    ],
    "con": [
     "暴击伤害：-90%",
+    "暴击率：-27% 最大和初始暴击率改变了 -30% — 从 17% 到 11.9%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 -27% — 从 14.53% 到 10.63%。（i）",
     "球状闪电加入闪电链半径：=1 米"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/f/fc/Alteration_tesla_Pulsar.png"
   },
   {
    "turret": "特斯拉",
@@ -1028,7 +1052,7 @@
    "published": "2025.09.26",
    "image": "Alteration_tesla_Camper.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "当坦克受损最轻时增加炮塔伤害。\n伤害提升调制器的备用电池，通过带有 AI 元素的控制系统与主电源并联。该系统允许在超出伤害调制器标准能力的情况下安全提高炮塔伤害，但前提是保持系统完整性。如果人工智能怀疑坦克底盘失去了完整性，备用电池将被立即断开。当然，这是为了避免出现保修情况。",
    "pro": [
     "标准伤害：+90% 伤害提升仅对标准伤害生效。（i）"
@@ -1037,7 +1061,7 @@
     "当生命值：≤50% 时伤害加成失效",
     "受到状态效果 “冷冻”影响时效果失效"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/8/86/Alteration_tesla_Camper.png"
   },
   {
    "turret": "特斯拉",
@@ -1046,7 +1070,7 @@
    "published": "2021.08.06",
    "image": "Alteration_tesla_Electric_gun.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "球状闪电飞行速度极快且射程极远，造成巨大伤害。发射电球前的预热时间变长许多。\n该装备改造赋予了特斯拉其他炮塔所无法比拟的出色通用性。如同从弹弓中射出的球状闪电，可以轻松追上逃跑的敌人，并以其更高的伤害给敌人带来诸多麻烦。然而，电球的速度太快，以至于构建连锁闪电几乎变得不可能。",
    "pro": [
     "电球速度：75 米/秒",
@@ -1057,7 +1081,7 @@
    "con": [
     "电球预热时间：+200%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/a/ad/Alteration_tesla_Electric_gun.png"
   },
   {
    "turret": "特斯拉",
@@ -1066,7 +1090,7 @@
    "published": "2025.03.14",
    "image": "Alteration_tesla_Shock_therapy.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "闪电打击频率显著提高，但伤害降低，杀伤距离极短，且无法构建连锁闪电。\n用于单独对付单个目标的“特斯拉”版本。敌人处于杀伤范围内几乎没有生还机会。只需尽可能贴近目标——几乎拥抱敌方坦克，提供高质量的休克疗法。",
    "pro": [
     "连锁闪电装填时间：-75%",
@@ -1080,7 +1104,7 @@
     "坦克加入闪电链半径：1 米",
     "球状闪电加入闪电链半径：1 米"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/2/26/Alteration_tesla_Shock_therapy.png"
   },
   {
    "turret": "特斯拉",
@@ -1089,7 +1113,7 @@
    "published": "2026.03.13",
    "image": "Alteration_tesla_Increased_voltage.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "连锁闪电对链中目标的标准伤害不降低。\n\n将特斯拉线圈的输出电压提高到远超安全值的程度，从根本上改变了连锁闪电的效率水平。在标准条件下，只有罕见的暴击伤害才能在连锁闪电中提供稳定的击穿。有了新的高压线圈，随着链中目标数量增加而导致的伤害衰减效应在连锁闪电的每次打击中几乎完全消失。\n\n这是仅次于 N2 炸弹的第二有效的迫使敌方坦克分散的方法。",
    "pro": [
     "每个额外目标附加伤害：+100%"
@@ -1098,7 +1122,7 @@
     "连锁闪电伤害：=0",
     "球状闪电伤害：-22.5%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/c/c2/Alteration_tesla_Increased_voltage.png"
   },
   {
    "turret": "特斯拉",
@@ -1123,7 +1147,7 @@
     "敌方加入连锁半径：-90%",
     "球状闪电连入闪电链半径: -90%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/0/00/Alteration_tesla_Hadouken.png"
   },
   {
    "turret": "特斯拉",
@@ -1140,7 +1164,7 @@
     "回转加速度：+15%"
    ],
    "con": [],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/d/d2/Alteration_tesla_Excelsior.png"
   },
   {
    "turret": "特斯拉",
@@ -1155,12 +1179,13 @@
     "获得的声望分数：+40%",
     "伤害：+15%",
     "暴击伤害：+15%",
+    "暴击率：+25% 最大和初始暴击率改变了 +30% — 从 17% 到 22.1%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +25% — 从 14.53% 到 18.1%。（i）",
     "电球预热时间：-10%",
     "自动瞄准俯仰角：+15%",
     "射程：+10%"
    ],
    "con": [],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/1/1b/Alteration_tesla_Phoenix.png"
   },
   {
    "turret": "滑膛炮",
@@ -1169,7 +1194,7 @@
    "published": "2020.06.04",
    "image": "Alteration_hammer_Adrenaline.png",
    "price": "245 000 水晶",
-   "container": "",
+   "container": "rare",
    "desc": "当坦克严重受损时提升炮塔伤害。\n高额伤害调制器的备用电池。仅在最极端的情况下（即坦克底盘严重受损时）才会启动。同时由两个电源为伤害调制器供电并不安全——可能会发生爆炸。显然，只有在严重受损时才允许激活的要求，是为了规避保修责任。",
    "pro": [
     "基础与暴击伤害：",
@@ -1179,7 +1204,7 @@
     "伤害加成仅在生命值满足以下条件时激活：≤35%",
     "受到状态效果 “冷冻”影响时效果失效"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/a/a7/Alteration_hammer_Adrenaline.png"
   },
   {
    "turret": "滑膛炮",
@@ -1188,7 +1213,7 @@
    "published": "2016.09.22",
    "image": "Alteration_hammer_Slugger.png",
    "price": "245 000 水晶",
-   "container": "",
+   "container": "rare",
    "desc": "有效杀伤距离提升，但击退冲击力和弹丸散布角减小。\n更密集的弹丸弹道能够更好地重创中远距离的目标，但冲击力有所减弱。敌人拉开距离企图逃跑的伎俩将不再奏效。",
    "pro": [
     "极限杀伤距离：+50%",
@@ -1199,7 +1224,7 @@
    "con": [
     "冲击力：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/f/f1/Alteration_hammer_Slugger.png"
   },
   {
    "turret": "滑膛炮",
@@ -1208,7 +1233,7 @@
    "published": "2016.12.23",
    "image": "Alteration_hammer_High_capacity_ammo_clip.png",
    "price": "245 000 水晶",
-   "container": "",
+   "container": "rare",
    "desc": "特别定制的 5 发不可拆卸弹匣，专为重装突击坦克部队打造。",
    "pro": [
     "弹匣容弹量：=5"
@@ -1216,7 +1241,7 @@
    "con": [
     "弹匣重新装填时间：+20%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/c/ce/Alteration_hammer_High_capacity_ammo_clip.png"
   },
   {
    "turret": "滑膛炮",
@@ -1225,7 +1250,7 @@
    "published": "2018.10.31",
    "image": "Alteration_hammer_Duplet.png",
    "price": "245 000 水晶",
-   "container": "",
+   "container": "rare",
    "desc": "弹匣内仅有两发弹药。两发之间的射击间隔大幅缩短，但整个弹匣的装填时间变长。单颗弹丸的冲击力降低。\n炮塔内部机械结构被改良成了经典双管霰弹猎枪的击发装置。这使得两发弹药能够以几无间隔的速度连环出膛，但整组弹药的装填时间会略有变长，冲击力也相应削弱。极为适合瞬杀脆弱的残血敌人。",
    "pro": [
     "两发之间的射击间隔：-80%"
@@ -1235,7 +1260,7 @@
     "弹匣容弹量：=2",
     "单颗弹丸冲击力：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/d/d2/Alteration_hammer_Duplet.png"
   },
   {
    "turret": "滑膛炮",
@@ -1244,16 +1269,17 @@
    "published": "2018.10.31",
    "image": "Alteration_hammer_Dragon_breath.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "被赋予“龙息”霸气的特制霰弹，在暴击命中时能彻底引燃敌方战车。面对这种烈焰，敌人除了灭火器别无选择！",
    "pro": [
     "暴击命中对敌方坦克施加状态效果 “着火” 对所有被弹丸散弹波及的坦克均生效。（i）",
-    "  持续时间：=4 秒"
+    "  持续时间：=4 秒",
+    "暴击率：+8% 最大和初始暴击率改变了 +10% — 从 17% 到 18.7%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +8% — 从 14.53% 到 15.75%。（i）"
    ],
    "con": [
     "暴击伤害：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/c/c6/Alteration_hammer_Dragon_breath.png"
   },
   {
    "turret": "滑膛炮",
@@ -1262,16 +1288,17 @@
    "published": "2021.07.30",
    "image": "Alteration_hammer_Wyvern_breath.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "“飞龙之息”霰弹是“龙息”弹药的寒冰升级版。暴击命中时，它不再点燃敌人，而是将敌方战车严严实实地冻结在原地。",
    "pro": [
     "暴击命中对敌方坦克施加状态效果 “冷冻” 对所有被弹丸散弹波及的坦克均生效。（i）",
-    "  持续时间：=10 秒"
+    "  持续时间：=10 秒",
+    "暴击率：+8% 最大和初始暴击率改变了 +10% — 从 17% 到 18.7%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +8% — 从 14.53% 到 15.75%。（i）"
    ],
    "con": [
     "暴击伤害：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/6/6f/Alteration_hammer_Wyvern_breath.png"
   },
   {
    "turret": "滑膛炮",
@@ -1280,16 +1307,17 @@
    "published": "2021.07.16",
    "image": "Alteration_hammer_Magnetic_buckshot.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "被磁化颗粒命中的目标将被阻断并禁用当前的主动道具。该磁化效果由暴击射击触发。",
    "pro": [
     "暴击命中对敌方坦克施加状态效果 “电磁脉冲” 对所有被弹丸散弹波及的坦克均生效。（i）",
-    "  持续时间：=1 秒"
+    "  持续时间：=1 秒",
+    "暴击率：+8% 最大和初始暴击率改变了 +10% — 从 17% 到 18.7%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +8% — 从 14.53% 到 15.75%。（i）"
    ],
    "con": [
     "暴击伤害：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/c/c0/Alteration_hammer_Magnetic_buckshot.png"
   },
   {
    "turret": "滑膛炮",
@@ -1298,16 +1326,17 @@
    "published": "2021.08.27",
    "image": "Alteration_hammer_Stunning_buckshot.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "克制高速机动坦克的完美防守利器。产生暴击命中时，所有被散弹颗粒波及的目标都将被定身瘫痪。",
    "pro": [
     "暴击命中对敌方坦克施加状态效果 “眩晕” 对所有被弹丸散弹波及的坦克均生效。（i）",
-    "  持续时间：=0.8 秒"
+    "  持续时间：=0.8 秒",
+    "暴击率：+8% 最大和初始暴击率改变了 +10% — 从 17% 到 18.7%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +8% — 从 14.53% 到 15.75%。（i）"
    ],
    "con": [
     "暴击伤害：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/1/15/Alteration_hammer_Stunning_buckshot.png"
   },
   {
    "turret": "滑膛炮",
@@ -1316,16 +1345,17 @@
    "published": "2020.10.29",
    "image": "Alteration_hammer_Armor_piercing_shot.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "完美的送终大礼。暴击命中时，该弹药能够撕裂粉碎所有被散弹命中的敌方装甲，令目标处于毫无防护的脆弱境地。",
    "pro": [
     "暴击命中对敌方坦克施加状态效果 “穿甲” 对所有被弹丸散弹波及的坦克均生效。（i）",
-    "  持续时间：=3 秒"
+    "  持续时间：=3 秒",
+    "暴击率：+8% 最大和初始暴击率改变了 +10% — 从 17% 到 18.7%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +8% — 从 14.53% 到 15.75%。（i）"
    ],
    "con": [
     "暴击伤害：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/e/e2/Alteration_hammer_Armor_piercing_shot.png"
   },
   {
    "turret": "滑膛炮",
@@ -1334,7 +1364,7 @@
    "published": "2021.08.16",
    "image": "Alteration_hammer_Jamming_shot.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "弹匣中的每发弹药均涂覆有特制涂层，命中即可在短时间内严重干扰敌人的终极技能与无人机调控系统。",
    "pro": [
     "弹匣内每发弹药命中均对敌方坦克施加状态效果 “干扰器” 对所有被弹丸散弹波及的坦克均生效。（i）",
@@ -1343,7 +1373,7 @@
    "con": [
     "暴击伤害：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/7/79/Alteration_hammer_Jamming_shot.png"
   },
   {
    "turret": "滑膛炮",
@@ -1362,9 +1392,10 @@
     "  “干扰器”：=3 秒"
    ],
    "con": [
-    "暴击伤害：-90%"
+    "暴击伤害：-90%",
+    "暴击率：-10% 最大和初始暴击率改变了 -12% — 从 17% 到 14.96%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 -10% — 从 14.53% 到 13.01%。（i）"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/3/3b/Alteration_hammer_Pulsar.png"
   },
   {
    "turret": "滑膛炮",
@@ -1373,7 +1404,7 @@
    "published": "2025.04.18",
    "image": "Alteration_hammer_Camper.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "当坦克受损极微时提升炮塔伤害。\n连接在主电源旁的高额伤害调制器备用电池，通过搭载人工智能元件的控制系统进行管理。该系统可以在确保系统完整性的前提下，安全地将炮塔伤害提升至超越标准调制器的水平。如果人工智能检测到底盘完整性受损，备用电池将被立即切断。当然，这一切都是为了避免产生保修纠纷。",
    "pro": [
     "基础伤害：+90% 伤害提升仅对基础伤害有效。（i）"
@@ -1382,7 +1413,7 @@
     "伤害加成在生命值满足以下条件时失效：≤50%",
     "受到状态效果 “冷冻”影响时效果失效"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/e/e3/Alteration_hammer_Camper.png"
   },
   {
    "turret": "滑膛炮",
@@ -1391,7 +1422,7 @@
    "published": "2018.10.31",
    "image": "Alteration_hammer_Adaptive_reload.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "击毁敌人会立即填满整个弹匣。弹匣内开火间隔更短。但如果未能击杀敌人，弹匣装填时间会变长。\n成功消灭对手即可瞬间重置整个弹匣的弹药储备，同时大幅压缩了每发子弹之间的出膛间隔。如果运气与手感俱佳，你将能像流水线装配一样疯狂收割人头；然而一旦打空未能造成击杀，你将不得不忍受漫长的换弹真空期。",
    "pro": [
     "消灭敌人立即装满弹匣",
@@ -1401,7 +1432,7 @@
    "con": [
     "弹匣重新装填时间：+20%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/e/e2/Alteration_hammer_Adaptive_reload.png"
   },
   {
    "turret": "滑膛炮",
@@ -1410,7 +1441,7 @@
    "published": "2021.04.09",
    "image": "Alteration_hammer_Blunderbuss.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "基础和暴击伤害均得到提高。由于增加了单发炮弹中的钢珠颗粒数量，暴击率和喷射角度有所上升。\n弹匣中虽然只装填了一发独苗，但这一发的威力无与伦比！无论是基础伤害还是暴击杀伤都呈断崖式暴涨。弹丸散布角有所拓宽，但如果射击得当，仅仅一发就足以将数辆聚拢的敌方坦克当场掀飞。",
    "pro": [
     "伤害：+80%",
@@ -1423,7 +1454,7 @@
     "弹匣容弹量：=1",
     "水平散布角：+100%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/a/a5/Alteration_hammer_Blunderbuss.png"
   },
   {
    "turret": "滑膛炮",
@@ -1432,7 +1463,7 @@
    "published": "2023.02.24",
    "image": "Alteration_hammer_Assault_magazine.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "为大胆激进的近身突击行动专门定制的滑膛炮版本：射速极高，犹如全自动步枪。在火花四溅的激烈近战中快速装填至关重要，因此为了最大化保障这一作战效能，暴击伤害与冲击力进行了适度调低。",
    "pro": [
     "两发之间的射击间隔：-75%",
@@ -1440,10 +1471,11 @@
     "后坐力：-80%"
    ],
    "con": [
+    "暴击率：-46% 最大和初始暴击率改变了 -50% — 从 17% 到 8.5%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 -46% — 从 14.53% 到 7.83%。（i）",
     "冲击力：-80%",
     "单发弹丸数量：=10"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/e/ec/Alteration_hammer_Assault_magazine.png"
   },
   {
    "turret": "滑膛炮",
@@ -1452,7 +1484,7 @@
    "published": "2023.02.24",
    "image": "Alteration_hammer_Large_caliber_buckshot.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "常规与暴击伤害显著提高。重新装填周期延长。\n弹匣中的每发重型弹药都能对敌人造成惊人的重创。然而为了吸收并释放开火时产生的庞大能量，每次重新装弹都需要耗费更长的时间。",
    "pro": [
     "伤害：+70%",
@@ -1462,7 +1494,7 @@
    "con": [
     "两发之间的射击间隔：+80%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/4/45/Alteration_hammer_Large_caliber_buckshot.png"
   },
   {
    "turret": "滑膛炮",
@@ -1471,7 +1503,7 @@
    "published": "2023.08.11",
    "image": "Alteration_hammer_Heavy_slugger.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "最小与最大杀伤距离明显增加。炮弹的水平散布收拢变窄。炮塔回转速度和单发冲击力有所降低。\n滑膛炮加装了独创的绝密配件，大幅拓宽了有效杀伤距离并极大收紧了命中落点范围。不过由于这些重型机械部件的分量，炮塔重量骤增，旋转速度明显下降。",
    "pro": [
     "水平散布角：-75%",
@@ -1485,7 +1517,7 @@
     "回转速度：-35%",
     "回转加速度：-35%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/4/48/Alteration_hammer_Heavy_slugger.png"
   },
   {
    "turret": "滑膛炮",
@@ -1494,7 +1526,7 @@
    "published": "2023.10.13",
    "image": "Alteration_hammer_Hunter_duplet.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "弹匣内提供两发极速射击，最大射程扩大。水平弹道散布与冲击力减小，但弹匣换弹时间延长。\n特别调校的改装双发版：你依旧拥有两发瞬息而出的精准致命打击，其后紧接着一段相对从容的换弹间隔。得益于未被锯短的加长精密炮管，其攻击距离比原版获得了质的飞跃。手握这样的双管猎枪，随时可以从容狩猎。发现猎物？果断扣下扳机吧！",
    "pro": [
     "水平散布角：-50%",
@@ -1507,7 +1539,7 @@
     "弹匣重新装填时间：+15%",
     "冲击力：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/e/e2/Alteration_hammer_Hunter_duplet.png"
   },
   {
    "turret": "滑膛炮",
@@ -1516,7 +1548,7 @@
    "published": "2024.10.18",
    "image": "Alteration_hammer_Revolver.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "弹匣拥有六发超高容弹量。每打出第三发子弹必定造成暴击伤害。弹匣重装时间变长，但击发间隔有所收短。\n化身为荒野西部的牛仔，尽情展现你的战术风格与生存本领！转动左轮枪的转轮弹巢，让敌人胆寒于你接踵而至的致命暴击，将他们悉数送回重生点！",
    "pro": [
     "弹匣容弹量：=6",
@@ -1529,7 +1561,7 @@
     "初始暴击率：= -100%",
     "最小暴击率：= -100%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/3/3b/Alteration_hammer_Revolver.png"
   },
   {
    "turret": "滑膛炮",
@@ -1538,7 +1570,7 @@
    "published": "2025.06.06",
    "image": "Alteration_hammer_Boxer.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "弹匣仅有一发炮弹，但冲击力极大提升。\n\n装备此装置后的每一次开火，都犹如重拳狠狠轰在敌方装甲上。“拳师”能够震翻并旋转敌方车体，从而大幅打乱敌人的还击节奏。",
    "pro": [
     "弹匣重新装填时间：-56%",
@@ -1549,7 +1581,7 @@
     "弹匣容弹量：=1",
     "后坐力：+10%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/b/ba/Alteration_hammer_Boxer.png"
   },
   {
    "turret": "滑膛炮",
@@ -1558,7 +1590,7 @@
    "published": "2026.04.17",
    "image": "Alteration_hammer_Needler.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "将炮塔从近战霰弹枪彻底改造为拥有有限弹鼓但超远射程的长钉发射器，换弹时间较长。\n对滑膛炮战斗方式和弹药类型的颠覆性彻底重构。原本的破片霰弹被高穿透力的次口径穿甲针取代。这些长针拥有惊人的射程和百步穿杨的精度，其小巧的体积允许弹匣容纳更多弹药并缩短单发连射间隔。不过与原版一样，只有打空整个弹匣后才能重新装填。\n鉴于总载弹量和装弹时间限制，建议使用短点射开火，避免在已经报废的敌人残骸上浪费过多的长钉弹药。",
    "pro": [
     "弹匣容弹量：=12",
@@ -1577,7 +1609,7 @@
     "弹匣重新装填时间：+220%",
     "冲击力：-90%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/7/7a/Alteration_hammer_Needler.png"
   },
   {
    "turret": "滑膛炮",
@@ -1594,7 +1626,7 @@
     "回转加速度：+15%"
    ],
    "con": [],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/5/5e/Alteration_hammer_Excelsior.png"
   },
   {
    "turret": "滑膛炮",
@@ -1609,11 +1641,12 @@
     "获得的声望分数：+40%",
     "伤害：+15%",
     "暴击伤害：+15%",
+    "暴击率：+25% 最大和初始暴击率改变了 +30% — 从 17% 到 22.1%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +25% — 从 14.53% 到 18.1%。（i）",
     "两发之间的射击间隔：-10%",
     "自动瞄准仰角和俯角：+15%"
    ],
    "con": [],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/9/90/Alteration_hammer_Phoenix.png"
   },
   {
    "turret": "离子炮",
@@ -1622,7 +1655,7 @@
    "published": "2020.06.04",
    "image": "Alteration_twins_Adrenaline.png",
    "price": "245 000 水晶",
-   "container": "",
+   "container": "rare",
    "desc": "当坦克受到严重损坏时增加炮塔伤害。\n 伤害提升调制器的备用电池。仅在最极端的情况下，即坦克底盘严重受损时才会启动。使用两个电源为伤害调制器供电是不安全的——它可能会爆炸。显然，只有在严重受损时才激活的要求，是为了避免出现保修情况。",
    "pro": [
     "标准和暴击伤害：",
@@ -1632,7 +1665,7 @@
     "伤害加成仅在生命值：≤25% 时激活",
     "受到状态效果 “冷冻”影响时效果失效"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/d/d8/Alteration_twins_Adrenaline.png"
   },
   {
    "turret": "离子炮",
@@ -1641,7 +1674,7 @@
    "published": "2017.02.10",
    "image": "Alteration_twins_Stabilized_plasma.png",
    "price": "245 000 水晶",
-   "container": "",
+   "container": "rare",
    "desc": "由稳定等离子体构成的电荷能更好地保持其形状，击中坦克或障碍物时不会破裂。此类电荷无法造成溅射伤害和自伤。",
    "pro": [
     "自伤：无",
@@ -1651,7 +1684,7 @@
    "con": [
     "溅射伤害：无"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/4/44/Alteration_twins_Stabilized_plasma.png"
   },
   {
    "turret": "离子炮",
@@ -1660,7 +1693,7 @@
    "published": "2016.09.22",
    "image": "Alteration_twins_Plasma_accelerators.png",
    "price": "245 000 水晶",
-   "container": "",
+   "container": "rare",
    "desc": "杀伤范围、炮弹加速和装填时间均增加。\n更改等离子加速器的设置可以在战斗中与敌人保持更安全的距离。炮弹加速更快、飞行更远，但射速降低。",
    "pro": [
     "炮弹初速：+100%",
@@ -1671,7 +1704,7 @@
    "con": [
     "装填时间：+20%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/9/97/Alteration_twins_Plasma_accelerators.png"
   },
   {
    "turret": "离子炮",
@@ -1680,7 +1713,7 @@
    "published": "2018.10.31",
    "image": "Alteration_twins_Heavy_plasmagun.png",
    "price": "245 000 水晶",
-   "container": "",
+   "container": "rare",
    "desc": "伤害和暴击伤害增加。炮弹速度和杀伤范围降低。\n著名 BFG 风格的炮塔改装。发射巨大、强大的等离子球，这会对速度和最大杀伤距离产生负面影响，但作为交换，它们能造成更多伤害。提防溅射带来的自伤！",
    "pro": [
     "伤害：+35%",
@@ -1692,7 +1725,7 @@
     "中度杀伤距离：-45%",
     "敌人指示距离：-45%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/4/42/Alteration_twins_Heavy_plasmagun.png"
   },
   {
    "turret": "离子炮",
@@ -1701,16 +1734,17 @@
    "published": "2021.12.03",
    "image": "Alteration_twins_Incineration_plasma.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "降低等离子体温度导致其在命中时来不及起爆。等离子体残留物可以点燃目标，但暴击伤害降低。",
    "pro": [
     "暴击命中对敌方坦克施加状态效果 “着火”",
-    "  持续时间：=4 秒"
+    "  持续时间：=4 秒",
+    "暴击率：+9% 最大和初始暴击率改变了 +10% — 从 5% 到 5.5%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +9% — 从 4.76% 到 5.21%。（i）"
    ],
    "con": [
     "暴击伤害：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/5/55/Alteration_twins_Incineration_plasma.png"
   },
   {
    "turret": "离子炮",
@@ -1719,16 +1753,17 @@
    "published": "2021.12.10",
    "image": "Alteration_twins_Cryotron.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "炮塔发射冷冻胶囊代替普通等离子电荷。起爆时的极低温度不仅能造成伤害，有时还能冻结目标，但暴击伤害降低。",
    "pro": [
     "暴击命中对敌方坦克施加状态效果 “冷冻”",
-    "  持续时间：=10 秒"
+    "  持续时间：=10 秒",
+    "暴击率：+9% 最大和初始暴击率改变了 +10% — 从 5% 到 5.5%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +9% — 从 4.76% 到 5.21%。（i）"
    ],
    "con": [
     "暴击伤害：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/c/c2/Alteration_twins_Cryotron.png"
   },
   {
    "turret": "离子炮",
@@ -1737,16 +1772,17 @@
    "published": "2021.12.24",
    "image": "Alteration_twins_Magnetron.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "使用涡流等离子体使得能够“吹散”敌人的道具效果，但暴击伤害降低。",
    "pro": [
     "暴击命中对敌方坦克施加状态效果 “电磁脉冲”",
-    "  持续时间：=1 秒"
+    "  持续时间：=1 秒",
+    "暴击率：+9% 最大和初始暴击率改变了 +10% — 从 5% 到 5.5%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +9% — 从 4.76% 到 5.21%。（i）"
    ],
    "con": [
     "暴击伤害：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/1/17/Alteration_twins_Magnetron.png"
   },
   {
    "turret": "离子炮",
@@ -1755,16 +1791,17 @@
    "published": "2022.02.14",
    "image": "Alteration_twins_Tectonic_plasma.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "炮塔最无情的版本。暴击等离子电荷在命中时会击晕目标，但暴击伤害降低。敌人一定会气得直冒烟。",
    "pro": [
     "暴击命中对敌方坦克施加状态效果 “眩晕”",
-    "  持续时间：=0.4 秒"
+    "  持续时间：=0.4 秒",
+    "暴击率：+9% 最大和初始暴击率改变了 +10% — 从 5% 到 5.5%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +9% — 从 4.76% 到 5.21%。（i）"
    ],
    "con": [
     "暴击伤害：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/6/6a/Alteration_twins_Tectonic_plasma.png"
   },
   {
    "turret": "离子炮",
@@ -1773,16 +1810,17 @@
    "published": "2022.04.29",
    "image": "Alteration_twins_Plasma_injector.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "受控磁场允许将等离子体爆炸的能量导入坦克装甲。有时这会导致其防御性能瓦解，但暴击伤害降低。",
    "pro": [
     "暴击伤害对敌方坦克施加状态效果 “穿甲”",
-    "  持续时间：=1.5 秒"
+    "  持续时间：=1.5 秒",
+    "暴击率：+9% 最大和初始暴击率改变了 +10% — 从 5% 到 5.5%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +9% — 从 4.76% 到 5.21%。（i）"
    ],
    "con": [
     "暴击伤害：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/e/ee/Alteration_twins_Plasma_injector.png"
   },
   {
    "turret": "离子炮",
@@ -1791,7 +1829,7 @@
    "published": "2022.04.01",
    "image": "Alteration_twins_Plasma_disruptor.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "先进的等离子加速器可以锁定敌人的无人机和终极技能。使用暴击等离子命中敌人，你就不必惧怕他的终极技能和无人机，但暴击伤害降低。",
    "pro": [
     "暴击伤害对敌方坦克施加状态效果 “干扰器”",
@@ -1800,7 +1838,7 @@
    "con": [
     "暴击伤害：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/f/f2/Alteration_twins_Plasma_disruptor.png"
   },
   {
    "turret": "离子炮",
@@ -1819,9 +1857,10 @@
     "  “干扰器”：=3 秒"
    ],
    "con": [
-    "暴击伤害：-90%"
+    "暴击伤害：-90%",
+    "暴击率：-24% 最大和初始暴击率改变了 -25% — 从 5% 到 3.75%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 -24% — 从 4.76% 到 3.61%。（i）"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/f/fb/Alteration_twins_Pulsar.png"
   },
   {
    "turret": "离子炮",
@@ -1830,7 +1869,7 @@
    "published": "2025.04.18",
    "image": "Alteration_twins_Camper.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "当坦克受损最轻时增加炮塔伤害。\n伤害提升调制器的备用电池，通过带有 AI 元素的控制系统与主电源并联。该系统允许在超出伤害调制器标准能力的情况下安全提高炮塔伤害，但前提是保持系统完整性。如果人工智能怀疑坦克底盘失去了完整性，备用电池将被立即断开。当然，这是为了避免出现保修情况。",
    "pro": [
     "标准伤害：+90% 伤害提升仅对标准伤害生效。（i）"
@@ -1839,7 +1878,7 @@
     "当生命值：≤85% 时伤害加成失效",
     "受到状态效果 “冷冻”影响时效果失效"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/6/64/Alteration_twins_Camper.png"
   },
   {
    "turret": "离子炮",
@@ -1848,7 +1887,7 @@
    "published": "2022.01.28",
    "image": "Alteration_twins_Plasma_turbo_accelerators.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "炮弹初速和中度杀伤距离提高。伤害、装填时间、冲击力和后坐力减弱。\n高品质等离子发生器和经过校准的超导磁铁使你能够狂暴地向敌人倾泻等离子体。伤害降低，但这被提高的射速和射程充分弥补，降低的后坐力将使瞄准目标更加精准。",
    "pro": [
     "暴击伤害：+25%",
@@ -1863,7 +1902,7 @@
     "伤害：-60%",
     "冲击力：-70%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/9/9d/Alteration_twins_Plasma_turbo_accelerators.png"
   },
   {
    "turret": "离子炮",
@@ -1872,7 +1911,7 @@
    "published": "2024.03.29",
    "image": "Alteration_twins_Plasmatron.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "等离子球以更高的初速飞出并造成大量伤害。作为交换，发射间隔大幅增加。\n该装置利用基于抑制剂的革命性物质，在发射过程中引入减缓等离子体生成的化学反应。由于更稳定的等离子炮弹生成以及秘密化学成分饱和度的增加，每次射击的火力都得到了提升。",
    "pro": [
     "标准伤害：+250%",
@@ -1881,7 +1920,7 @@
    "con": [
     "装填时间：+300%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/1/17/Alteration_twins_Plasmatron.png"
   },
   {
    "turret": "离子炮",
@@ -1890,11 +1929,12 @@
    "published": "2025.07.25",
    "image": "Alteration_twins_Tempest.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "炮弹暴击伤害和冲击力提高。炮弹速度显著降低并在发射后逐渐增加。\n重型等离子炮的升级版。炮弹变得更加危险且缓慢。为了不使炮塔失去效率，等离子体利用天然磁场逐渐加速。这种特性需要射手具备特殊的技巧。射击时必须始终打提前量，或者危险地逼近目标，否则敌人可以轻松躲避致命炮弹。\n唯有播种风者，方能唤来暴风雨。",
    "pro": [
     "伤害：+35%",
     "暴击伤害：+125%",
+    "暴击率：+91% 最大和初始暴击率改变了 +100% — 从 5% 到 10%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +91% — 从 4.76% 到 9.09%。（i）",
     "炮弹冲击力：+100%",
     "炮弹末速：+1200%"
    ],
@@ -1902,7 +1942,7 @@
     "炮弹初速：-95%",
     "炮弹加速时间：+25%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/7/7c/Alteration_twins_Tempest.png"
   },
   {
    "turret": "离子炮",
@@ -1919,7 +1959,7 @@
     "回转加速度：+15%"
    ],
    "con": [],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/f/fa/Alteration_twins_Excelsior.png"
   },
   {
    "turret": "离子炮",
@@ -1934,10 +1974,11 @@
     "获得的声望分数：+40%",
     "伤害：+15%",
     "暴击伤害：+15%",
+    "暴击率：+28% 最大和初始暴击率改变了 +30% — 从 5% 到 6.5%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +28% — 从 4.76% 到 6.1%。（i）",
     "自动瞄准俯仰角：+15%"
    ],
    "con": [],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/a/aa/Alteration_twins_Phoenix.png"
   },
   {
    "turret": "火龙珠",
@@ -1946,7 +1987,7 @@
    "published": "2020.06.04",
    "image": "Alteration_ricochet_Adrenaline.png",
    "price": "245 000 水晶",
-   "container": "",
+   "container": "rare",
    "desc": "当坦克严重受损时提升炮塔伤害。\n高额伤害调制器的备用电池。仅在最极端的情况下（即坦克底盘严重受损时）才会启动。同时由两个电源为伤害调制器供电并不安全——可能会发生爆炸。显然，只有在严重受损时才允许激活的要求，是为了规避保修责任。",
    "pro": [
     "基础与暴击伤害：",
@@ -1956,7 +1997,7 @@
     "伤害加成仅在生命值满足以下条件时激活：≤25%",
     "受到状态效果 “冷冻”影响时效果失效"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/a/a4/Alteration_ricochet_Adrenaline.png"
   },
   {
    "turret": "火龙珠",
@@ -1965,7 +2006,7 @@
    "published": "2017.02.10",
    "image": "Alteration_ricochet_Destabilized_plasma.png",
    "price": "245 000 水晶",
-   "container": "",
+   "container": "rare",
    "desc": "处于极不稳定状态的等离子球在与任何表面发生轻微触碰时都会崩裂炸开，对狭小范围内的所有敌人乃至开火者自身造成溅射伤害。这种去稳定化的负能量场最多仅能承受一次弹跳反弹。",
    "pro": [
     "添加溅射伤害：",
@@ -1977,7 +2018,7 @@
     "最大反弹次数：=1",
     "添加自我伤害"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/e/e9/Alteration_ricochet_Destabilized_plasma.png"
   },
   {
    "turret": "火龙珠",
@@ -1986,7 +2027,7 @@
    "published": "2016.09.22",
    "image": "Alteration_ricochet_Minus_field_stabilization.png",
    "price": "245 000 水晶",
-   "container": "",
+   "container": "rare",
    "desc": "在每次击发前对负能量场施加额外稳固约束，使得炮塔能够在更远距离上展开高效打击。弹丸飞得更远更快，但每发开火前的稳定程序会拖慢射速。",
    "pro": [
     "炮弹初速：+50%",
@@ -1998,7 +2039,7 @@
    "con": [
     "重新装填时间：+10%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/0/0d/Alteration_ricochet_Minus_field_stabilization.png"
   },
   {
    "turret": "火龙珠",
@@ -2007,7 +2048,7 @@
    "published": "2018.10.31",
    "image": "Alteration_ricochet_Plasma_torch.png",
    "price": "245 000 水晶",
-   "container": "",
+   "container": "rare",
    "desc": "基础与暴击伤害、弹丸飞行速度、杀伤距离与冲击力均大幅下调。然而每次击发耗能极低，装填时间极短，后坐力几乎消除。\n将火龙珠彻底转型为近战等离子加特林机枪的改装。通过剧烈降低弹速、射程与单发伤害，换取了狂暴惊人的泼水射速。此外，这种极不稳定的等离子结构不允许弹丸发生超过一次以上的折射反弹。",
    "pro": [
     "重新装填时间：-50%",
@@ -2026,7 +2067,7 @@
     "中等伤害距离：-35%",
     "敌方高亮显示距离：-35%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/d/d5/Alteration_ricochet_Plasma_torch.png"
   },
   {
    "turret": "火龙珠",
@@ -2035,16 +2076,17 @@
    "published": "2022.04.12",
    "image": "Alteration_ricochet_Sizzling_field.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "在弹丸发生折射反弹后巧妙解除负能量场约束，使其在撞击目标时发生局部爆裂。残留的飞溅等离子体在产生暴击伤害时有几率点燃目标。",
    "pro": [
     "暴击命中对敌方坦克施加状态效果 “着火”",
-    "  持续时间：=4 秒"
+    "  持续时间：=4 秒",
+    "暴击率：+9% 最大和初始暴击率改变了 +10% — 从 6% 到 6.6%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +9% — 从 5.66% 到 6.19%。（i）"
    ],
    "con": [
     "暴击伤害：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/c/ce/Alteration_ricochet_Sizzling_field.png"
   },
   {
    "turret": "火龙珠",
@@ -2053,16 +2095,17 @@
    "published": "2022.04.22",
    "image": "Alteration_ricochet_Freeze_field.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "该装置不再包裹高温等离子，而是让负能量场裹挟低温冷冻剂飞向目标。成功命中后，冷冻剂会深入装甲缝隙并在造成暴击伤害时彻底冰封目标。",
    "pro": [
     "暴击命中对敌方坦克施加状态效果 “冷冻”",
-    "  持续时间：=10 秒"
+    "  持续时间：=10 秒",
+    "暴击率：+9% 最大和初始暴击率改变了 +10% — 从 6% 到 6.6%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +9% — 从 5.66% 到 6.19%。（i）"
    ],
    "con": [
     "暴击伤害：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/a/a2/Alteration_ricochet_Freeze_field.png"
   },
   {
    "turret": "火龙珠",
@@ -2071,16 +2114,17 @@
    "published": "2022.04.29",
    "image": "Alteration_ricochet_Magnetron.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "负能量场被局部高度磁化，使其具备在产生暴击命中时瘫痪封锁目标所有道具生效状态的能力。",
    "pro": [
     "暴击命中对敌方坦克施加状态效果 “电磁脉冲”",
-    "  持续时间：=2 秒"
+    "  持续时间：=2 秒",
+    "暴击率：+9% 最大和初始暴击率改变了 +10% — 从 6% 到 6.6%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +9% — 从 5.66% 到 6.19%。（i）"
    ],
    "con": [
     "暴击伤害：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/6/60/Alteration_ricochet_Magnetron.png"
   },
   {
    "turret": "火龙珠",
@@ -2089,16 +2133,17 @@
    "published": "2022.05.20",
    "image": "Alteration_ricochet_Tectonic_field.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "升级版等离子体在产生暴击命中时能够令对手彻底陷入瘫痪，并在短时间内剥夺其射击、激活道具、使用终极技能或自毁的能力。",
    "pro": [
     "暴击命中对敌方坦克施加状态效果 “眩晕”",
-    "  持续时间：=1 秒"
+    "  持续时间：=1 秒",
+    "暴击率：+9% 最大和初始暴击率改变了 +10% — 从 6% 到 6.6%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +9% — 从 5.66% 到 6.19%。（i）"
    ],
    "con": [
     "暴击伤害：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/e/e6/Alteration_ricochet_Tectonic_field.png"
   },
   {
    "turret": "火龙珠",
@@ -2107,16 +2152,17 @@
    "published": "2020.10.29",
    "image": "Alteration_ricochet_Super_smart_minus_field.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "虽然无从得知这套“智能”负能量场究竟是如何变得更加“精明”的，但在暴击命中后，等离子光球能够瞬间瓦解击穿敌人的装甲防护，不给其留下任何喘息之机。",
    "pro": [
     "暴击命中对敌方坦克施加状态效果 “穿甲”",
-    "  持续时间：=5 秒"
+    "  持续时间：=5 秒",
+    "暴击率：+9% 最大和初始暴击率改变了 +10% — 从 6% 到 6.6%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +9% — 从 5.66% 到 6.19%。（i）"
    ],
    "con": [
     "暴击伤害：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/c/ce/Alteration_ricochet_Super_smart_minus_field.png"
   },
   {
    "turret": "火龙珠",
@@ -2125,7 +2171,7 @@
    "published": "2022.06.17",
    "image": "Alteration_ricochet_Jamming_field.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "改良型炮塔利用与敌方通信系统产生强烈共振的负能量场。每一次炮弹命中都能直接阻断对手使用终极技能以及无人机的全部功能。",
    "pro": [
     "每发炮弹命中均对敌方坦克施加状态效果 “干扰器”",
@@ -2134,7 +2180,7 @@
    "con": [
     "暴击伤害：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/1/1b/Alteration_ricochet_Jamming_field.png"
   },
   {
    "turret": "火龙珠",
@@ -2153,9 +2199,10 @@
     "  “干扰器”：=1 秒"
    ],
    "con": [
-    "暴击伤害：-90%"
+    "暴击伤害：-90%",
+    "暴击率：-39% 最大和初始暴击率改变了 -40% — 从 6% 到 3.6%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 -39% — 从 5.66% 到 3.47%。（i）"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/3/39/Alteration_ricochet_Pulsar.png"
   },
   {
    "turret": "火龙珠",
@@ -2164,7 +2211,7 @@
    "published": "2025.04.18",
    "image": "Alteration_ricochet_Camper.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "当坦克受损极微时提升炮塔伤害。\n连接在主电源旁的高额伤害调制器备用电池，通过搭载人工智能元件的控制系统进行管理。该系统可以在确保系统完整性的前提下，安全地将炮塔伤害提升至超越标准调制器的水平。如果人工智能检测到底盘完整性受损，备用电池将被立即切断。当然，这一切都是为了避免产生保修纠纷。",
    "pro": [
     "基础伤害：+90% 伤害提升仅对基础伤害有效。（i）"
@@ -2173,7 +2220,7 @@
     "伤害加成在生命值满足以下条件时失效：≤85%",
     "受到状态效果 “冷冻”影响时效果失效"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/1/15/Alteration_ricochet_Camper.png"
   },
   {
    "turret": "火龙珠",
@@ -2182,7 +2229,7 @@
    "published": "2018.10.31",
    "image": "Alteration_ricochet_Berserk.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "消灭对手即可瞬间回满能量槽。单发装填间隔缩小，能量充能速度提高。\n在这种独特的突袭突击模式下，炮塔拥有更惊人的射速和更快的基础能量恢复。消灭任意敌方坦克都将瞬间触发全额充能，让你在战斗中势不可挡。",
    "pro": [
     "消灭敌人可瞬间恢复 100% 能量槽",
@@ -2190,7 +2237,7 @@
     "充能速度：+7%"
    ],
    "con": [],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/4/42/Alteration_ricochet_Berserk.png"
   },
   {
    "turret": "火龙珠",
@@ -2199,7 +2246,7 @@
    "published": "2022.04.08",
    "image": "Alteration_ricochet_Helios.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "火龙珠的狙击改良版。能够通过极其密集的长距离短点射一瞬间倾泻整组能量，但在打空整个能量槽后，由于炮管严重发热，恢复进入就绪状态需要更长的时间。只要不让敌人近身并在掩体后从容输出，其压制力将无可匹敌。",
    "pro": [
     "重新装填时间：-80%",
@@ -2216,7 +2263,7 @@
     "最大反弹次数：=1",
     "冲击力：-80%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/6/6a/Alteration_ricochet_Helios.png"
   },
   {
    "turret": "火龙珠",
@@ -2225,7 +2272,7 @@
    "published": "2024.11.29",
    "image": "Alteration_ricochet_Plasma_resonator.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "目标距离越远伤害越高，但最大极限射程有所缩减，且无法造成暴击伤害。\n利用特殊的振荡系统，随着炮弹飞行距离的拉长，等离子团内部蕴含的能量会发生几何级聚积。弹丸飞得越久越远便愈发狂暴致命，甚至足以贯穿防守最为严密的装甲。切记善用火龙珠的核心反弹特性，利用墙壁折射来人为拉长弹道轨迹，从而成倍放大终极命中威力。",
    "pro": [
     "较弱伤害百分比：=300%",
@@ -2236,7 +2283,7 @@
     "基础伤害：-30%",
     "暴击伤害：无"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/1/18/Alteration_ricochet_Plasma_resonator.png"
   },
   {
    "turret": "火龙珠",
@@ -2245,9 +2292,10 @@
    "published": "2025.10.24",
    "image": "Alteration_ricochet_Boxer.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "冲击力极大提升且能量装填恢复加快。炮弹初速极低，出膛后会逐渐自行加速。\n\n\n装备此装置后的每一次开火，都犹如重拳狠狠轰在敌方装甲上。“拳师”能够震翻并旋转敌方车体，从而大幅打乱敌人的还击节奏。",
    "pro": [
+    "暴击率：+23% 最大和初始暴击率改变了 +25% — 从 6% 到 7.5%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +23% — 从 5.66% 到 6.98%。（i）",
     "重新装填时间：-25%",
     "充能速度：=3000 单位/秒",
     "单发消耗能量：=1000 单位",
@@ -2259,7 +2307,7 @@
     "炮弹加速时间：=1.5 秒",
     "能量储备仅足够维持一发射击"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/2/2a/Alteration_ricochet_Boxer.png"
   },
   {
    "turret": "火龙珠",
@@ -2276,7 +2324,7 @@
     "回转加速度：+15%"
    ],
    "con": [],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/0/0c/Alteration_ricochet_Excelsior.png"
   },
   {
    "turret": "火龙珠",
@@ -2291,10 +2339,11 @@
     "获得的声望分数：+40%",
     "伤害：+15%",
     "暴击伤害：+15%",
+    "暴击率：+28% 最大和初始暴击率改变了 +30% — 从 6% 到 7.8%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +28% — 从 5.66% 到 7.24%。（i）",
     "自动瞄准仰角和俯角：+15%"
    ],
    "con": [],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/6/6d/Alteration_ricochet_Phoenix.png"
   },
   {
    "turret": "极速炮",
@@ -2303,7 +2352,7 @@
    "published": "2020.06.04",
    "image": "Alteration_vulcan_Adrenaline.png",
    "price": "245 000 水晶",
-   "container": "",
+   "container": "rare",
    "desc": "当坦克严重受损时提升炮塔伤害。\n高额伤害调制器的备用电池。仅在最极端的情况下（即坦克底盘严重受损时）才会启动。同时由两个电源为伤害调制器供电并不安全——可能会发生爆炸。显然，只有在严重受损时才允许激活的要求，是为了规避保修责任。",
    "pro": [
     "基础与暴击伤害：",
@@ -2313,7 +2362,7 @@
     "伤害加成仅在生命值满足以下条件时激活：≤25%",
     "受到状态效果 “冷冻”影响时效果失效"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/2/2c/Alteration_vulcan_Adrenaline.png"
   },
   {
    "turret": "极速炮",
@@ -2322,10 +2371,11 @@
    "published": "2016.12.23",
    "image": "Alteration_vulcan_Shooting_speed_regulator.png",
    "price": "245 000 水晶",
-   "container": "",
+   "container": "rare",
    "desc": "伤害和暴击率提升。能量槽充能变慢。炮管预热旋转和减速停止所需时间大幅减少。\n降低射速可使炮管组减少过热并更好地冷却，从而提高伤害和暴击概率。炮管加速旋转和停止更加敏捷。这种参数配置提高了武器的战术灵活性，并允许更持久地连续射击。",
    "pro": [
     "伤害：+50%",
+    "暴击率：+49% 最大和初始暴击率改变了 +50% — 从 1.6% 到 2.4%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +49% — 从 1.57% 到 2.34%。（i）",
     "炮管加速旋转时间：-50%",
     "炮管减速停止时间：-50%",
     "过热前持续射击时间：+50%"
@@ -2333,7 +2383,7 @@
    "con": [
     "重新装填时间：+50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/6/66/Alteration_vulcan_Shooting_speed_regulator.png"
   },
   {
    "turret": "极速炮",
@@ -2342,7 +2392,7 @@
    "published": "2016.09.22",
    "image": "Alteration_vulcan_Reinforced_aiming_transmission.png",
    "price": "245 000 水晶",
-   "container": "",
+   "container": "rare",
    "desc": "优化瞄准传动装置以实现更快速的水平瞄准。由于此项优化，垂直瞄准传动的效率略有降低。",
    "pro": [
     "回转速度：+50%",
@@ -2352,7 +2402,7 @@
    "con": [
     "自动瞄准仰角：-80%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/5/5f/Alteration_vulcan_Reinforced_aiming_transmission.png"
   },
   {
    "turret": "极速炮",
@@ -2361,7 +2411,7 @@
    "published": "2018.10.31",
    "image": "Alteration_vulcan_Incendiary_band.png",
    "price": "245 000 水晶",
-   "container": "",
+   "container": "rare",
    "desc": "适合喜欢扣住扳机不放、用机枪火力狂轰对手的玩家的改装。在长时间持续射击过热时，弹药会燃烧并点燃目标，但过热前的射击时间缩短。",
    "pro": [
     "过热状态下命中对敌方坦克施加状态效果 “着火”",
@@ -2372,7 +2422,7 @@
     "暴击伤害：-50%",
     "温度限制：=1"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/4/4c/Alteration_vulcan_Incendiary_band.png"
   },
   {
    "turret": "极速炮",
@@ -2381,16 +2431,17 @@
    "published": "2024.06.07",
    "image": "Alteration_vulcan_Freezing_band.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "暴击伤害会使敌人受到“冷冻”状态效果影响。\n现代版本的冷冻弹机枪，允许通过暴击伤害减慢敌人在战场上的移动速度，甚至在一段时间内将敌人的炮塔几乎焊死在底盘上。代价是需要牺牲一定的暴击伤害值。",
    "pro": [
     "暴击伤害对敌方坦克施加状态效果 “冷冻”",
-    "  持续时间：=5 秒"
+    "  持续时间：=5 秒",
+    "暴击率：+10% 最大和初始暴击率改变了 +10% — 从 1.6% 到 1.76%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +10% — 从 1.57% 到 1.73%。（i）"
    ],
    "con": [
     "暴击伤害：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/8/8a/Alteration_vulcan_Freezing_band.png"
   },
   {
    "turret": "极速炮",
@@ -2399,7 +2450,7 @@
    "published": "2024.02.16",
    "image": "Alteration_vulcan_Magnetic_band.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "暴击伤害会使敌人受到“电磁脉冲”状态效果影响。\n装备磁化弹药的现代机枪，能在一段时间内禁用并锁定敌人的道具使用，使其变成缓慢、安全且脆弱的目标。",
    "pro": [
     "暴击伤害对敌方坦克施加状态效果 “电磁脉冲”",
@@ -2408,7 +2459,7 @@
    "con": [
     "暴击伤害：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/0/0c/Alteration_vulcan_Magnetic_band.png"
   },
   {
    "turret": "极速炮",
@@ -2417,16 +2468,17 @@
    "published": "2024.03.29",
    "image": "Alteration_vulcan_Stunning_band.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "暴击伤害会使敌人受到“眩晕”状态效果影响。\n配备超声波弹药的现代机枪，能够使敌人在空间中迷失方向、暂时定身，并在短时间内剥夺其射击、激活道具、使用终极技能或自毁的能力。",
    "pro": [
     "暴击伤害对敌方坦克施加状态效果 “眩晕”",
-    "  持续时间：=0.4 秒"
+    "  持续时间：=0.4 秒",
+    "暴击率：+10% 最大和初始暴击率改变了 +10% — 从 1.6% 到 1.76%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +10% — 从 1.57% 到 1.73%。（i）"
    ],
    "con": [
     "暴击伤害：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/3/3f/Alteration_vulcan_Stunning_band.png"
   },
   {
    "turret": "极速炮",
@@ -2435,16 +2487,17 @@
    "published": "2023.10.13",
    "image": "Alteration_vulcan_Armor_piercing_band.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "暴击伤害会使敌人受到“穿甲”状态效果影响。\n配备聚能破甲弹的现代机枪，能够通过暴击命中剥夺敌人的装甲防护，禁用安装在坦克上的任何防御增强效果。",
    "pro": [
     "暴击伤害对敌方坦克施加状态效果 “穿甲”",
-    "  持续时间：=1.5 秒"
+    "  持续时间：=1.5 秒",
+    "暴击率：+10% 最大和初始暴击率改变了 +10% — 从 1.6% 到 1.76%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +10% — 从 1.57% 到 1.73%。（i）"
    ],
    "con": [
     "暴击伤害：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/9/9c/Alteration_vulcan_Armor_piercing_band.png"
   },
   {
    "turret": "极速炮",
@@ -2453,7 +2506,7 @@
    "published": "2023.02.24",
    "image": "Alteration_vulcan_Jamming_band.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "充满高科技配置的现代机枪，每次暴击命中都可以禁用敌人的终极技能和无人机支援，从而彻底打乱对手在进攻和防守两端的战术规划！",
    "pro": [
     "暴击伤害对敌方坦克施加状态效果 “干扰器”",
@@ -2462,7 +2515,7 @@
    "con": [
     "暴击伤害：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/d/d1/Alteration_vulcan_Jamming_band.png"
   },
   {
    "turret": "极速炮",
@@ -2481,9 +2534,10 @@
     "  “干扰器”：=3 秒"
    ],
    "con": [
-    "暴击伤害：-90%"
+    "暴击伤害：-90%",
+    "暴击率：-40% 最大和初始暴击率改变了 -40% — 从 1.6% 到 0.96%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 -40% — 从 1.57% 到 0.95%。（i）"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/5/51/Alteration_vulcan_Pulsar.png"
   },
   {
    "turret": "极速炮",
@@ -2492,7 +2546,7 @@
    "published": "2025.08.29",
    "image": "Alteration_vulcan_Camper.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "当坦克受损极微时提升炮塔伤害。\n连接在主电源旁的高额伤害调制器备用电池，通过搭载人工智能元件的控制系统进行管理。该系统可以在确保系统完整性的前提下，安全地将炮塔伤害提升至超越标准调制器的水平。如果人工智能检测到底盘完整性受损，备用电池将被立即切断。当然，这一切都是为了避免产生保修纠纷。",
    "pro": [
     "基础伤害：+90% 伤害提升仅对基础伤害有效。（i）"
@@ -2501,7 +2555,7 @@
     "伤害加成在生命值满足以下条件时失效：≤85%",
     "受到状态效果 “冷冻”影响时效果失效"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/d/da/Alteration_vulcan_Camper.png"
   },
   {
    "turret": "极速炮",
@@ -2510,7 +2564,7 @@
    "published": "2020.02.21",
    "image": "Alteration_vulcan_Rubberized_rounds.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "最大反弹次数增加。最小反弹角降低。\n包覆橡胶外层的弹丸大幅增加了射击时的反弹概率和弹跳次数。你可以从意想不到的角度攻击敌人，轻松打乱对手阵脚。请勿拿队友当掩体进行折射反弹射击。",
    "pro": [
     "最大反弹次数：+4",
@@ -2518,7 +2572,7 @@
     "暴击伤害：+50%"
    ],
    "con": [],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/3/38/Alteration_vulcan_Rubberized_rounds.png"
   },
   {
    "turret": "极速炮",
@@ -2527,7 +2581,7 @@
    "published": "2023.10.27",
    "image": "Alteration_vulcan_Shredder.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "射速、有效射程和伤害大幅提升。作为代价，炮管加速和停止需要更长时间，且射击时炮塔完全锁死在底盘上无法旋转。射击方向依然可以通过底盘转向来微调。\n摧毁对手——轻而易举！凭借高射速和凶猛伤害，此装置能像碎纸机粉碎文件一样将敌方坦克撕成碎片。它宛如工业电锯般切割敌人，让对手在战场上毫无还手之力。",
    "pro": [
     "伤害：+13%",
@@ -2541,7 +2595,7 @@
     "炮管减速停止时间：+50%",
     "射击期间炮塔无法旋转"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/9/91/Alteration_vulcan_Shredder.png"
   },
   {
    "turret": "极速炮",
@@ -2550,7 +2604,7 @@
    "published": "2023.10.27",
    "image": "Alteration_vulcan_Explosive_band.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "添加溅射伤害，增加炮弹反弹角并提升伤害。\n装填高爆弹药的机枪版本：不仅能对首要目标造成伤害，还能波及周围敌人，从而提高胜利的几率。增强的弹丸反弹特性允许用破片伤害“探察”掩体后的敌人。在战斗中运用这一战术要素来削弱或消灭敌人吧。",
    "pro": [
     "伤害：+10%",
@@ -2563,7 +2617,7 @@
     "暴击爆炸伤害半径：4 米"
    ],
    "con": [],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/5/53/Alteration_vulcan_Explosive_band.png"
   },
   {
    "turret": "极速炮",
@@ -2572,7 +2626,7 @@
    "published": "2024.07.12",
    "image": "Alteration_vulcan_Large_caliber.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "射速和炮塔回转速度降低。基础伤害大幅增加。炮管加速与制动速度、后坐力和冲击力均大幅提升。\n重机枪改装版。由于瞄准目标更为困难，需要额外的操作技巧。每颗子弹的命中都是对敌人坚韧程度的严峻考验！",
    "pro": [
     "伤害：+140%",
@@ -2585,7 +2639,7 @@
     "回转速度：-50%",
     "回转加速度：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/f/f9/Alteration_vulcan_Large_caliber.png"
   },
   {
    "turret": "极速炮",
@@ -2608,7 +2662,7 @@
     "伤害：-50%",
     "暴击伤害：无"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/1/1d/Alteration_vulcan_Hyperspeed_Rounds.png"
   },
   {
    "turret": "极速炮",
@@ -2625,7 +2679,7 @@
     "回转加速度：+15%"
    ],
    "con": [],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/5/55/Alteration_vulcan_Excelsior.png"
   },
   {
    "turret": "极速炮",
@@ -2640,10 +2694,11 @@
     "获得的声望分数：+40%",
     "伤害：+15%",
     "暴击伤害：+15%",
+    "暴击率：+29% 最大和初始暴击率改变了 +30% — 从 1.6% 到 2.08%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +29% — 从 1.57% 到 2.04%。（i）",
     "自动瞄准仰角和俯角：+15%"
    ],
    "con": [],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/a/a2/Alteration_vulcan_Phoenix.png"
   },
   {
    "turret": "轰天炮",
@@ -2652,7 +2707,7 @@
    "published": "2020.06.04",
    "image": "Alteration_smoky_Adrenaline.png",
    "price": "245 000 水晶",
-   "container": "",
+   "container": "rare",
    "desc": "当坦克受到严重损坏时增加炮塔伤害。\n 伤害提升调制器的备用电池。仅在最极端的情况下，即坦克底盘严重受损时才会启动。使用两个电源为伤害调制器供电是不安全的——它可能会爆炸。显然，只有在严重受损时才激活的要求，是为了避免出现保修情况。",
    "pro": [
     "标准和暴击伤害：",
@@ -2662,7 +2717,7 @@
     "伤害加成仅在生命值：≤25% 时激活",
     "受到状态效果 “冷冻”影响时效果失效"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/3/36/Alteration_smoky_Adrenaline.png"
   },
   {
    "turret": "轰天炮",
@@ -2671,7 +2726,7 @@
    "published": "2016.09.22",
    "image": "Alteration_smoky_Assault_shells.png",
    "price": "245 000 水晶",
-   "container": "",
+   "container": "rare",
    "desc": "提高冲击力以打乱敌人的瞄准线。暴击伤害已禁用。\n精准击中敌人底盘边缘可以打乱其瞄准线。炮弹将擦过你的坦克，让你在对决中获得决定性优势。关键是自己不要射偏。",
    "pro": [
     "冲击力：+35%",
@@ -2681,7 +2736,7 @@
    "con": [
     "暴击伤害：无"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/6/6e/Alteration_smoky_Assault_shells.png"
   },
   {
    "turret": "轰天炮",
@@ -2690,7 +2745,7 @@
    "published": "2016.12.23",
    "image": "Alteration_smoky_High_precision_aiming_system.png",
    "price": "245 000 水晶",
-   "container": "",
+   "container": "rare",
    "desc": "普通和暴击伤害提高。装填时间变长。炮弹速度降低。\n高品质炮管和瞄准校正机构显著提高了伤害。然而，使用这种高精度设备导致了装填时间增加和炮弹速度降低。",
    "pro": [
     "伤害：+27%",
@@ -2701,7 +2756,7 @@
     "炮弹初速：-30%",
     "炮弹末速：-30%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/3/39/Alteration_smoky_High_precision_aiming_system.png"
   },
   {
    "turret": "轰天炮",
@@ -2710,13 +2765,15 @@
    "published": "2018.10.31",
    "image": "Alteration_smoky_Supercumulative_shells.png",
    "price": "245 000 水晶",
-   "container": "",
+   "container": "rare",
    "desc": "在弹药基数中，超累积炮弹出现的几率比“常规”聚能破甲弹更低，但这种炮弹造成的破坏要大得多。通过降低暴击频率来提高暴击伤害。",
    "pro": [
     "暴击伤害：+35%"
    ],
-   "con": [],
-   "image_url": ""
+   "con": [
+    "暴击率：-57% 最大和初始暴击率改变了 -60% — 从 11% 到 4.4%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 -57% — 从 9.91% 到 4.21%。（i）"
+   ],
+   "image_url": "https://wiki.3dtank.net/images/e/e6/Alteration_smoky_Supercumulative_shells.png"
   },
   {
    "turret": "轰天炮",
@@ -2725,16 +2782,17 @@
    "published": "2018.10.31",
    "image": "Alteration_smoky_Incendiary_shells.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "将标准聚能破甲弹更换为装填燃烧混合物的炮弹。暴击造成的伤害降低，但会点燃目标。",
    "pro": [
     "暴击命中对敌方坦克施加状态效果 “着火”",
-    "  持续时间：=4 秒"
+    "  持续时间：=4 秒",
+    "暴击率：+9% 最大和初始暴击率改变了 +10% — 从 11% 到 12.1%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +9% — 从 9.91% 到 10.79%。（i）"
    ],
    "con": [
     "暴击伤害：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/d/d9/Alteration_smoky_Incendiary_shells.png"
   },
   {
    "turret": "轰天炮",
@@ -2743,16 +2801,17 @@
    "published": "2018.10.31",
    "image": "Alteration_smoky_Cryo_shells.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "将标准聚能破甲弹更换为装有氟利昂的炮弹。暴击造成的伤害降低，但会完全冻结目标。",
    "pro": [
     "暴击命中对敌方坦克施加状态效果 “冷冻”",
-    "  持续时间：=10 秒"
+    "  持续时间：=10 秒",
+    "暴击率：+9% 最大和初始暴击率改变了 +10% — 从 11% 到 12.1%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +9% — 从 9.91% 到 10.79%。（i）"
    ],
    "con": [
     "暴击伤害：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/e/ec/Alteration_smoky_Cryo_shells.png"
   },
   {
    "turret": "轰天炮",
@@ -2761,16 +2820,17 @@
    "published": "2021.01.29",
    "image": "Alteration_smoky_EMP_shells.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "将标准聚能破甲弹更换为电磁脉冲炮弹。暴击命中通过电磁脉冲禁用目标的已激活道具。",
    "pro": [
     "暴击命中对敌方坦克施加状态效果 “电磁脉冲”",
-    "  持续时间：=1 秒"
+    "  持续时间：=1 秒",
+    "暴击率：+9% 最大和初始暴击率改变了 +10% — 从 11% 到 12.1%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +9% — 从 9.91% 到 10.79%。（i）"
    ],
    "con": [
     "暴击伤害：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/d/d9/Alteration_smoky_EMP_shells.png"
   },
   {
    "turret": "轰天炮",
@@ -2779,16 +2839,17 @@
    "published": "2021.01.29",
    "image": "Alteration_smoky_Stunning_shells.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "将标准聚能破甲弹更换为麻痹炮弹。暴击命中使目标动弹不得。",
    "pro": [
     "暴击命中对敌方坦克施加状态效果 “眩晕”",
-    "  持续时间：=1 秒"
+    "  持续时间：=1 秒",
+    "暴击率：+9% 最大和初始暴击率改变了 +10% — 从 11% 到 12.1%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +9% — 从 9.91% 到 10.79%。（i）"
    ],
    "con": [
     "暴击伤害：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/b/ba/Alteration_smoky_Stunning_shells.png"
   },
   {
    "turret": "轰天炮",
@@ -2797,16 +2858,17 @@
    "published": "2020.10.29",
    "image": "Alteration_smoky_Penetration_shells.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "将标准炮弹更换为穿甲弹。暴击命中使敌人在后续攻击面前失去防御能力。",
    "pro": [
     "暴击命中对敌方坦克施加状态效果 “穿甲”",
-    "  持续时间：=2 秒"
+    "  持续时间：=2 秒",
+    "暴击率：+9% 最大和初始暴击率改变了 +10% — 从 11% 到 12.1%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +9% — 从 9.91% 到 10.79%。（i）"
    ],
    "con": [
     "暴击伤害：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/c/cc/Alteration_smoky_Penetration_shells.png"
   },
   {
    "turret": "轰天炮",
@@ -2815,7 +2877,7 @@
    "published": "2022.11.15",
    "image": "Alteration_smoky_Jamming_shells.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "装填有镀铝玻璃纤维的专用炮弹。击中目标时会产生一小片云雾，干扰敌方的终极技能控制系统。",
    "pro": [
     "每次命中对敌方坦克施加状态效果 “干扰器”",
@@ -2824,7 +2886,7 @@
    "con": [
     "暴击伤害：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/1/1d/Alteration_smoky_Jamming_shells.png"
   },
   {
    "turret": "轰天炮",
@@ -2843,9 +2905,10 @@
     "  “干扰器”：=2 秒"
    ],
    "con": [
-    "暴击伤害：-90%"
+    "暴击伤害：-90%",
+    "暴击率：-42% 最大和初始暴击率改变了 -45% — 从 11% 到 6.05%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 -42% — 从 9.91% 到 5.7%。（i）"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/6/66/Alteration_smoky_Pulsar.png"
   },
   {
    "turret": "轰天炮",
@@ -2854,7 +2917,7 @@
    "published": "2025.04.30",
    "image": "Alteration_smoky_Camper.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "当坦克受损最轻时增加炮塔伤害。\n伤害提升调制器的备用电池，通过带有 AI 元素的控制系统与主电源并联。该系统允许在超出伤害调制器标准能力的情况下安全提高炮塔伤害，但前提是保持系统完整性。如果人工智能怀疑坦克底盘失去了完整性，备用电池将被立即断开。当然，这是为了避免出现保修情况。",
    "pro": [
     "标准伤害：+90% 伤害提升仅对标准伤害生效。（i）"
@@ -2863,7 +2926,7 @@
     "当生命值：≤85% 时伤害加成失效",
     "受到状态效果 “冷冻”影响时效果失效"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/9/95/Alteration_smoky_Camper.png"
   },
   {
    "turret": "轰天炮",
@@ -2872,7 +2935,7 @@
    "published": "2018.10.31",
    "image": "Alteration_smoky_Autocannon.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "炮塔的伤害、装填时间、后坐力和冲击力均降低。\n自动化装填传送带大幅提高了射速。普通射击失去了大部分威力。",
    "pro": [
     "装填时间：-55%",
@@ -2883,7 +2946,7 @@
     "冲击力：–66%",
     "自动瞄准水平角度：= ±0.6°"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/0/09/Alteration_smoky_Autocannon.png"
   },
   {
    "turret": "轰天炮",
@@ -2892,7 +2955,7 @@
    "published": "2021.01.29",
    "image": "Alteration_smoky_Rubber_shells.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "带有橡胶外壳的炮弹可以通过跳弹命中目标，包括从拐角处对敌人造成暴击伤害。然而，跳弹次数受到严格限制，且炮弹速度提高。",
    "pro": [
     "暴击伤害：+50%",
@@ -2902,7 +2965,7 @@
     "炮弹末速：+100%"
    ],
    "con": [],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/e/e6/Alteration_smoky_Rubber_shells.png"
   },
   {
    "turret": "轰天炮",
@@ -2911,7 +2974,7 @@
    "published": "2021.01.29",
    "image": "Alteration_smoky_Explosive_shells.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "暴击伤害提高。增加了强化的溅射伤害。炮弹跳弹效果消失。\n将标准穿甲弹替换为爆炸性炮弹。此类炮弹可以通过溅射伤害同时击中多个目标，并造成更高的暴击伤害。弹药库中的聚能破甲弹无法跳弹。",
    "pro": [
     "暴击伤害：+25%",
@@ -2926,7 +2989,7 @@
     "增加自伤",
     "炮弹跳弹已禁用"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/5/5f/Alteration_smoky_Explosive_shells.png"
   },
   {
    "turret": "轰天炮",
@@ -2935,7 +2998,7 @@
    "published": "2021.01.29",
    "image": "Alteration_smoky_Orderly_ammo_stacking.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "终于有一位姓薛定谔的技术员按规矩装填了炮弹弹药。该装备改造保证每对敌人命中四次就会触发一次暴击。它是如何做到这一点的，以及技术员如何预见射手未来的所有脱靶，仍然是一个谜。",
    "pro": [
     "最大暴击几率：=100%",
@@ -2946,7 +3009,7 @@
    "con": [
     "起始暴击几率：=-200%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/d/d1/Alteration_smoky_Orderly_ammo_stacking.png"
   },
   {
    "turret": "轰天炮",
@@ -2955,7 +3018,7 @@
    "published": "2024.06.07",
    "image": "Alteration_smoky_Hyperspeed_shells.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "随着与目标距离的增加，射击伤害会增加而不是减少。初始伤害降低，炮弹速度提高，暴击伤害已禁用。\n具有超强威力的制导炮弹，其伤害随距离增加而增加。在自己的坦克附近引爆此类炮弹可能会摧毁自身。为了防止这种情况，炮弹的初速显著提高，并且特殊系统会在炮弹远离坦克之前限制其伤害。",
    "pro": [
     "炮弹初速：+100%",
@@ -2969,7 +3032,7 @@
     "暴击伤害：无",
     "自动瞄准水平角度：= ±0.4°"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/a/a4/Alteration_smoky_Hyperspeed_shells.png"
   },
   {
    "turret": "轰天炮",
@@ -2986,7 +3049,7 @@
     "回转加速度：+15%"
    ],
    "con": [],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/5/5e/Alteration_smoky_Excelsior.png"
   },
   {
    "turret": "轰天炮",
@@ -3001,10 +3064,11 @@
     "获得的声望分数：+40%",
     "伤害：+15%",
     "暴击伤害：+15%",
+    "暴击率：+26% 最大和初始暴击率改变了 +30% — 从 11% 到 14.3%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +26% — 从 9.91% 到 12.51%。（i）",
     "自动瞄准俯仰角：+15%"
    ],
    "con": [],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/2/20/Alteration_smoky_Phoenix.png"
   },
   {
    "turret": "火箭炮",
@@ -3013,7 +3077,7 @@
    "published": "2020.06.04",
    "image": "Alteration_striker_Adrenaline.png",
    "price": "245 000 水晶",
-   "container": "",
+   "container": "rare",
    "desc": "当坦克受到严重损坏时增加炮塔伤害。\n 伤害提升调制器的备用电池。仅在最极端的情况下，即坦克底盘严重受损时才会启动。使用两个电源为伤害调制器供电是不安全的——它可能会爆炸。显然，只有在严重受损时才激活的要求，是为了避免出现保修情况。",
    "pro": [
     "标准和暴击伤害：",
@@ -3023,7 +3087,7 @@
     "伤害加成仅在生命值：≤25% 时激活",
     "受到状态效果 “冷冻”影响时效果失效"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/d/d2/Alteration_striker_Adrenaline.png"
   },
   {
    "turret": "火箭炮",
@@ -3032,7 +3096,7 @@
    "published": "2018.10.31",
    "image": "Alteration_striker_Remote_rocket_explosives.png",
    "price": "245 000 水晶",
-   "container": "",
+   "container": "rare",
    "desc": "火箭配有带无线电传感器的近炸引信。在火箭飞行过程中再次按下射击键会立即引爆它。单发射击时请小心！",
    "pro": [
     "非接触式远程引爆",
@@ -3041,7 +3105,7 @@
    "con": [
     "火箭加速时间：1.5 秒"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/c/c0/Alteration_striker_Remote_rocket_explosives.png"
   },
   {
    "turret": "火箭炮",
@@ -3050,7 +3114,7 @@
    "published": "2018.10.31",
    "image": "Alteration_striker_Missile_launcher_hunter.png",
    "price": "245 000 水晶",
-   "container": "",
+   "container": "rare",
    "desc": "专为精准射击爱好者设计的改装。瞄准时几乎瞬间锁定目标，但每次齐射仅发射一枚火箭。",
    "pro": [
     "瞄准时间：–75%",
@@ -3060,7 +3124,7 @@
     "瞄准恢复时间：–30%",
     "齐射火箭数：=1"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/1/1a/Alteration_striker_Missile_launcher_hunter.png"
   },
   {
    "turret": "火箭炮",
@@ -3069,7 +3133,7 @@
    "published": "2018.10.31",
    "image": "Alteration_striker_Missile_launcher_cyclone.png",
    "price": "245 000 水晶",
-   "container": "",
+   "container": "rare",
    "desc": "专为重甲猎人设计的改装。齐射中的火箭数量增加一倍，但瞄准锁定目标的时间也增加了。",
    "pro": [
     "齐射火箭数：=8",
@@ -3079,7 +3143,7 @@
    "con": [
     "瞄准时间：+20%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/0/07/Alteration_striker_Missile_launcher_cyclone.png"
   },
   {
    "turret": "火箭炮",
@@ -3088,16 +3152,17 @@
    "published": "2023.09.29",
    "image": "Alteration_striker_Incendiary_warheads.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "暴击伤害会在短时间内点燃敌方坦克。\n配有特殊火箭转换器的改装，在暴击命中时触发。将标准弹头转换为引燃弹头。可以让对手笼罩在火焰中，在一段时间内每秒扣除数点伤害。",
    "pro": [
     "暴击伤害对敌方坦克施加状态效果 “着火”",
-    "  持续时间：=4 秒"
+    "  持续时间：=4 秒",
+    "暴击率：+8% 最大和初始暴击率改变了 +10% — 从 20% 到 22%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +8% — 从 16.67% 到 18.03%。（i）"
    ],
    "con": [
     "暴击伤害：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/4/4f/Alteration_striker_Incendiary_warheads.png"
   },
   {
    "turret": "火箭炮",
@@ -3106,16 +3171,17 @@
    "published": "2024.07.26",
    "image": "Alteration_striker_Crio_warheads.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "暴击伤害会在短时间内施加状态效果“冷冻”。配有特殊炮弹转换器的改装，在暴击命中时触发，将标准弹头转换为冷冻弹头。使目标冷冻一段时间，从而减慢坦克的移动速度并将炮塔“焊死”在底盘上。",
    "pro": [
     "暴击伤害对敌方坦克施加状态效果 “冷冻”",
-    "  持续时间：=10 秒"
+    "  持续时间：=10 秒",
+    "暴击率：+8% 最大和初始暴击率改变了 +10% — 从 20% 到 22%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +8% — 从 16.67% 到 18.03%。（i）"
    ],
    "con": [
     "暴击伤害：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/2/21/Alteration_striker_Crio_warheads.png"
   },
   {
    "turret": "火箭炮",
@@ -3124,16 +3190,17 @@
    "published": "2023.09.22",
    "image": "Alteration_striker_Magnetic_warheads.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "暴击伤害会在短时间内对敌方坦克施加状态效果“电磁脉冲”。\n配有特殊火箭转换器的改装，在暴击命中时触发，将标准弹头转换为电磁弹头。使对手的电子设备短时间瘫痪，导致其在一段时间内失效并锁定道具的使用。",
    "pro": [
     "暴击伤害对敌方坦克施加状态效果 “电磁脉冲”",
-    "  持续时间：=3 秒"
+    "  持续时间：=3 秒",
+    "暴击率：+8% 最大和初始暴击率改变了 +10% — 从 20% 到 22%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +8% — 从 16.67% 到 18.03%。（i）"
    ],
    "con": [
     "暴击伤害：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/f/ff/Alteration_striker_Magnetic_warheads.png"
   },
   {
    "turret": "火箭炮",
@@ -3142,16 +3209,17 @@
    "published": "2021.04.23",
    "image": "Alteration_striker_Stunning_warheads.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "专为猎杀单一危险目标设计的改装。受到暴击伤害的坦克会在一段时间内失去控制能力。",
    "pro": [
     "暴击伤害对敌方坦克施加状态效果 “眩晕”",
-    "  持续时间：=1.5 秒"
+    "  持续时间：=1.5 秒",
+    "暴击率：+8% 最大和初始暴击率改变了 +10% — 从 20% 到 22%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +8% — 从 16.67% 到 18.03%。（i）"
    ],
    "con": [
     "暴击伤害：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/e/e8/Alteration_striker_Stunning_warheads.png"
   },
   {
    "turret": "火箭炮",
@@ -3160,16 +3228,17 @@
    "published": "2020.10.29",
    "image": "Alteration_striker_Armor_piercing_warhead.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "专为猎杀单一危险目标设计的改装。受到暴击伤害的坦克在一段时间内无法使用护甲防御。",
    "pro": [
     "暴击伤害对敌方坦克施加状态效果 “穿甲”",
-    "  持续时间：=9 秒"
+    "  持续时间：=9 秒",
+    "暴击率：+8% 最大和初始暴击率改变了 +10% — 从 20% 到 22%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +8% — 从 16.67% 到 18.03%。（i）"
    ],
    "con": [
     "暴击伤害：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/5/54/Alteration_striker_Armor_piercing_warhead.png"
   },
   {
    "turret": "火箭炮",
@@ -3178,7 +3247,7 @@
    "published": "2024.09.27",
    "image": "Alteration_striker_Jamming_warheads.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "伤害会在短时间内对敌方坦克施加状态效果“干扰器”。\n在火箭弹头中装填镀铝玻璃纤维。击中目标时会产生一小片云雾，干扰敌方的终极技能控制系统。",
    "pro": [
     "任何伤害对敌方坦克施加状态效果 “干扰器”",
@@ -3189,7 +3258,7 @@
    "con": [
     "暴击伤害：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/b/b4/Alteration_striker_Jamming_warheads.png"
   },
   {
    "turret": "火箭炮",
@@ -3208,9 +3277,10 @@
     "  “干扰器”：=5 秒"
    ],
    "con": [
-    "暴击伤害：-90%"
+    "暴击伤害：-90%",
+    "暴击率：-8% 最大和初始暴击率改变了 -9% — 从 20% 到 18.2%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 -8% — 从 16.67% 到 15.4%。（i）"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/a/a1/Alteration_striker_Pulsar.png"
   },
   {
    "turret": "火箭炮",
@@ -3219,7 +3289,7 @@
    "published": "2025.05.02",
    "image": "Alteration_striker_Camper.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "当坦克受损最轻时增加炮塔伤害。\n伤害提升调制器的备用电池，通过带有 AI 元素的控制系统与主电源并联。该系统允许在超出伤害调制器标准能力的情况下安全提高炮塔伤害，但前提是保持系统完整性。如果人工智能怀疑坦克底盘失去了完整性，备用电池将被立即断开。当然，这是为了避免出现保修情况。",
    "pro": [
     "标准伤害：+90% 伤害提升仅对标准伤害生效。（i）"
@@ -3228,7 +3298,7 @@
     "当生命值：≤85% 时伤害加成失效",
     "受到状态效果 “冷冻”影响时效果失效"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/2/29/Alteration_striker_Camper.png"
   },
   {
    "turret": "火箭炮",
@@ -3237,7 +3307,7 @@
    "published": "2018.10.31",
    "image": "Alteration_striker_Missile_launcher_uranium.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "伤害、暴击伤害、装填时间和杀伤范围均提高，但火箭加速非常缓慢。瞄准目标的时间缩短。\n配备重型火箭的“火箭炮”改装。为了确保发射装置的安全运行，此类火箭装填更慢、加速更慢，甚至在齐射离开装载装置时也极慢。击中此类火箭的每一发都是值得庆祝的：不仅因为难以实现，而且敌方坦克会被弹头炸药的重量炸成绚丽的烟花。",
    "pro": [
     "伤害：+125%",
@@ -3251,7 +3321,7 @@
     "齐射火箭发射间隔：+400%",
     "装填时间：+12%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/0/08/Alteration_striker_Missile_launcher_uranium.png"
   },
   {
    "turret": "火箭炮",
@@ -3260,9 +3330,10 @@
    "published": "2023.01.20",
    "image": "Alteration_striker_Missile_launcher_tandem.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "齐射包含两枚快速寻的火箭。火箭的角速度和暴击几率增加。齐射后的装填时间更长。\n你遇到了过于老练的对手，能预判你的每一次行动并躲避火箭？那就朝他发射一枚高速寻的火箭！对手实力太强连这也躲过了？那就一次发射两枚寻的火箭！看他怎么躲。",
    "pro": [
+    "暴击率：+20% 最大和初始暴击率改变了 +25% — 从 20% 到 25%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +20% — 从 16.67% 到 20%。（i）",
     "火箭装填时间：-12%",
     "齐射火箭发射间隔：-100%",
     "瞄准时间：-75%",
@@ -3272,7 +3343,7 @@
     "齐射火箭数：=2",
     "齐射后装填时间：+35%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/9/94/Alteration_striker_Missile_launcher_tandem.png"
   },
   {
    "turret": "火箭炮",
@@ -3281,7 +3352,7 @@
    "published": "2023.06.30",
    "image": "Alteration_striker_Missile_launcher_hydra.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "速射火箭发射器。齐射发射大量伤害降低的非制导火箭。装填时间增加。\n此前安装在武装直升机上的火箭，由于缺少制导系统，体积要小得多。这使得在发射架中容纳数量惊人的这类小型火箭成为可能。齐射的持续时间使你可以轻松在多个目标之间切换而无需停止射击。倒不是说坦克手有选择——齐射是停不下来的。",
    "pro": [
     "齐射火箭数：=20",
@@ -3297,7 +3368,7 @@
     "齐射后装填时间：+80%",
     "火箭角速度：=3°/秒"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/8/8d/Alteration_striker_Missile_launcher_hydra.png"
   },
   {
    "turret": "火箭炮",
@@ -3306,7 +3377,7 @@
    "published": "2023.09.22",
    "image": "Alteration_striker_Missile_launcher_faust.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "火箭射程降低，但目标锁定和单发射击后的装填速度更快。而在齐射后，装填需要更多时间。\n犹如舞台上的演员，使用这款装备改造的玩家是在为观众表演：没有中场休息，战场局势瞬息万变。这位演员还是个初学者，所以并不总是能把心意传达给看台上的观众。",
    "pro": [
     "装填时间：-50%",
@@ -3317,7 +3388,7 @@
     "射程：=40 米",
     "齐射后装填时间：+100%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/2/21/Alteration_striker_Missile_launcher_faust.png"
   },
   {
    "turret": "火箭炮",
@@ -3326,7 +3397,7 @@
    "published": "2023.12.22",
    "image": "Alteration_striker_Vacuum_warhead.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "目标距离爆炸中心越远，受到的伤害越大。在火箭飞行过程中再次按下射击键会立即引爆火箭。发射间隔延长，且最大伤害降低。\n远程引爆与真空爆炸技术的独特“组合”。快速飞出的火箭不应直接射向目标，而应射向其旁边。火箭爆炸造成的伤害远大于直接命中。",
    "pro": [
     "暴击伤害：+25%",
@@ -3342,7 +3413,7 @@
     "装填时间：+6%",
     "火箭加速时间：1.5 秒"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/4/48/Alteration_striker_Vacuum_warhead.png"
   },
   {
    "turret": "火箭炮",
@@ -3351,7 +3422,7 @@
    "published": "2024.01.19",
    "image": "Alteration_striker_Missile_launcher_meteor.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "命中目标时的伤害增加。几乎完全没有溅射伤害，但冲击力提高。\n感受流星的力量！在遭受流星打击后，敌人几乎没有存活的机会。然而，要想发挥如此毁灭性的威力，需要精确瞄准。专为真正的火箭专业人士打造的装备改造！",
    "pro": [
     "伤害：+25%",
@@ -3366,7 +3437,7 @@
     "极限爆炸杀伤半径：1.5 米",
     "暴击爆炸杀伤半径：1.5 米"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/6/67/Alteration_striker_Missile_launcher_meteor.png"
   },
   {
    "turret": "火箭炮",
@@ -3375,7 +3446,7 @@
    "published": "2025.05.02",
    "image": "Alteration_striker_Missile_launcher_brass_knuckles.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "加快火箭齐射的瞄准速度，但显著减慢齐射后的装填。支持火箭无线电引爆。\n在分析了火箭炮的大量实战案例后创建的改装。加强的炮塔装甲允许发射装置始终装满一整包准备发射的火箭。这使得齐射瞄准非常迅速。但是发射装置仍然需要装填新的火箭，因此齐射后的装填时间会更长。\n应特殊要求，发射装置配备了无线电引爆模块。该要求的细节属于机密。",
    "pro": [
     "非接触式远程引爆",
@@ -3389,7 +3460,7 @@
     "火箭加速时间：=1.5 秒",
     "齐射后装填时间：+111%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/a/a5/Alteration_striker_Missile_launcher_brass_knuckles.png"
   },
   {
    "turret": "火箭炮",
@@ -3406,7 +3477,7 @@
     "回转加速度：+15%"
    ],
    "con": [],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/f/f8/Alteration_striker_Excelsior.png"
   },
   {
    "turret": "火箭炮",
@@ -3421,10 +3492,11 @@
     "获得的声望分数：+40%",
     "伤害：+15%",
     "暴击伤害：+15%",
+    "暴击率：+24% 最大和初始暴击率改变了 +30% — 从 20% 到 26%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +24% — 从 16.67% 到 20.63%。（i）",
     "自动瞄准俯仰角：+15%"
    ],
    "con": [],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/1/12/Alteration_striker_Phoenix.png"
   },
   {
    "turret": "雷暴炮",
@@ -3433,7 +3505,7 @@
    "published": "2020.06.04",
    "image": "Alteration_thunder_Adrenaline.png",
    "price": "245 000 水晶",
-   "container": "",
+   "container": "rare",
    "desc": "当坦克严重受损时提升炮塔伤害。\n高额伤害调制器的备用电池。仅在最极端的情况下（即坦克底盘严重受损时）才会启动。同时由两个电源为伤害调制器供电并不安全——可能会发生爆炸。显然，只有在严重受损时才允许激活的要求，是为了规避保修责任。",
    "pro": [
     "基础与暴击伤害：",
@@ -3443,7 +3515,7 @@
     "伤害加成仅在生命值满足以下条件时激活：≤25%",
     "受到状态效果 “冷冻”影响时效果失效"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/8/8e/Alteration_thunder_Adrenaline.png"
   },
   {
    "turret": "雷暴炮",
@@ -3452,7 +3524,7 @@
    "published": "2016.09.22",
    "image": "Alteration_thunder_Small_caliber_charging_machine.png",
    "price": "245 000 水晶",
-   "container": "",
+   "container": "rare",
    "desc": "搭配自动装弹机使用较小口径的弹药，可大幅缩短重新装填时间。小口径弹药造成的伤害有所降低。",
    "pro": [
     "重新装填时间：-20%"
@@ -3460,7 +3532,7 @@
    "con": [
     "伤害：-30%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/2/2f/Alteration_thunder_Small_caliber_charging_machine.png"
   },
   {
    "turret": "雷暴炮",
@@ -3469,7 +3541,7 @@
    "published": "2016.12.23",
    "image": "Alteration thunder Subcaliber shells.png",
    "price": "245 000 水晶",
-   "container": "",
+   "container": "rare",
    "desc": "炮弹装填时间缩短，冲击力和飞行速度提升。\n用具有巨大动能的高速穿甲弹取代传统破片弹。此类弹药在击中坦克或障碍物时不会爆炸，因此绝不会对射手自身造成溅射误伤。",
    "pro": [
     "自我伤害：无",
@@ -3481,7 +3553,7 @@
    "con": [
     "溅射伤害：无"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/4/4b/Alteration_thunder_Subcaliber_shells.png"
   },
   {
    "turret": "雷暴炮",
@@ -3490,7 +3562,7 @@
    "published": "2018.10.31",
    "image": "Alteration_thunder_Sledgehammer_shells.png",
    "price": "245 000 水晶",
-   "container": "",
+   "container": "rare",
    "desc": "采用厚重铸铁弹壳的炮弹会减慢飞行速度，并降低远距离打击敌人的有效射程，但凭借其惊人的弹体质量能够造成极高的爆发伤害。",
    "pro": [
     "伤害：+35%"
@@ -3502,7 +3574,7 @@
     "炮弹初速：-50%",
     "炮弹末速：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/3/3a/Alteration_thunder_Sledgehammer_shells.png"
   },
   {
    "turret": "雷暴炮",
@@ -3511,17 +3583,18 @@
    "published": "2022.07.01",
    "image": "Alteration_thunder_Salamandra_shells.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "在弹药库中添加数发燃烧弹。暴击命中时，这些弹药能够同时引燃溅射范围内的多个目标。",
    "pro": [
     "暴击命中对敌方坦克施加状态效果 “着火”",
     "  持续时间：=4 秒",
-    "溅射施加状态效果半径：12 米"
+    "溅射施加状态效果半径：12 米",
+    "暴击率：+8% 最大和初始暴击率改变了 +10% — 从 23% 到 25.3%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +8% — 从 18.7% 到 20.19%。（i）"
    ],
    "con": [
     "暴击伤害：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/3/33/Alteration_thunder_Salamandra_shells.png"
   },
   {
    "turret": "雷暴炮",
@@ -3530,17 +3603,18 @@
    "published": "2022.07.15",
    "image": "Alteration_thunder_Wyvern_shells.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "在弹药库中混入几枚低温弹芯的特种弹药。暴击命中时，这种弹药能够同时冰封爆炸波及的多个目标。",
    "pro": [
     "暴击命中对敌方坦克施加状态效果 “冷冻”",
     "  持续时间：=10 秒",
-    "溅射施加状态效果半径：12 米"
+    "溅射施加状态效果半径：12 米",
+    "暴击率：+8% 最大和初始暴击率改变了 +10% — 从 23% 到 25.3%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +8% — 从 18.7% 到 20.19%。（i）"
    ],
    "con": [
     "暴击伤害：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/b/b7/Alteration_thunder_Wyvern_shells.png"
   },
   {
    "turret": "雷暴炮",
@@ -3549,17 +3623,18 @@
    "published": "2022.11.11",
    "image": "Alteration_thunder_Magneto_shells.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "在弹药库中装入带有电磁核心的弹药。暴击命中时，该弹药能够同时瓦解并瘫痪多个目标的道具状态。",
    "pro": [
     "暴击命中对敌方坦克施加状态效果 “电磁脉冲”",
     "  持续时间：=2 秒",
-    "溅射施加状态效果半径：12 米"
+    "溅射施加状态效果半径：12 米",
+    "暴击率：+8% 最大和初始暴击率改变了 +10% — 从 23% 到 25.3%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +8% — 从 18.7% 到 20.19%。（i）"
    ],
    "con": [
     "暴击伤害：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/8/8c/Alteration_thunder_Magneto_shells.png"
   },
   {
    "turret": "雷暴炮",
@@ -3568,17 +3643,18 @@
    "published": "2023.02.03",
    "image": "Alteration_thunder_Peacekeepers_shells.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "在弹药库中加入几发具备惊人撞击力的眩晕弹药。暴击命中时，这种炮弹能瞬间定身并拦截范围内的多个目标。",
    "pro": [
     "暴击命中对敌方坦克施加状态效果 “眩晕”",
     "  持续时间：=1 秒",
-    "溅射施加状态效果半径：12 米"
+    "溅射施加状态效果半径：12 米",
+    "暴击率：+8% 最大和初始暴击率改变了 +10% — 从 23% 到 25.3%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +8% — 从 18.7% 到 20.19%。（i）"
    ],
    "con": [
     "暴击伤害：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/c/cb/Alteration_thunder_Peacekeepers_shells.png"
   },
   {
    "turret": "雷暴炮",
@@ -3587,17 +3663,18 @@
    "published": "2022.08.12",
    "image": "Alteration_thunder_Corrosion_shells.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "弹药库中配备含有高活性化学成分的弹药，哪怕最坚固的合金也能被其瞬时腐蚀分解。暴击命中时，此弹药可瞬间瓦解多个目标的装甲。",
    "pro": [
     "暴击命中对敌方坦克施加状态效果 “穿甲”",
     "  持续时间：=5 秒",
-    "溅射施加状态效果半径：12 米"
+    "溅射施加状态效果半径：12 米",
+    "暴击率：+8% 最大和初始暴击率改变了 +10% — 从 23% 到 25.3%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +8% — 从 18.7% 到 20.19%。（i）"
    ],
    "con": [
     "暴击伤害：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/6/63/Alteration_thunder_Corrosion_shells.png"
   },
   {
    "turret": "雷暴炮",
@@ -3606,7 +3683,7 @@
    "published": "2022.08.05",
    "image": "Alteration_thunder_Noise_shells.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "在弹药库中添加数发填充了铝箔细屑的干扰弹。造成伤害时能直接干扰抑制敌方的终极技能与无人机系统。",
    "pro": [
     "对敌方造成的任何伤害均会施加状态效果 “干扰器”",
@@ -3615,7 +3692,7 @@
    "con": [
     "暴击伤害：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/3/38/Alteration_thunder_Noise_shells.png"
   },
   {
    "turret": "雷暴炮",
@@ -3634,9 +3711,10 @@
     "  “干扰器”：=3 秒"
    ],
    "con": [
-    "暴击伤害：-90%"
+    "暴击伤害：-90%",
+    "暴击率：-10% 最大和初始暴击率改变了 -12% — 从 23% 到 20.24%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 -10% — 从 18.7% 到 16.83%。（i）"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/3/3f/Alteration_thunder_Pulsar.png"
   },
   {
    "turret": "雷暴炮",
@@ -3645,7 +3723,7 @@
    "published": "2025.06.27",
    "image": "Alteration_thunder_Camper.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "当坦克受损极微时提升炮塔伤害。\n连接在主电源旁的高额伤害调制器备用电池，通过搭载人工智能元件的控制系统进行管理。该系统可以在确保系统完整性的前提下，安全地将炮塔伤害提升至超越标准调制器的水平。如果人工智能检测到底盘完整性受损，备用电池将被立即切断。当然，这一切都是为了避免产生保修纠纷。",
    "pro": [
     "基础伤害：+90% 伤害提升仅对基础伤害有效。（i）"
@@ -3654,7 +3732,7 @@
     "伤害加成在生命值满足以下条件时失效：≤85%",
     "受到状态效果 “冷冻”影响时效果失效"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/2/2c/Alteration_thunder_Camper.png"
   },
   {
    "turret": "雷暴炮",
@@ -3663,7 +3741,7 @@
    "published": "2022.08.12",
    "image": "Alteration_thunder_Strict_loading_ammunition.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "重新装填时间缩短。暴击伤害与暴击率大幅提升。\n采用标准化供弹链的自动装弹机不仅能提升射速，还能确保每三发炮弹就必然有一发造成毁天灭地的暴击伤害。",
    "pro": [
     "重新装填时间：-20%",
@@ -3675,7 +3753,7 @@
    "con": [
     "最小暴击率：= -100%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/f/f4/Alteration_thunder_Strict_loading_ammunition.png"
   },
   {
    "turret": "雷暴炮",
@@ -3684,7 +3762,7 @@
    "published": "2022.07.04",
    "image": "Alteration_thunder_Vacuum_shell.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "这种炮弹内部的真实构造不得而知。据开发者声称，里面装填的是极纯净的液态真空。无论真相如何，这种炮弹爆炸时，目标距离爆心越远，受到的伤害反而越大，但中心基础伤害有所降低。",
    "pro": [
     "最大爆炸伤害半径：12 米",
@@ -3696,7 +3774,7 @@
    "con": [
     "伤害：-15%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/c/c4/Alteration_thunder_Vacuum_shell.png"
   },
   {
    "turret": "雷暴炮",
@@ -3705,7 +3783,7 @@
    "published": "2022.07.22",
    "image": "Alteration_thunder_Hyperspeed_shells.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "威力惊人的精确制导炮弹，其伤害随飞行距离而增加。如果这类炮弹在自车附近爆炸，甚至可能将自身摧毁。为防止发生意外，炮弹的初速大幅提高，且安全系统会限制近距伤害，直到炮弹飞行至安全距离之外。",
    "pro": [
     "炮弹初速：+100%",
@@ -3717,7 +3795,7 @@
     "伤害：-50%",
     "暴击伤害：无"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/2/2e/Alteration_thunder_Hyperspeed_shells.png"
   },
   {
    "turret": "雷暴炮",
@@ -3726,7 +3804,7 @@
    "published": "2022.11.15",
    "image": "Alteration_thunder_Adaptive_reload.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "将供弹系统交由人工智能全权托管。成功命中敌人会激励 AI 大幅加快下一发炮弹的装填。然而，无论命中还是打空都让它保持极速装弹，目前还没有人能够驯服这种算法。",
    "pro": [
     "命中敌人后重新装填时间缩短：-33%"
@@ -3735,7 +3813,7 @@
     "重新装填时间：+15%",
     "中等爆炸伤害半径：-25%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/5/5e/Alteration_thunder_Adaptive_reload.png"
   },
   {
    "turret": "雷暴炮",
@@ -3744,7 +3822,7 @@
    "published": "2022.11.21",
    "image": "Alteration_thunder_Nanotech_shells.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "弹芯内注有高科技纳米机器人的特种弹药。命中友军时，炮弹能够快速修复受损目标；而击中敌方战车时，纳米机器人则会作为昂贵无比的穿甲弹芯重创敌人。",
    "pro": [
     "命中友方坦克的炮弹会为其恢复生命值，恢复量等同于击中敌方坦克时的理论伤害数值。",
@@ -3758,7 +3836,7 @@
     "自动瞄准水平角：=0°",
     "伤害：-20%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/6/63/Alteration_thunder_Nanotech_shells.png"
   },
   {
    "turret": "雷暴炮",
@@ -3767,7 +3845,7 @@
    "published": "2023.05.26",
    "image": "Alteration_thunder_Anvil_shells.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "基础与暴击伤害均得到提升。暴击伤害将作用于整片炮弹爆炸半径之内。作为平衡，炮塔的远距离射程有所缩小。\n拥有额外装药的先进炮弹，不仅能对直接命中的目标造成更强的暴击与常规伤害，还能将暴击威力席卷整个爆炸范围内的所有受害者。此类炮弹在远距离作战时的有效杀伤半径有所衰减。",
    "pro": [
     "伤害：+35%",
@@ -3779,7 +3857,7 @@
     "最小伤害距离：-25%",
     "完全伤害距离：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/f/f1/Alteration_thunder_Anvil_shells.png"
   },
   {
    "turret": "雷暴炮",
@@ -3788,7 +3866,7 @@
    "published": "2024.12.27",
    "image": "Alteration_thunder_Bolter.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "缓慢出膛的炮弹会在飞行过程中不断自行加速。重新装填速度大幅提升。击中目标时的冲击力与爆炸后坐力显著增强。将标准炮弹替换为在弹道上自驱动加速的“爆弹”——具有强劲推力的火箭助推炮弹，命中时释放恐怖的毁灭爆炸。这种炮弹的紧凑外壳大幅缩短了每次装填所需的时间。",
    "pro": [
     "炮弹末速：=700 米/秒",
@@ -3801,7 +3879,7 @@
     "炮弹加速时间：=2500 米/秒",
     "后坐力：+15%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/2/27/Alteration_thunder_Bolter.png"
   },
   {
    "turret": "雷暴炮",
@@ -3810,7 +3888,7 @@
    "published": "2026.02.20",
    "image": "Alteration_thunder_Yamato.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "大幅提高伤害并降低炮塔射速。\n将“大和”超大口径主炮嵌入雷暴炮的炮塔，让每一次开火都成为震慑全场的庄严仪式。沉重的巨型炮管显著减慢了装弹和炮塔回转速度，但单发威力甚至足以击穿战列舰的侧舷装甲。操作这样一门巨炮需要极度的专注与熟练，时刻根据装填节奏调整作战走位。",
    "pro": [
     "伤害：+60%",
@@ -3825,7 +3903,7 @@
     "回转速度：-25%",
     "回转加速度：-25%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/e/e6/Alteration_thunder_Yamato.png"
   },
   {
    "turret": "雷暴炮",
@@ -3842,7 +3920,7 @@
     "回转加速度：+15%"
    ],
    "con": [],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/b/b5/Alteration_thunder_Excelsior.png"
   },
   {
    "turret": "雷暴炮",
@@ -3857,10 +3935,11 @@
     "获得的声望分数：+40%",
     "伤害：+15%",
     "暴击伤害：+15%",
+    "暴击率：+23% 最大和初始暴击率改变了 +30% — 从 23% 到 29.9%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +23% — 从 18.7% 到 23.02%。（i）",
     "自动瞄准仰角和俯角：+15%"
    ],
    "con": [],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/2/22/Alteration_thunder_Phoenix.png"
   },
   {
    "turret": "海啸",
@@ -3869,7 +3948,7 @@
    "published": "2026.04.10",
    "image": "Alteration_tsunami_Adrenaline.png",
    "price": "245 000 水晶",
-   "container": "",
+   "container": "rare",
    "desc": "当坦克受到严重损坏时增加炮塔伤害。\n 伤害提升调制器的备用电池。仅在最极端的情况下，即坦克底盘严重受损时才会启动。使用两个电源为伤害调制器供电是不安全的——它可能会爆炸。显然，只有在严重受损时才激活的要求，是为了避免出现保修情况。",
    "pro": [
     "标准和暴击伤害：",
@@ -3879,7 +3958,7 @@
     "伤害加成仅在生命值：≤20% 时激活",
     "受到状态效果"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/6/6a/Alteration_tsunami_Adrenaline.png"
   },
   {
    "turret": "海啸",
@@ -3888,7 +3967,7 @@
    "published": "2026.04.10",
    "image": "Alteration_tsunami_Manual_firing_mode.png",
    "price": "245 000 水晶",
-   "container": "",
+   "container": "rare",
    "desc": "禁用第二根炮管的自动射击。在此模式下，射击控制单元的工作方式与任何其他炮塔相同。如果你不想改变使用习惯，这将非常方便。",
    "pro": [
     "装填时间：-25%"
@@ -3897,7 +3976,7 @@
     "弹药数量：=1",
     "额外伤害：无"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/b/b9/Alteration_tsunami_Manual_firing_mode.png"
   },
   {
    "turret": "海啸",
@@ -3906,7 +3985,7 @@
    "published": "2026.04.10",
    "image": "Alteration_tsunami_Explosive_shells.png",
    "price": "245 000 水晶",
-   "container": "",
+   "container": "rare",
    "desc": "标准射击可以对多个目标造成伤害。由于炮塔口径有限，爆炸半径不是很大。但效果足以将敌人的数量优势反制其身。",
    "pro": [
     "增加溅射伤害：",
@@ -3921,7 +4000,7 @@
     "增加自伤",
     "炮弹跳弹已禁用"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/a/a9/Alteration_tsunami_Explosive_shells.png"
   },
   {
    "turret": "海啸",
@@ -3930,14 +4009,14 @@
    "published": "2026.04.10",
    "image": "Alteration_tsunami_Tungsten_shells.png",
    "price": "245 000 水晶",
-   "container": "",
+   "container": "rare",
    "desc": "标准射击具有更好的跳弹效果。巧妙运用这些炮弹可以将局部优势转变为决定性胜势。",
    "pro": [
     "最大跳弹次数：=2",
     "最小跳弹角度：=5°"
    ],
    "con": [],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/8/8b/Alteration_tsunami_Tungsten_shells.png"
   },
   {
    "turret": "海啸",
@@ -3946,16 +4025,17 @@
    "published": "2026.04.10",
    "image": "Alteration_tsunami_Incendiary_shells.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "暴击命中点燃目标。",
    "pro": [
     "暴击命中对敌方坦克施加状态效果 “着火”",
-    "  持续时间：=4 秒"
+    "  持续时间：=4 秒",
+    "暴击率：+8% 最大和初始暴击率改变了 +10% — 从 18% 到 19.8%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +8% — 从 15.25% 到 16.53%。（i）"
    ],
    "con": [
     "暴击伤害：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/4/49/Alteration_tsunami_Incendiary_shells.png"
   },
   {
    "turret": "海啸",
@@ -3964,16 +4044,17 @@
    "published": "2026.04.10",
    "image": "Alteration_tsunami_Cryo_shells.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "暴击命中冻结目标。",
    "pro": [
     "暴击命中对敌方坦克施加状态效果 “冷冻”",
-    "  持续时间：=10 秒"
+    "  持续时间：=10 秒",
+    "暴击率：+8% 最大和初始暴击率改变了 +10% — 从 18% 到 19.8%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +8% — 从 15.25% 到 16.53%。（i）"
    ],
    "con": [
     "暴击伤害：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/0/0c/Alteration_tsunami_Cryo_shells.png"
   },
   {
    "turret": "海啸",
@@ -3982,16 +4063,17 @@
    "published": "2026.04.10",
    "image": "Alteration_tsunami_Lightning_shells.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "暴击命中禁用目标的道具。",
    "pro": [
     "暴击命中对敌方坦克施加状态效果 “电磁脉冲”",
-    "  持续时间：=2 秒"
+    "  持续时间：=2 秒",
+    "暴击率：+8% 最大和初始暴击率改变了 +10% — 从 18% 到 19.8%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +8% — 从 15.25% 到 16.53%。（i）"
    ],
    "con": [
     "暴击伤害：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/f/fe/Alteration_tsunami_Lightning_shells.png"
   },
   {
    "turret": "海啸",
@@ -4000,16 +4082,17 @@
    "published": "2026.04.10",
    "image": "Alteration_tsunami_Shock_shells.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "暴击命中击晕目标。",
    "pro": [
     "暴击命中对敌方坦克施加状态效果 “眩晕”",
-    "  持续时间：=1 秒"
+    "  持续时间：=1 秒",
+    "暴击率：+8% 最大和初始暴击率改变了 +10% — 从 18% 到 19.8%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +8% — 从 15.25% 到 16.53%。（i）"
    ],
    "con": [
     "暴击伤害：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/a/a0/Alteration_tsunami_Shock_shells.png"
   },
   {
    "turret": "海啸",
@@ -4018,16 +4101,17 @@
    "published": "2026.04.10",
    "image": "Alteration_tsunami_Armor_piercing_shells.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "暴击命中破坏目标的防御。",
    "pro": [
     "暴击命中对敌方坦克施加状态效果 “穿甲”",
-    "  持续时间：=5 秒"
+    "  持续时间：=5 秒",
+    "暴击率：+8% 最大和初始暴击率改变了 +10% — 从 18% 到 19.8%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +8% — 从 15.25% 到 16.53%。（i）"
    ],
    "con": [
     "暴击伤害：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/4/45/Alteration_tsunami_Armor_piercing_shells.png"
   },
   {
    "turret": "海啸",
@@ -4036,7 +4120,7 @@
    "published": "2026.04.10",
    "image": "Alteration_tsunami_Jamming_shells.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "击中敌人会锁定终极技能和无人机的使用。",
    "pro": [
     "每发炮弹命中对敌方坦克施加状态效果 “干扰器”",
@@ -4045,7 +4129,7 @@
    "con": [
     "暴击伤害：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/7/72/Alteration_tsunami_Jamming_shells.png"
   },
   {
    "turret": "海啸",
@@ -4064,9 +4148,10 @@
     "  “干扰器”：=3 秒"
    ],
    "con": [
-    "暴击伤害：-90%"
+    "暴击伤害：-90%",
+    "暴击率：-12% 最大和初始暴击率改变了 -14% — 从 18% 到 15.48%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 -12% — 从 15.25% 到 13.4%。（i）"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/c/c4/Alteration_tsunami_Pulsar.png"
   },
   {
    "turret": "海啸",
@@ -4075,7 +4160,7 @@
    "published": "2026.05.15",
    "image": "Alteration_tsunami_Camper.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "当坦克受损最轻时增加炮塔伤害。\n伤害提升调制器的备用电池，通过带有 AI 元素的控制系统与主电源并联。该系统允许在超出伤害调制器标准能力的情况下安全提高炮塔伤害，但前提是保持系统完整性。如果人工智能怀疑坦克底盘失去了完整性，备用电池将被立即断开。当然，这是为了避免出现保修情况。",
    "pro": [
     "标准伤害：+90% 伤害提升仅对标准伤害生效。（i）"
@@ -4084,7 +4169,7 @@
     "当生命值：≤95% 时伤害加成失效",
     "受到状态效果 “冷冻”影响时效果失效"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/2/28/Alteration_tsunami_Camper.png"
   },
   {
    "turret": "海啸",
@@ -4093,7 +4178,7 @@
    "published": "2026.05.29",
    "image": "Alteration_tsunami_Duplet_firing_mode.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "两根炮管同时射击。\n解除了两门炮塔机构同时工作的限制。\n在坦克平均预期阵亡时间之前，98.46% 的情况下运行正常。",
    "pro": [
     "两发之间的间隔时间：-92%",
@@ -4103,7 +4188,7 @@
     "装填时间：+15%",
     "炮弹冲击力：-25%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/3/30/Alteration_tsunami_Duplet_firing_mode.png"
   },
   {
    "turret": "海啸",
@@ -4112,7 +4197,7 @@
    "published": "2026.07.03",
    "image": "Alteration_tsunami_Megatsunami.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "增加炮塔伤害并减慢射击速度。\n将中口径炮管改装为大口径。为了改善炮管冷却，不得不降低炮塔的射速。",
    "pro": [
     "伤害：+100%",
@@ -4131,7 +4216,7 @@
     "两发之间的间隔时间：+50%",
     "最小跳弹角度：=90°"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/8/88/Alteration_tsunami_Megatsunami.png"
   },
   {
    "turret": "海啸",
@@ -4140,7 +4225,7 @@
    "published": "2026.07.24",
    "image": "Alteration_tsunami_triplet_firing_mode.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "炮塔连续进行三次射击而不是两次。\n集成了利用两门炮塔后坐能量的特殊推弹器。有了它，在第二门炮塔射击的同时第一门炮塔就能完成装填。",
    "pro": [
     "弹药数量：=3",
@@ -4151,7 +4236,7 @@
     "装填时间：+25%",
     "额外伤害：无"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/b/be/Alteration_tsunami_triplet_firing_mode.png"
   },
   {
    "turret": "海啸",
@@ -4172,7 +4257,7 @@
     "装填时间：+100%",
     "炮弹冲击力：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/a/ab/Alteration_tsunami_Autocannon.png"
   },
   {
    "turret": "海啸",
@@ -4191,7 +4276,7 @@
    "con": [
     "两次射击之间的间隔：+100%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/b/b2/Alteration_tsunami_Sorted_Ammunition.png"
   },
   {
    "turret": "海啸",
@@ -4209,7 +4294,7 @@
    "con": [
     "额外伤害：无"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/7/74/Alteration_tsunami_Adaptive_reload.png"
   },
   {
    "turret": "海啸",
@@ -4227,7 +4312,7 @@
     "回转加速度：+15%"
    ],
    "con": [],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/9/9d/Alteration_tsunami_Excelsior.png"
   },
   {
    "turret": "海啸",
@@ -4242,10 +4327,11 @@
     "获得的声望分数：+40%",
     "伤害：+15%",
     "暴击伤害：+15%",
+    "暴击率：+24% 最大和初始暴击率改变了 +30% — 从 18% 到 23.4%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +24% — 从 15.25% 到 18.96%。（i）",
     "自动瞄准俯仰角：+15%"
    ],
    "con": [],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/4/4a/Alteration_tsunami_Phoenix.png"
   },
   {
    "turret": "蝎子",
@@ -4254,7 +4340,7 @@
    "published": "2022.06.24",
    "image": "Alteration_scorpion_Adrenaline.png",
    "price": "245 000 水晶",
-   "container": "",
+   "container": "rare",
    "desc": "当坦克严重受损时提升炮塔伤害。\n高额伤害调制器的备用电池。仅在最极端的情况下（即坦克底盘严重受损时）才会启动。同时由两个电源为伤害调制器供电并不安全——可能会发生爆炸。显然，只有在严重受损时才允许激活的要求，是为了规避保修责任。",
    "pro": [
     "基础与暴击伤害：",
@@ -4264,7 +4350,7 @@
     "伤害加成仅在生命值满足以下条件时激活：≤20%",
     "受到状态效果 “冷冻”影响时效果失效"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/e/e0/Alteration_scorpion_Adrenaline.png"
   },
   {
    "turret": "蝎子",
@@ -4273,7 +4359,7 @@
    "published": "2022.06.24",
    "image": "Alteration_scorpion_Exploding_shells.png",
    "price": "245 000 水晶",
-   "container": "",
+   "container": "rare",
    "desc": "添加溅射伤害。炮弹速度降低。\n将超高速动能弹替换为飞行稍缓的高爆破片弹。主炮如今能够同时杀伤成群的多个敌人。",
    "pro": [
     "中等爆炸伤害半径：2 米",
@@ -4284,7 +4370,7 @@
     "炮弹末速：-50%",
     "炮弹反弹特性：无"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/8/8f/Alteration_scorpion_Exploding_shells.png"
   },
   {
    "turret": "蝎子",
@@ -4293,14 +4379,14 @@
    "published": "2022.06.24",
    "image": "Alteration_scorpion_Exploding_warheads.png",
    "price": "245 000 水晶",
-   "container": "",
+   "container": "rare",
    "desc": "火箭弹的聚能破甲战斗部被替换为广角高爆破片弹头。导弹的爆炸溅射范围显著扩张，对扎堆聚集的敌人群体构成毁灭性威胁。",
    "pro": [
     "中等爆炸伤害半径：3 米",
     "极限爆炸伤害半径：10 米"
    ],
    "con": [],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/e/e6/Alteration_scorpion_Exploding_warheads.png"
   },
   {
    "turret": "蝎子",
@@ -4309,7 +4395,7 @@
    "published": "2022.06.24",
    "image": "Alteration_scorpion_Wolfpack_launcher.png",
    "price": "245 000 水晶",
-   "container": "",
+   "container": "rare",
    "desc": "导弹飞行速度及单发发射间隔略有微调增加。\n机动性更强且速度飞快的追猎导弹，专门为迅捷截杀机动目标量身定制。对手几乎无从闪避规避，极大简化了战场收割补刀流程。",
    "pro": [
     "导弹最大速度：=50 米/秒"
@@ -4317,7 +4403,7 @@
    "con": [
     "齐射发射间隔：+20%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/9/93/Alteration_scorpion_Wolfpack_launcher.png"
   },
   {
    "turret": "蝎子",
@@ -4326,19 +4412,20 @@
    "published": "2022.10.14",
    "image": "Alteration_scorpion_Incendiary_shells.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "主炮暴击弹药与副炮火箭弹均注入了高烈度纵火试剂，命中触发展开剧烈燃烧并点燃目标。",
    "pro": [
     "暴击命中与导弹命中均对敌方坦克施加状态效果 “着火”",
     "  持续时间：",
     "    导弹伤害：=1 秒",
     "    暴击伤害：=4 秒",
-    "导弹溅射施加状态效果半径：5 米"
+    "导弹溅射施加状态效果半径：5 米",
+    "暴击率：+8% 最大和初始暴击率改变了 +10% — 从 23% 到 25.3%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +8% — 从 18.7% 到 20.19%。（i）"
    ],
    "con": [
     "暴击伤害：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/b/b5/Alteration_scorpion_Incendiary_shells.png"
   },
   {
    "turret": "蝎子",
@@ -4347,19 +4434,20 @@
    "published": "2022.10.21",
    "image": "Alteration_scorpion_Cryo_shells.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "用特制低温冷冻胶囊替换常规弹药。暴击直击以及火箭齐射不仅能造成稳定伤害，还能瞬间冰封减速目标。",
    "pro": [
     "暴击命中与导弹命中均对敌方坦克施加状态效果 “冷冻”",
     "  持续时间：",
     "    导弹伤害：=1 秒",
     "    暴击伤害：=10 秒",
-    "导弹溅射施加状态效果半径：5 米"
+    "导弹溅射施加状态效果半径：5 米",
+    "暴击率：+8% 最大和初始暴击率改变了 +10% — 从 23% 到 25.3%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +8% — 从 18.7% 到 20.19%。（i）"
    ],
    "con": [
     "暴击伤害：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/2/27/Alteration_scorpion_Cryo_shells.png"
   },
   {
    "turret": "蝎子",
@@ -4368,19 +4456,20 @@
    "published": "2023.01.13",
    "image": "Alteration_scorpion_EMP_shells.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "炮塔炮管与发射巢加装电磁线圈。主炮暴击直射与副炮火箭齐射均能让敌人的生效道具全部断电失效。",
    "pro": [
     "暴击命中与导弹命中均对敌方坦克施加状态效果 “电磁脉冲”",
     "  持续时间：",
     "    导弹伤害：=1 秒",
     "    暴击伤害：=2 秒",
-    "导弹溅射施加状态效果半径：5 米"
+    "导弹溅射施加状态效果半径：5 米",
+    "暴击率：+8% 最大和初始暴击率改变了 +10% — 从 23% 到 25.3%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +8% — 从 18.7% 到 20.19%。（i）"
    ],
    "con": [
     "暴击伤害：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/d/d6/Alteration_scorpion_EMP_shells.png"
   },
   {
    "turret": "蝎子",
@@ -4389,19 +4478,20 @@
    "published": "2023.02.22",
    "image": "Alteration_scorpion_Stun_shells.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "炮管加载额外冲击引信，使得射出的炮弹具备排山倒海般的撞击力。主炮暴击与导弹齐射均能令敌人彻底陷入定身眩晕。",
    "pro": [
     "暴击命中与导弹命中均对敌方坦克施加状态效果 “眩晕”",
     "  持续时间：",
     "    导弹伤害：=0.4 秒",
     "    暴击伤害：=2 秒",
-    "导弹溅射施加状态效果半径：5 米"
+    "导弹溅射施加状态效果半径：5 米",
+    "暴击率：+8% 最大和初始暴击率改变了 +10% — 从 23% 到 25.3%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +8% — 从 18.7% 到 20.19%。（i）"
    ],
    "con": [
     "暴击伤害：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/7/7f/Alteration_scorpion_Stun_shells.png"
   },
   {
    "turret": "蝎子",
@@ -4410,19 +4500,20 @@
    "published": "2022.12.16",
    "image": "Alteration_scorpion_Armor_piercing_shells.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "蝎子配备了专用的重型穿甲弹药。主炮暴击直击以及火箭齐射命中都将彻底瓦解敌人的护甲防御。",
    "pro": [
     "暴击命中与导弹命中均对敌方坦克施加状态效果 “穿甲”",
     "  持续时间：",
     "    导弹伤害：=1 秒",
     "    暴击伤害：=10 秒",
-    "导弹溅射施加状态效果半径：5 米"
+    "导弹溅射施加状态效果半径：5 米",
+    "暴击率：+8% 最大和初始暴击率改变了 +10% — 从 23% 到 25.3%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +8% — 从 18.7% 到 20.19%。（i）"
    ],
    "con": [
     "暴击伤害：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/2/29/Alteration_scorpion_Armor_piercing_shells.png"
   },
   {
    "turret": "蝎子",
@@ -4431,7 +4522,7 @@
    "published": "2023.06.23",
    "image": "Alteration_scorpion_Jamming_shells.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "特制弹药内部密密麻麻塞满了镀铝玻璃纤维。击中目标后会爆开形成一团微型干扰尘雾，彻底瘫痪敌方的终极技能调控系统。",
    "pro": [
     "任何命中均会对敌方坦克施加状态效果 “干扰器”",
@@ -4444,7 +4535,7 @@
    "con": [
     "暴击伤害：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/8/86/Alteration_scorpion_Jamming_shells.png"
   },
   {
    "turret": "蝎子",
@@ -4463,9 +4554,10 @@
     "  “干扰器”：=5 秒"
    ],
    "con": [
-    "暴击伤害：-90%"
+    "暴击伤害：-90%",
+    "暴击率：-7% 最大和初始暴击率改变了 -8% — 从 23% 到 21.16%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 -7% — 从 18.7% 到 17.46%。（i）"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/6/6c/Alteration_scorpion_Pulsar.png"
   },
   {
    "turret": "蝎子",
@@ -4474,7 +4566,7 @@
    "published": "2025.08.29",
    "image": "Alteration_scorpion_Camper.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "当坦克受损极微时提升炮塔伤害。\n连接在主电源旁的高额伤害调制器备用电池，通过搭载人工智能元件的控制系统进行管理。该系统可以在确保系统完整性的前提下，安全地将炮塔伤害提升至超越标准调制器的水平。如果人工智能检测到底盘完整性受损，备用电池将被立即切断。当然，这一切都是为了避免产生保修纠纷。",
    "pro": [
     "基础伤害：+90% 伤害提升仅对基础伤害有效。（i）"
@@ -4483,7 +4575,7 @@
     "伤害加成在生命值满足以下条件时失效：≤95%",
     "受到状态效果 “冷冻”影响时效果失效"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/a/a1/Alteration_scorpion_Camper.png"
   },
   {
    "turret": "蝎子",
@@ -4492,7 +4584,7 @@
    "published": "2022.11.21",
    "image": "Alteration_scorpion_Tornado_launcher.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "单次齐射可倾泻出数量极为庞大的高机动导弹，导弹发射间隔更短，但瞄准锁定目标需要花费更多时间。\n为了向敌人倾泻更多拥有更广爆炸杀伤范围的导弹，不得不牺牲了一定的瞄准锁定速度。为弥补这一点，加装了特制强化驱动装置，减少在瞄准过程中因轻微扰动而丢失目标的几率。",
    "pro": [
     "导弹伤害：+50%",
@@ -4509,7 +4601,7 @@
     "瞄准时间：+50%",
     "导弹初始角速度：=80 度/秒"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/0/00/Alteration_scorpion_Tornado_launcher.png"
   },
   {
    "turret": "蝎子",
@@ -4518,7 +4610,7 @@
    "published": "2022.07.04",
    "image": "Alteration_scorpion_Swarm_launcher.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "导弹数量大幅增加，瞄准锁定耗时与发射间隔大幅压缩。\n专为用密集如雨的导弹压制倾泻火力、撕碎敌军防线而研发的特别战术改装。",
    "pro": [
     "单次齐射导弹数量：=20",
@@ -4531,7 +4623,7 @@
    "con": [
     "导弹最大速度：-20%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/3/3b/Alteration_scorpion_Swarm_launcher.png"
   },
   {
    "turret": "蝎子",
@@ -4540,7 +4632,7 @@
    "published": "2022.11.15",
    "image": "Alteration_scorpion_Uranium_shells.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "贫铀弹药惊人的材质密度使其能够高效地发生折射反弹。考虑到此类弹药的极度危险性，弹药架进行了极其严密的防护分类装填。确保每隔数发直接命中必定百分之百打出暴击杀伤。",
    "pro": [
     "最大反弹次数：+2",
@@ -4554,7 +4646,7 @@
    "con": [
     "初始基础暴击率：=-100%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/b/b8/Alteration_scorpion_Uranium_shells.png"
   },
   {
    "turret": "蝎子",
@@ -4563,7 +4655,7 @@
    "published": "2022.11.21",
    "image": "Alteration_scorpion_Spear_launcher.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "大幅改良的高速导弹换弹极快，能够瞬间飞临目标头顶。单次齐射的载弹量有所精简。\n安装高精度超高速导弹。风驰电掣的速度配合超卓的机动性，让这类导弹即使面对极速狂飙的目标也能自高空瞬杀而下。更庞大复杂的舵面系统占用了发射巢更多空间，因此单次齐射数量被压缩到了极致，但下一波打击的准备时间也大大加快。",
    "pro": [
     "齐射重新装填时间：-20%",
@@ -4578,7 +4670,7 @@
     "导弹加速时间：=1 秒",
     "导弹初始角速度：=30 度/秒"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/6/64/Alteration_scorpion_Spear_launcher.png"
   },
   {
    "turret": "蝎子",
@@ -4587,7 +4679,7 @@
    "published": "2026.02.20",
    "image": "Alteration_scorpion_Vacuum_shell.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "炮弹在极大范围内造成毁伤。基础直接命中伤害降低，但目标离落点爆心越远，受到的实际伤害反而越加狂暴。\n这种炮弹内部的真实构造属于最高机密。据开发者声称，里面装填的是极纯净的液态真空。无论原理如何，这种炮弹爆炸时，目标距离爆心越远，受到的伤害反而越大。",
    "pro": [
     "极限爆炸伤害半径：12 米",
@@ -4599,7 +4691,7 @@
    "con": [
     "基础伤害：-15%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/2/20/Alteration_scorpion_Vacuum_shell.png"
   },
   {
    "turret": "蝎子",
@@ -4616,7 +4708,7 @@
     "回转加速度：+15%"
    ],
    "con": [],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/f/f6/Alteration_scorpion_Excelsior.png"
   },
   {
    "turret": "蝎子",
@@ -4631,10 +4723,11 @@
     "获得的声望分数：+40%",
     "基础伤害：+15%",
     "暴击伤害：+15%",
+    "暴击率：+23% 最大和初始暴击率改变了 +30% — 从 23% 到 29.9%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +23% — 从 18.7% 到 23.02%。（i）",
     "自动瞄准仰角和俯角：+15%"
    ],
    "con": [],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/3/3f/Alteration_scorpion_Phoenix.png"
   },
   {
    "turret": "马格南",
@@ -4643,7 +4736,7 @@
    "published": "2020.06.04",
    "image": "Alteration_magnum_Adrenaline.png",
    "price": "245 000 水晶",
-   "container": "",
+   "container": "rare",
    "desc": "当坦克严重受损时提升炮塔伤害。\n高额伤害调制器的备用电池。仅在最极端的情况下（即坦克底盘严重受损时）才会启动。同时由两个电源为伤害调制器供电并不安全——可能会发生爆炸。显然，只有在严重受损时才允许激活的要求，是为了规避保修责任。",
    "pro": [
     "基础与暴击伤害：",
@@ -4653,7 +4746,7 @@
     "伤害加成仅在生命值满足以下条件时激活：≤20%",
     "受到状态效果 “冷冻”影响时效果失效"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/1/1d/Alteration_magnum_Adrenaline.png"
   },
   {
    "turret": "马格南",
@@ -4662,14 +4755,14 @@
    "published": "2018.10.31",
    "image": "Alteration_magnum_Reinforced_gun_carriage.png",
    "price": "245 000 水晶",
-   "container": "",
+   "container": "rare",
    "desc": "将炮塔旋转结构转换为炮管仰角调节机制。允许从高空曲射覆盖打击敌人，但水平射击方向只能通过整个底盘的旋转来完成。",
    "pro": [
     "操作模式：垂直瞄准",
     "炮弹受重力影响：—50%"
    ],
    "con": [],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/2/2b/Alteration_magnum_Reinforced_gun_carriage.png"
   },
   {
    "turret": "马格南",
@@ -4678,7 +4771,7 @@
    "published": "2020.10.29",
    "image": "Alteration_magnum_Harpoon.png",
    "price": "245 000 水晶",
-   "container": "",
+   "container": "rare",
    "desc": "将炮管倾角固定为 1°，从而将马格南从曲射自行炮塔转变为常规直瞄炮塔。装填时间和炮弹飞行速度有所增加。爆炸溅射伤害、暴击伤害作用半径以及蓄力速度有所降低。击退冲击力提高。\n\n采用固定垂直角度游玩马格南的改装套件。你可以像操控常规坦克炮一样随心旋转瞄准，获得宛如中世纪重型攻城加农炮般强横的直射火力。",
    "pro": [
     "固定炮管仰角：=1°",
@@ -4697,7 +4790,7 @@
     "暴击伤害半径：-60%",
     "后坐力：+50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/9/9f/Alteration_magnum_Harpoon.png"
   },
   {
    "turret": "马格南",
@@ -4706,14 +4799,14 @@
    "published": "2018.10.31",
    "image": "Alteration_magnum_Automated_gunpowder_loading_mechanism.png",
    "price": "245 000 水晶",
-   "container": "",
+   "container": "rare",
    "desc": "改为垂直仰角控制，同时加快出膛威力的蓄力速度。然而这会使得精准掌握所需的射击力度变得更加困难，容易出现打过头或射程不足的情况。",
    "pro": [
     "操作模式：垂直瞄准",
     "蓄能时间：–15%"
    ],
    "con": [],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/5/5a/Alteration_magnum_Automated_gunpowder_loading_mechanism.png"
   },
   {
    "turret": "马格南",
@@ -4722,16 +4815,17 @@
    "published": "2023.03.17",
    "image": "Alteration_magnum_Incendiary_core.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "暴击射击会引燃爆炸半径内的所有目标。\n高爆榴弹配备了纵火弹芯。爆炸时炮弹会将引燃物质飞溅向周围，点燃坦克。对手将需要一整支消防队才能熄灭这场炽热的火雨。",
    "pro": [
     "暴击命中对 10 米半径内的敌方坦克施加状态效果 “着火”",
-    "  持续时间：=10 秒"
+    "  持续时间：=10 秒",
+    "暴击率：+8% 最大和初始暴击率改变了 +10% — 从 23% 到 25.3%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +8% — 从 18.7% 到 20.19%。（i）"
    ],
    "con": [
     "暴击伤害：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/0/0d/Alteration_magnum_Incendiary_core.png"
   },
   {
    "turret": "马格南",
@@ -4740,16 +4834,17 @@
    "published": "2024.06.07",
    "image": "Alteration_magnum_Cryo_core.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "将标准破甲弹替换为氟利昂充填的特种炮弹。暴击命中时彻底冻结目标。",
    "pro": [
     "暴击伤害对 10 米半径内的敌方坦克施加状态效果 “冷冻”",
-    "  持续时间：=8 秒"
+    "  持续时间：=8 秒",
+    "暴击率：+8% 最大和初始暴击率改变了 +10% — 从 23% 到 25.3%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +8% — 从 18.7% 到 20.19%。（i）"
    ],
    "con": [
     "暴击伤害：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/b/be/Alteration_magnum_Cryo_core.png"
   },
   {
    "turret": "马格南",
@@ -4758,16 +4853,17 @@
    "published": "2023.07.14",
    "image": "Alteration_magnum_Magnetic_core.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "暴击射击对爆炸半径内的所有目标造成电磁脉冲效果。\n高爆榴弹搭载了电磁核心。其冲击脉冲会导致对手的电子元件瞬时短路，在短时间内禁用并阻断所有道具的使用。",
    "pro": [
     "暴击命中对 10 米半径内的敌方坦克施加状态效果 “电磁脉冲”",
-    "  持续时间：=3 秒"
+    "  持续时间：=3 秒",
+    "暴击率：+8% 最大和初始暴击率改变了 +10% — 从 23% 到 25.3%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +8% — 从 18.7% 到 20.19%。（i）"
    ],
    "con": [
     "暴击伤害：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/2/26/Alteration_magnum_Magnetic_core.png"
   },
   {
    "turret": "马格南",
@@ -4776,16 +4872,17 @@
    "published": "2024.03.06",
    "image": "Alteration_magnum_Stunning_core.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "暴击伤害会对敌方坦克施加短暂的“眩晕”状态效果。\n高爆榴弹装载了超声波弹芯。它能瞬间定身对手，并在一段时间内剥夺其射击、激活道具、使用终极技能或自毁的能力。",
    "pro": [
     "暴击命中对 10 米半径内的敌方坦克施加状态效果 “眩晕”",
-    "  持续时间：=1.5 秒"
+    "  持续时间：=1.5 秒",
+    "暴击率：+8% 最大和初始暴击率改变了 +10% — 从 23% 到 25.3%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +8% — 从 18.7% 到 20.19%。（i）"
    ],
    "con": [
     "暴击伤害：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/a/ad/Alteration_magnum_Stunning_core.png"
   },
   {
    "turret": "马格南",
@@ -4794,16 +4891,17 @@
    "published": "2020.10.29",
    "image": "Alteration_magnum_Armor_piercing_core.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "暴击射击会彻底瓦解爆炸范围内目标的防御装甲。高爆榴弹配备了超高密度的穿甲弹芯。爆炸时破片向四方激射，能击碎敌人的外挂护甲，完全消除坦克上的任何防御增益。",
    "pro": [
     "暴击命中对 10 米半径内的敌方坦克施加状态效果 “穿甲”",
-    "  持续时间：=9 秒"
+    "  持续时间：=9 秒",
+    "暴击率：+8% 最大和初始暴击率改变了 +10% — 从 23% 到 25.3%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +8% — 从 18.7% 到 20.19%。（i）"
    ],
    "con": [
     "暴击伤害：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/9/92/Alteration_magnum_Armor_piercing_core.png"
   },
   {
    "turret": "马格南",
@@ -4812,7 +4910,7 @@
    "published": "2023.11.10",
    "image": "Alteration_magnum_Jammer_core.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "每一次射击都会让爆炸范围内的所有目标陷入“干扰器”状态。产生暴击伤害时，干扰持续时间进一步延长。\n高爆榴弹装有电磁干扰弹芯，其引发的电磁杂波能够阻断对手释放终极技能，并暂时禁用无人机及其附带的各种强力被动。",
    "pro": [
     "普通及暴击命中均对 10 米半径内的敌方坦克施加状态效果 “干扰器”",
@@ -4823,7 +4921,7 @@
    "con": [
     "暴击伤害：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/3/3b/Alteration_magnum_Jammer_core.png"
   },
   {
    "turret": "马格南",
@@ -4842,9 +4940,10 @@
     "  “干扰器”：=12 秒"
    ],
    "con": [
-    "暴击伤害：-90%"
+    "暴击伤害：-90%",
+    "暴击率：-7% 最大和初始暴击率改变了 -8% — 从 23% 到 21.16%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 -7% — 从 18.7% 到 17.46%。（i）"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/d/d9/Alteration_magnum_Pulsar.png"
   },
   {
    "turret": "马格南",
@@ -4853,7 +4952,7 @@
    "published": "2025.05.30",
    "image": "Alteration_magnum_Camper.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "当坦克受损极微时提升炮塔伤害。\n连接在主电源旁的高额伤害调制器备用电池，通过搭载人工智能元件的控制系统进行管理。该系统可以在确保系统完整性的前提下，安全地将炮塔伤害提升至超越标准调制器的水平。如果人工智能检测到底盘完整性受损，备用电池将被立即切断。当然，这一切都是为了避免产生保修纠纷。",
    "pro": [
     "基础伤害：+90% 伤害提升仅对基础伤害有效。（i）"
@@ -4862,7 +4961,7 @@
     "伤害加成在生命值满足以下条件时失效：≤95%",
     "受到状态效果 “冷冻”影响时效果失效"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/5/52/Alteration_magnum_Camper.png"
   },
   {
    "turret": "马格南",
@@ -4871,7 +4970,7 @@
    "published": "2018.10.31",
    "image": "Alteration_magnum_Mortar.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "操作模式采用垂直瞄准。炮弹落点处会布设一枚地雷。暴击伤害半径明显减小。\n转换为仰角瞄准模式，并将常规弹药换装为地雷。当炮弹直接击中敌方坦克时会瞬间引爆；如果未能直接命中，地雷将留在弹着点等待倒霉鬼踩上去。",
    "pro": [
     "操作模式：垂直瞄准",
@@ -4880,7 +4979,7 @@
    "con": [
     "暴击伤害半径：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/3/3b/Alteration_magnum_Mortar.png"
   },
   {
    "turret": "马格南",
@@ -4889,7 +4988,7 @@
    "published": "2023.09.01",
    "image": "Alteration_magnum_Vacuum_core.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "目标离爆心越远，受到的伤害反而越大。直接命中造成的伤害降低。高爆弹搭载了真空核心。其内部的具体物质属于最高机密。据开发者宣称，里面封存着纯度极高的液态真空。无论原理如何，该弹药爆炸产生的杀伤力会随距离弹着点越远而呈几何级数激增，但直接命中的基础伤害有所削减。",
    "pro": [
     "中等爆炸伤害半径：15 米",
@@ -4898,7 +4997,7 @@
    "con": [
     "伤害：-45%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/9/99/Alteration_magnum_Vacuum_core.png"
   },
   {
    "turret": "马格南",
@@ -4907,7 +5006,7 @@
    "published": "2024.09.06",
    "image": "Alteration_magnum_Bombard.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "炮管初始及最低仰角被强制设为 45 度。最小与最大炮弹速度降低。发射前的重新装填和蓄力时间大幅缩短。\n马格南变身成为在掩体后隔山打牛的强力曲射炮塔。使用此装置将彻底无法进行水平直射——炮管永远处于 45 度或更高的昂扬姿态。得益于这种弹道弧度，炮弹能够精准越过各类高大屏障从天而降重创敌人。适当调低的出膛功率能让你更精细地控制炮弹抛物线，而超快装填则能带来漫天倾泻的毁灭性“炮火弹雨”。",
    "pro": [
     "操作模式：垂直瞄准",
@@ -4921,7 +5020,7 @@
     "初始炮管仰角：45°",
     "炮弹受重力影响：+50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/a/ab/Alteration_magnum_Bombard.png"
   },
   {
    "turret": "马格南",
@@ -4930,7 +5029,7 @@
    "published": "2024.11.08",
    "image": "Alteration_magnum_Destroyer.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "基础和暴击伤害均大幅提升。冲击力、爆炸威力和后坐力显著增加。重新装填时间变得极为漫长。炮塔回转速度、弹丸飞行速度和爆炸半径均有削减。\n该装置将炮塔打造成了货真价实的重型攻城要塞炮，一击便能让敌人粉身碎骨。炮弹拥有摧山断岳的毁灭力！但众所周知，欲承其重必担其险——超重型弹药的代价是漫长的重新装填。开火间隙切记寻找安全掩体规避风险！",
    "pro": [
     "固定炮管仰角：=6°",
@@ -4951,7 +5050,7 @@
     "后坐力：+33%",
     "完全、中等和最小爆炸伤害半径：-55%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/2/2e/Alteration_magnum_Destroyer.png"
   },
   {
    "turret": "马格南",
@@ -4960,7 +5059,7 @@
    "published": "2025.12.26",
    "image": "Alteration_magnum_Carronade.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "通过牺牲单发伤害大幅换取炮塔的射击速度。\n\n适配此版本马格南的炮弹减少了内置爆炸药量，从而节省了大量弹重。这带来了更加出色的射速表现、轻柔平缓的后坐力、快如疾风的瞄准调炮能力以及极高密度的饱和火力网。“卡隆炮”在较近距离交火时的压制力远超普通马格南，但在超远距离打击上则对射手的抛物线预判提出了更高要求。",
    "pro": [
     "重新装填时间：-60%",
@@ -4973,7 +5072,7 @@
     "伤害：-35%",
     "最大炮弹速度：=100 米/秒"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/5/50/Alteration_magnum_Carronade.png"
   },
   {
    "turret": "马格南",
@@ -4990,7 +5089,7 @@
     "回转加速度：+15%"
    ],
    "con": [],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/c/c2/Alteration_magnum_Excelsior.png"
   },
   {
    "turret": "马格南",
@@ -5005,10 +5104,11 @@
     "获得的声望分数：+40%",
     "伤害：+15%",
     "暴击伤害：+15%",
+    "暴击率：+23% 最大和初始暴击率改变了 +30% — 从 23% 到 29.9%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +23% — 从 18.7% 到 23.02%。（i）",
     "蓄能时间：-10%"
    ],
    "con": [],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/f/f1/Alteration_magnum_Phoenix.png"
   },
   {
    "turret": "激光炮",
@@ -5017,7 +5117,7 @@
    "published": "2020.06.04",
    "image": "Alteration_railgun_Adrenaline.png",
    "price": "245 000 水晶",
-   "container": "",
+   "container": "rare",
    "desc": "当坦克严重受损时提升炮塔伤害。\n高额伤害调制器的备用电池。仅在最极端的情况下（即坦克底盘严重受损时）才会启动。同时由两个电源为伤害调制器供电并不安全——可能会发生爆炸。显然，只有在严重受损时才允许激活的要求，是为了规避保修责任。",
    "pro": [
     "基础与暴击伤害：",
@@ -5027,7 +5127,7 @@
     "伤害加成仅在生命值满足以下条件时激活：≤20%",
     "受到状态效果 “冷冻”影响时效果失效"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/a/ae/Alteration_railgun_Adrenaline.png"
   },
   {
    "turret": "激光炮",
@@ -5036,7 +5136,7 @@
    "published": "2016.09.22",
    "image": "Alteration_railgun_Round_stabilization.png",
    "price": "245 000 水晶",
-   "container": "",
+   "container": "rare",
    "desc": "瞄准系统会为弹丸选择更可预测的贯穿弹道，从而提高整体穿透效能。弹丸始终造成稳定的贯穿伤害，不受飞行距离以及穿透目标数量的影响。",
    "pro": [
     "穿透后的伤害百分比：=100%",
@@ -5046,7 +5146,7 @@
     "伤害：-5%",
     "暴击伤害：-24%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/3/32/Alteration_railgun_Round_stabilization.png"
   },
   {
    "turret": "激光炮",
@@ -5055,7 +5155,7 @@
    "published": "2016.12.23",
    "image": "Alteration_railgun_Reinforced_aiming_transmission.png",
    "price": "245 000 水晶",
-   "container": "",
+   "container": "rare",
    "desc": "优化瞄准传动装置以实现快速的水平和垂直瞄准。炮塔回转速度显著增加。",
    "pro": [
     "回转速度：+50%",
@@ -5063,7 +5163,7 @@
     "自动瞄准仰角和俯角：+50%"
    ],
    "con": [],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/9/92/Alteration_railgun_Reinforced_aiming_transmission.png"
   },
   {
    "turret": "激光炮",
@@ -5072,7 +5172,7 @@
    "published": "2018.10.31",
    "image": "Alteration_railgun_Electromagnetic_accelerator_scout.png",
    "price": "245 000 水晶",
-   "container": "",
+   "container": "rare",
    "desc": "这种改装能极大助你在快节奏的 1v1 单挑中克敌制胜。更迅捷的蓄力出膛与更短的换弹冷却将成为致胜奇兵。基础与暴击伤害有所下调。",
    "pro": [
     "开火蓄能预热时间：-15%",
@@ -5082,7 +5182,7 @@
     "伤害：-15%",
     "暴击伤害：-15%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/7/72/Alteration_railgun_Electromagnetic_accelerator_scout.png"
   },
   {
    "turret": "激光炮",
@@ -5091,16 +5191,17 @@
    "published": "2021.02.19",
    "image": "Alteration_railgun_Incendiary_shells.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "装置会在发射瞬间直接在导轨管内对炮弹施加超高温加热。暴击命中时，该弹药将点燃目标。",
    "pro": [
     "暴击命中对敌方坦克施加状态效果 “着火” 包括对被贯穿直线上恰好 1 辆坦克生效。（i）",
-    "  持续时间：=4 秒"
+    "  持续时间：=4 秒",
+    "暴击率：+8% 最大和初始暴击率改变了 +10% — 从 23% 到 25.3%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +8% — 从 18.7% 到 20.19%。（i）"
    ],
    "con": [
     "暴击伤害：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/d/d5/Alteration_railgun_Incendiary_shells.png"
   },
   {
    "turret": "激光炮",
@@ -5109,18 +5210,19 @@
    "published": "2021.03.05",
    "image": "Alteration_railgun_Cryo_shells.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "装填冷冻炮弹的激光炮特化版本。每次击中目标均会使其进入深度冷冻状态。暴击命中时，冷冻持续时间显著提升。",
    "pro": [
     "普通及暴击命中均对敌方坦克施加状态效果 “冷冻” 对贯穿直线上的所有坦克均生效。（i）",
     "  持续时间：",
     "    普通射击：=4 秒",
-    "    暴击伤害：=10 秒"
+    "    暴击伤害：=10 秒",
+    "暴击率：+8% 最大和初始暴击率改变了 +10% — 从 23% 到 25.3%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +8% — 从 18.7% 到 20.19%。（i）"
    ],
    "con": [
     "暴击伤害：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/4/4c/Alteration_railgun_Cryo_shells.png"
   },
   {
    "turret": "激光炮",
@@ -5129,16 +5231,17 @@
    "published": "2021.03.05",
    "image": "Alteration_railgun_EMP_shells.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "暴击命中时，炮弹释放剧烈的局部电磁脉冲，令目标正在生效的所有道具瞬间断电失效。",
    "pro": [
     "暴击命中对敌方坦克施加状态效果 “电磁脉冲” 对贯穿直线上的所有坦克均生效。（i）",
-    "  持续时间：=2 秒"
+    "  持续时间：=2 秒",
+    "暴击率：+8% 最大和初始暴击率改变了 +10% — 从 23% 到 25.3%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +8% — 从 18.7% 到 20.19%。（i）"
    ],
    "con": [
     "暴击伤害：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/7/7b/Alteration_railgun_EMP_shells.png"
   },
   {
    "turret": "激光炮",
@@ -5147,16 +5250,17 @@
    "published": "2021.02.19",
    "image": "Alteration_railgun_Stunning_shells.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "重新调配发射前的能量积聚频率，使弹药在暴击命中时瞬间瘫痪定身目标。非常适合打乱敌阵进攻步伐，并在基地防守中发挥无与伦比的定海神针作用。",
    "pro": [
     "暴击命中对敌方坦克施加状态效果 “眩晕” 对贯穿直线上的所有坦克均生效。（i）",
-    "  持续时间：=1 秒"
+    "  持续时间：=1 秒",
+    "暴击率：+8% 最大和初始暴击率改变了 +10% — 从 23% 到 25.3%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +8% — 从 18.7% 到 20.19%。（i）"
    ],
    "con": [
     "暴击伤害：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/1/13/Alteration_railgun_Stunning_shells.png"
   },
   {
    "turret": "激光炮",
@@ -5165,16 +5269,17 @@
    "published": "2020.10.29",
    "image": "Alteration_railgun_Super_piercing_shells.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "仅仅击穿敌方坦克还不够——必须让这记重创成为他们难以磨灭的梦魇。特制穿甲弹能彻底撕碎敌人的装甲防护，其瓦解状态足以维持到下一次致命补枪。直线上串糖葫芦贯穿的多个目标将全部被施加此状态。",
    "pro": [
     "暴击命中对敌方坦克施加状态效果 “穿甲” 对贯穿直线上的所有坦克均生效。（i）",
-    "  持续时间：=5 秒"
+    "  持续时间：=5 秒",
+    "暴击率：+8% 最大和初始暴击率改变了 +10% — 从 23% 到 25.3%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +8% — 从 18.7% 到 20.19%。（i）"
    ],
    "con": [
     "暴击伤害：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/1/11/Alteration_railgun_Super_piercing_shells.png"
   },
   {
    "turret": "激光炮",
@@ -5183,7 +5288,7 @@
    "published": "2022.11.15",
    "image": "Alteration_railgun_Jamming_shells.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "特制弹药内部密密麻麻塞满了镀铝玻璃纤维。击中目标后会爆开形成一团微型干扰尘雾，彻底瘫痪敌方的终极技能调控系统。",
    "pro": [
     "每次命中均会对敌方坦克施加状态效果 “干扰器” 对贯穿直线上的所有坦克均生效。（i）",
@@ -5192,7 +5297,7 @@
    "con": [
     "暴击伤害：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/4/43/Alteration_railgun_Jamming_shells.png"
   },
   {
    "turret": "激光炮",
@@ -5211,9 +5316,10 @@
     "  “干扰器”：=9 秒"
    ],
    "con": [
-    "暴击伤害：-90%"
+    "暴击伤害：-90%",
+    "暴击率：-7% 最大和初始暴击率改变了 -8% — 从 23% 到 21.16%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 -7% — 从 18.7% 到 17.46%。（i）"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/8/8e/Alteration_railgun_Pulsar.png"
   },
   {
    "turret": "激光炮",
@@ -5222,7 +5328,7 @@
    "published": "2025.04.11",
    "image": "Alteration_railgun_Camper.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "当坦克受损极微时提升炮塔伤害。\n连接在主电源旁的高额伤害调制器备用电池，通过搭载人工智能元件的控制系统进行管理。该系统可以在确保系统完整性的前提下，安全地将炮塔伤害提升至超越标准调制器的水平。如果人工智能检测到底盘完整性受损，备用电池将被立即切断。当然，这一切都是为了避免产生保修纠纷。",
    "pro": [
     "基础伤害：+90% 伤害提升仅对基础伤害有效。（i）"
@@ -5231,7 +5337,7 @@
     "伤害加成在生命值满足以下条件时失效：≤95%",
     "受到状态效果 “冷冻”影响时效果失效"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/a/ad/Alteration_railgun_Camper.png"
   },
   {
    "turret": "激光炮",
@@ -5240,17 +5346,18 @@
    "published": "2016.12.23",
    "image": "Alteration_railgun_Large_caliber_shells.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "基础和暴击伤害均提高。重新装填周期变长。\n扩大的加农口径需要更长的时间来装弹和蓄能预热，但显著放大了基础与暴击毁伤表现。",
    "pro": [
     "伤害：+50%",
-    "暴击伤害：+20%"
+    "暴击伤害：+20%",
+    "暴击率：+37% 最大和初始暴击率改变了 +50% — 从 23% 到 34.5%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +37% — 从 18.7% 到 25.65%。（i）"
    ],
    "con": [
     "重新装填时间：+16%",
     "开火蓄能预热时间：+15%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/f/f0/Alteration_railgun_Large_caliber_shells.png"
   },
   {
    "turret": "激光炮",
@@ -5259,7 +5366,7 @@
    "published": "2018.10.31",
    "image": "Alteration_railgun_Shell_destabilization.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "塞进电磁加速轨道深处的一把螺栓和杂乱铜线圈，使得炮弹的最终杀伤分布变得更加混乱无序。常规标准伤害大幅缩水，但一旦触发暴击，其威力将呈现质的暴涨。",
    "pro": [
     "暴击伤害：+20%",
@@ -5269,7 +5376,7 @@
    "con": [
     "伤害：-25%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/2/21/Alteration_railgun_Shell_destabilization.png"
   },
   {
    "turret": "激光炮",
@@ -5278,7 +5385,7 @@
    "published": "2018.10.31",
    "image": "Alteration_railgun_Death_herald_compulsator.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "消灭对手会立即完成下一发的重装。重新装填和预热时间大幅缩短。\n赏金猎人们会对这套改装爱不释手。“死亡使者”的火力极限，仅仅取决于射手迅速锁定新猎物的反应速度。",
    "pro": [
     "重新装填时间：-40%",
@@ -5286,7 +5393,7 @@
     "消灭敌人立即重置并装填完毕炮塔"
    ],
    "con": [],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/4/40/Alteration_railgun_Death_herald_compulsator.png"
   },
   {
    "turret": "激光炮",
@@ -5295,7 +5402,7 @@
    "published": "2018.10.31",
    "image": "Alteration_railgun_Hyperspace_shells.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "命中友军或敌军均可提升伤害，最终威力取决于弹丸贯穿了多少辆战车。开火蓄能预热时间和冲击力降低。\n对于超空间穿透弹而言，路径上的任何坦克——无论是敌军还是友方——都不是障碍，而是加速助推的绝佳跳板。炮塔的杀伤效率随距离拉长而衰减，但每穿透一辆坦克，弹药的破坏力都会大幅递增。由于弹丸的特殊物理性质，它无法推动坦克，且完全没有暴击伤害。",
    "pro": [
     "穿透后的伤害百分比：+200%",
@@ -5305,7 +5412,7 @@
     "冲击力：-100%",
     "暴击伤害：无"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/8/86/Alteration_railgun_Hyperspace_shells.png"
   },
   {
    "turret": "激光炮",
@@ -5314,7 +5421,7 @@
    "published": "2023.02.10",
    "image": "Alteration_railgun_Hyperspeed_shells.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "特殊的空气动力学外形会在空气中产生高摩擦阻力，并有助于汇聚静电能量，从而在弹药远离自身战车前严格限制其近战毁伤。",
    "pro": [
     "较弱伤害百分比：=300%",
@@ -5324,7 +5431,7 @@
    "con": [
     "伤害：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/f/fa/Alteration_railgun_Hyperspeed_shells.png"
   },
   {
    "turret": "激光炮",
@@ -5333,7 +5440,7 @@
    "published": "2023.12.01",
    "image": "Alteration_railgun_Shotgun_shells.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "近距离伤害远高于远距离。基础伤害增加，但杀伤有效射程被压缩。\n对于热衷于近身硬碰硬的激光炮死忠玩家而言是不二之选。部分弹体在出膛瞬间于轨道内剧烈燃烧，化作裹挟炮弹的等离子风暴云团。这赋予了其极其恐怖的贴脸伤害，但等离子云团在远距离会迅速消散，导致远射伤害大幅缩减。",
    "pro": [
     "伤害：+50%",
@@ -5344,7 +5451,7 @@
     "最小伤害距离：-50%",
     "较弱伤害百分比：=25%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/c/cc/Alteration_railgun_Shotgun_shells.png"
   },
   {
    "turret": "激光炮",
@@ -5353,7 +5460,7 @@
    "published": "2025.07.04",
    "image": "Alteration_railgun_Excalibur_shells.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "超绝暴击伤害。暴击概率会随着每一次未暴击射击逐步累计攀升，但在触发一次暴击命中后将重置回初始状态。开火蓄能预热需要稍长的时间。\n坦克重生后的第一击总是伴随着极低的暴击几率。若未触发暴击，第二发将拥有 50% 的暴击率。若第二发依然未能暴击，第三发将拥有几乎百分之百必爆的绝对概率。打空未命中的射击同样被计入累计过程。\n“圣剑”弹药这般超越极限的恐怖破坏力，源于其内置了极具自主性格的高阶人工智能。曾操控过“圣剑”的坦克手们普遍将这种 AI 性格描述为“恶劣”甚至“高傲”。只有极少数能够长期驾驭“圣剑”并彻底激发其恐怖潜能的坦克手，才在玩家群体中被尊称为“王者”——因为唯有他们拥有坚不可摧的意志力，能够忍受并驾驭这门利刃令人抓狂的偏执缺点。\n这些缺点之一，就是即便是第四发射击，也绝不存在绝对百分之百的暴击保证。",
    "pro": [
     "暴击伤害：+129.9%",
@@ -5366,7 +5473,7 @@
     "开火蓄能预热时间：+25%",
     "初始暴击率：=5%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/b/b1/Alteration_railgun_Excalibur_shells.png"
   },
   {
    "turret": "激光炮",
@@ -5375,7 +5482,7 @@
    "published": "2025.12.19",
    "image": "Alteration_railgun_Detonator.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "进行连击射击时大幅提高手榴弹的伤害与引爆半径。连击射击需要使用激光炮的炮火直接射中自身投掷出的手榴弹。\n\n\n要想成功打出引爆手榴弹的绝妙连击，必须同时满足极为苛刻的多重条件：敌人必须处于最佳距离，手榴弹必须处于待爆姿态，激光炮必须充能就绪。这种情况罕见至极；而在空中用激光精准命中手榴弹触发引爆更是难如登天。但只要有了这个装置，所有惊险付出的努力都将获得成倍的震撼回报。\n\n你需要做的，仅仅是一次精准无误的神准命中。仅此一发，便能将对手的反抗意志彻底轰得粉碎。",
    "pro": [
     "连击射击伤害：+100%",
@@ -5386,7 +5493,7 @@
     "炮塔回转加速度：+100%"
    ],
    "con": [],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/f/f7/Alteration_railgun_Detonator.png"
   },
   {
    "turret": "激光炮",
@@ -5403,7 +5510,7 @@
     "回转加速度：+15%"
    ],
    "con": [],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/c/cd/Alteration_railgun_Excelsior.png"
   },
   {
    "turret": "激光炮",
@@ -5418,11 +5525,12 @@
     "获得的声望分数：+40%",
     "伤害：+15%",
     "暴击伤害：+15%",
+    "暴击率：+23% 最大和初始暴击率改变了 +30% — 从 23% 到 29.9%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +23% — 从 18.7% 到 23.02%。（i）",
     "开火蓄能预热时间：-10%",
     "自动瞄准仰角和俯角：+15%"
    ],
    "con": [],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/1/15/Alteration_railgun_Phoenix.png"
   },
   {
    "turret": "电磁炮",
@@ -5431,7 +5539,7 @@
    "published": "2020.06.04",
    "image": "Alteration_gauss_Adrenaline.png",
    "price": "245 000 水晶",
-   "container": "",
+   "container": "rare",
    "desc": "当坦克严重受损时提升炮塔伤害。\n高额伤害调制器的备用电池。仅在最极端的情况下（即坦克底盘严重受损时）才会启动。同时由两个电源为伤害调制器供电并不安全——可能会发生爆炸。显然，只有在严重受损时才允许激活的要求，是为了规避保修责任。",
    "pro": [
     "基础与暴击伤害：",
@@ -5441,7 +5549,7 @@
     "伤害加成仅在生命值满足以下条件时激活：≤20%",
     "受到状态效果 “冷冻”影响时效果失效"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/2/29/Alteration_gauss_Adrenaline.png"
   },
   {
    "turret": "电磁炮",
@@ -5450,7 +5558,7 @@
    "published": "2023.07.21",
    "image": "Alteration_gauss_Faster_horizontal_tracking.png",
    "price": "245 000 水晶",
-   "container": "",
+   "container": "rare",
    "desc": "加快炮塔回转速度并增加垂直瞄准角度。\n狙击类炮塔通常不会配备过于强力的转向驱动装置，因为目标通常处于极远距离。但如果敌人执意近身肉搏，增加垂直瞄准角度和更灵敏的炮塔回转速度将带来决定性的战术优势。",
    "pro": [
     "回转速度：+100%",
@@ -5459,7 +5567,7 @@
     "自动瞄准俯角：+50%"
    ],
    "con": [],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/3/3d/Alteration_gauss_Faster_horizontal_tracking.png"
   },
   {
    "turret": "电磁炮",
@@ -5468,13 +5576,13 @@
    "published": "2023.07.21",
    "image": "Alteration_gauss_Hacked_aiming_processor.png",
    "price": "245 000 水晶",
-   "container": "",
+   "container": "rare",
    "desc": "大幅延长目标脱离视线时锁定状态的维持时间。\n默认的系统设置总是缺乏灵活性。当无法稳定保持与目标的视线接触时，瞄准系统通常会自动放弃锁定。对于不善于挑选目标的玩家来说这简化了操作，但对于高手而言，这个小巧的黑客插件能让你自主决定是继续追踪锁定还是切换目标。",
    "pro": [
     "瞄准重置延迟时间：=10 秒"
    ],
    "con": [],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/0/01/Alteration_gauss_Hacked_aiming_processor.png"
   },
   {
    "turret": "电磁炮",
@@ -5483,7 +5591,7 @@
    "published": "2023.07.21",
    "image": "Alteration_gauss_Large_caliber.png",
    "price": "245 000 水晶",
-   "container": "",
+   "container": "rare",
    "desc": "提升标准射击的伤害，但降低标准射击的射速。\n为那些偏爱大威力重击、甘愿降低开火频率的玩家设计的简单改装方案。口径的增加完全不会影响狙击齐射造成的伤害。",
    "pro": [
     "标准射击伤害：+27%",
@@ -5492,7 +5600,7 @@
    "con": [
     "标准射击重新装填时间：+54%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/a/a9/Alteration_gauss_Large_caliber.png"
   },
   {
    "turret": "电磁炮",
@@ -5501,19 +5609,20 @@
    "published": "2023.12.29",
    "image": "Alteration_gauss_Incendiary_salvo.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "暴击伤害会点燃目标。进行齐射时可同时点燃多个目标。\n带有燃烧弹芯的炮弹能有效引燃对手。使用瞄准齐射射击时，燃烧混合物的扩散半径会进一步扩大，能够同时引燃范围内的多个目标。",
    "pro": [
     "暴击伤害与瞄准齐射对敌方坦克施加状态效果 “着火”",
     "  持续时间：",
     "    暴击伤害：=4 秒",
     "    瞄准齐射：=4 秒",
-    "  作用半径：15 米"
+    "  作用半径：15 米",
+    "暴击率：+9% 最大和初始暴击率改变了 +10% — 从 16% 到 17.6%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +9% — 从 13.79% 到 14.97%。（i）"
    ],
    "con": [
     "暴击伤害：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/d/d8/Alteration_gauss_Incendiary_salvo.png"
   },
   {
    "turret": "电磁炮",
@@ -5522,19 +5631,20 @@
    "published": "2023.12.29",
    "image": "Alteration_gauss_Cryo_salvo.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "暴击伤害会冻结目标。进行齐射时可同时冻结多个目标。\n装有低温弹芯的特种弹药。除了能高效速冻单一目标外，使用瞄准齐射时还能瞬间将溅射范围内的多个敌人集体冰封。",
    "pro": [
     "暴击伤害与瞄准齐射对敌方坦克施加状态效果 “冷冻”",
     "  持续时间：",
     "    暴击伤害：=10 秒",
     "    瞄准齐射：=10 秒",
-    "  作用半径：15 米"
+    "  作用半径：15 米",
+    "暴击率：+9% 最大和初始暴击率改变了 +10% — 从 16% 到 17.6%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +9% — 从 13.79% 到 14.97%。（i）"
    ],
    "con": [
     "暴击伤害：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/9/94/Alteration_gauss_Cryo_salvo.png"
   },
   {
    "turret": "电磁炮",
@@ -5543,19 +5653,20 @@
    "published": "2020.03.20",
    "image": "Alteration_gauss_Electromagnetic_salvo.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "暴击伤害与瞄准齐射对敌方坦克施加“电磁脉冲”状态效果。\n遭受电磁齐射和暴击命中的敌方坦克将失去激活的道具效果。得益于特制的电磁脉冲弹药，该效果能波及杀伤区内的其他坦克。使用齐射射击时，敌人道具被封锁的时间还会进一步延长。",
    "pro": [
     "暴击伤害与瞄准齐射对敌方坦克施加状态效果 “电磁脉冲”",
     "  持续时间：",
     "    暴击伤害：=2 秒",
     "    瞄准齐射：=3 秒",
-    "  作用半径：15 米"
+    "  作用半径：15 米",
+    "暴击率：+9% 最大和初始暴击率改变了 +10% — 从 16% 到 17.6%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +9% — 从 13.79% 到 14.97%。（i）"
    ],
    "con": [
     "暴击伤害：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/0/0e/Alteration_gauss_Electromagnetic_salvo.png"
   },
   {
    "turret": "电磁炮",
@@ -5564,19 +5675,20 @@
    "published": "2023.04.28",
    "image": "Alteration_gauss_Stunning_salvo.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "暴击伤害与瞄准齐射对敌方坦克施加“眩晕”状态效果。\n利用能释放高频超声波的弹药，在一段时间内定身对手，剥夺其开火、激活道具、使用终极技能和自毁的能力。",
    "pro": [
     "暴击伤害与瞄准齐射对敌方坦克施加状态效果 “眩晕”",
     "  持续时间：",
     "    暴击伤害：=1 秒",
     "    瞄准齐射：=1.5 秒",
-    "  作用半径：15 米"
+    "  作用半径：15 米",
+    "暴击率：+9% 最大和初始暴击率改变了 +10% — 从 16% 到 17.6%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +9% — 从 13.79% 到 14.97%。（i）"
    ],
    "con": [
     "暴击伤害：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/b/be/Alteration_gauss_Stunning_salvo.png"
   },
   {
    "turret": "电磁炮",
@@ -5585,19 +5697,20 @@
    "published": "2020.10.29",
    "image": "Alteration_gauss_Armor_piercing_salvo.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "暴击伤害与瞄准齐射对敌方坦克施加“穿甲”状态效果。\n弹药经过特殊极化处理，在齐射和暴击命中时彻底瓦解目标的装甲防御。依靠特殊的穿甲弹药，破甲效果会扩散至受损区域内的其他敌方坦克。在齐射射击下，敌人防御被破坏的时间更为持久。",
    "pro": [
     "暴击伤害与瞄准齐射对敌方坦克施加状态效果 “穿甲”",
     "  持续时间：",
     "    暴击伤害：=5 秒",
     "    瞄准齐射：=9 秒",
-    "  作用半径：15 米"
+    "  作用半径：15 米",
+    "暴击率：+9% 最大和初始暴击率改变了 +10% — 从 16% 到 17.6%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +9% — 从 13.79% 到 14.97%。（i）"
    ],
    "con": [
     "暴击伤害：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/f/f5/Alteration_gauss_Armor_piercing_salvo.png"
   },
   {
    "turret": "电磁炮",
@@ -5606,7 +5719,7 @@
    "published": "2023.12.29",
    "image": "Alteration_gauss_Jammer_salvo.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "任何伤害都会对敌方坦克施加“干扰器”状态效果。\n弹药核心包裹着铝质细屑。命中敌人后将瞬间瘫痪敌方坦克的终极技能激活系统与无人机支援。",
    "pro": [
     "任何伤害均会对敌方坦克施加状态效果 “干扰器”",
@@ -5619,7 +5732,7 @@
    "con": [
     "暴击伤害：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/f/fa/Alteration_gauss_Jammer_salvo.png"
   },
   {
    "turret": "电磁炮",
@@ -5638,9 +5751,10 @@
     "  “干扰器”：=9 秒"
    ],
    "con": [
-    "暴击伤害：-90%"
+    "暴击伤害：-90%",
+    "暴击率：-11% 最大和初始暴击率改变了 -12% — 从 16% 到 14.08%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 -11% — 从 13.79% 到 12.34%。（i）"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/3/39/Alteration_gauss_Pulsar.png"
   },
   {
    "turret": "电磁炮",
@@ -5649,7 +5763,7 @@
    "published": "2025.04.25",
    "image": "Alteration_gauss_Camper.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "当坦克受损极微时提升炮塔伤害。\n连接在主电源旁的高额伤害调制器备用电池，通过搭载人工智能元件的控制系统进行管理。该系统可以在确保系统完整性的前提下，安全地将炮塔伤害提升至超越标准调制器的水平。如果人工智能检测到底盘完整性受损，备用电池将被立即切断。当然，这一切都是为了避免产生保修纠纷。",
    "pro": [
     "基础伤害：+90% 伤害提升仅对基础伤害有效。（i）"
@@ -5658,7 +5772,7 @@
     "伤害加成在生命值满足以下条件时失效：≤95%",
     "受到状态效果 “冷冻”影响时效果失效"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/0/00/Alteration_gauss_Camper.png"
   },
   {
    "turret": "电磁炮",
@@ -5667,7 +5781,7 @@
    "published": "2023.03.03",
    "image": "Alteration_gauss_Supersoloids.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "齐射伤害显著提高且重新装填更快，但溅射伤害范围大幅缩小。\n焊接在炮管上的改良电感线圈大幅提高了齐射炮弹的飞行初速。强大的动能冲击会在瞬间气化炮弹。敌人虽承受了更沉重的直接打击，但内置炸药却来不及在周边产生大范围爆炸。",
    "pro": [
     "瞄准齐射伤害：+50%",
@@ -5678,7 +5792,7 @@
     "中等爆炸伤害半径：-90%",
     "最小爆炸伤害半径：-90%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/e/e3/Alteration_gauss_Supersoloids.png"
   },
   {
    "turret": "电磁炮",
@@ -5687,7 +5801,7 @@
    "published": "2023.07.21",
    "image": "Alteration_gauss_Hyperspeed_shells.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "随着与目标距离的拉长，标准射击造成的伤害不仅不会衰减，反而会随距离增加。近距离伤害大幅降低。狙击齐射伤害不受此装置影响。\n具备极高毁伤效能的制导炮弹，其伤害随飞行距离不断攀升。在自车附近引爆此类炮弹可能会摧毁自身，为此大幅提高了炮弹初速，并配备了专门的安全机制抑制近距离伤害，直到炮弹远离坦克为止。",
    "pro": [
     "炮弹速度：+100%",
@@ -5700,7 +5814,7 @@
     "暴击伤害：无",
     "自动瞄准水平角：= ±0.2°"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/9/96/Alteration_gauss_Hyperspeed_shells.png"
   },
   {
    "turret": "电磁炮",
@@ -5709,7 +5823,7 @@
    "published": "2023.12.29",
    "image": "Alteration_gauss_Solenoid_cooling.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "加快齐射的重新装填和瞄准速度，但齐射造成的单发伤害明显降低。\n先进的冷却系统使齐射火力具备惊人的连射速度。在如此高的发射频率下，加速器积蓄的能量有所下降，使得单发伤害有所减少，但这换来了远距离压制敌方阵线的绝佳持续火力。",
    "pro": [
     "瞄准齐射重新装填时间：-50%",
@@ -5718,7 +5832,7 @@
    "con": [
     "瞄准齐射伤害：-20%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/7/71/Alteration_gauss_Solenoid_cooling.png"
   },
   {
    "turret": "电磁炮",
@@ -5727,7 +5841,7 @@
    "published": "2024.11.22",
    "image": "Alteration_gauss_Nemesis.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "齐射模式下的射击伤害大幅提升，但瞄准目标需要花费更多时间，射击后坐力也显著增大。\n\n复仇女神亲自加持了这款装置的诞生。装备它，你将能在战场上以毁天灭地的一记齐射彻底惩戒强敌。让所有胆敢冒犯你的敌人在目睹你的身影时胆战心惊！",
    "pro": [
     "瞄准齐射伤害：+140%",
@@ -5738,7 +5852,7 @@
     "瞄准时间：+120%",
     "瞄准齐射后坐力：+150%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/b/bf/Alteration_gauss_Nemesis.png"
   },
   {
    "turret": "电磁炮",
@@ -5747,7 +5861,7 @@
    "published": "2025.11.14",
    "image": "Alteration_gauss_Boxer.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "齐射时的冲击力极大提升，标准射击的冲击力也增加了一倍。齐射装填和瞄准速度有所下降。\n\n\n装备此装置后的每一次开火，都犹如重拳狠狠轰在敌方装甲上。“拳师”能够震翻并旋转敌方车体，从而大幅打乱敌人的还击节奏。",
    "pro": [
     "标准射击伤害：+27%",
@@ -5760,7 +5874,7 @@
    "con": [
     "标准射击重新装填时间：+15%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/b/b8/Alteration_gauss_Boxer.png"
   },
   {
    "turret": "电磁炮",
@@ -5777,7 +5891,7 @@
     "回转加速度：+15%"
    ],
    "con": [],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/0/04/Alteration_gauss_Excelsior.png"
   },
   {
    "turret": "电磁炮",
@@ -5792,10 +5906,11 @@
     "获得的声望分数：+40%",
     "伤害：+15%",
     "暴击伤害：+15%",
+    "暴击率：+25% 最大和初始暴击率改变了 +30% — 从 16% 到 20.8%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +25% — 从 13.79% 到 17.22%。（i）",
     "自动瞄准仰角和俯角：+15%"
    ],
    "con": [],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/8/86/Alteration_gauss_Phoenix.png"
   },
   {
    "turret": "镭射炮",
@@ -5804,7 +5919,7 @@
    "published": "2020.06.04",
    "image": "Alteration_shaft_Adrenaline.png",
    "price": "245 000 水晶",
-   "container": "",
+   "container": "rare",
    "desc": "当坦克受到严重损坏时增加炮塔伤害。\n 伤害提升调制器的备用电池。仅在最极端的情况下，即坦克底盘严重受损时才会启动。使用两个电源为伤害调制器供电是不安全的——它可能会爆炸。显然，只有在严重受损时才激活的要求，是为了避免出现保修情况。",
    "pro": [
     "标准和暴击伤害：",
@@ -5814,7 +5929,7 @@
     "伤害加成仅在生命值：≤20% 时激活",
     "受到状态效果 “冷冻”影响时效果失效"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/c/c8/Alteration_shaft_Adrenaline.png"
   },
   {
    "turret": "镭射炮",
@@ -5823,7 +5938,7 @@
    "published": "2016.12.23",
    "image": "Alteration_shaft_Short_band_emitter.png",
    "price": "245 000 水晶",
-   "container": "",
+   "container": "rare",
    "desc": "专为喜欢近战并习惯射击炮塔的坦克手设计的改装。提高未瞄准射击的伤害并增加装填时间。",
    "pro": [
     "未瞄准伤害：+30%",
@@ -5833,7 +5948,7 @@
    "con": [
     "未瞄准射击间隔装填时间：+15%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/e/eb/Alteration_shaft_Short_band_emitter.png"
   },
   {
    "turret": "镭射炮",
@@ -5842,7 +5957,7 @@
    "published": "2016.09.22",
    "image": "Alteration_shaft_Heavy_capacitors.png",
    "price": "245 000 水晶",
-   "container": "",
+   "container": "rare",
    "desc": "瞄准伤害增加。为下一次瞄准射击蓄能更慢。\n将标准电容器更换为重型电容器：蓄能更慢，但最终伤害和储能消耗明显提高。",
    "pro": [
     "瞄准伤害（最大）：+25%"
@@ -5852,7 +5967,7 @@
     "瞄准射击充能：-20%",
     "瞄准射击所需能量：+100%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/6/6c/Alteration_shaft_Heavy_capacitors.png"
   },
   {
    "turret": "镭射炮",
@@ -5861,7 +5976,7 @@
    "published": "2018.10.31",
    "image": "Alteration_shaft_Light_capacitors.png",
    "price": "245 000 水晶",
-   "container": "",
+   "container": "rare",
    "desc": "瞄准伤害减少。为下一次瞄准射击蓄能更快。\n将标准电容器更换为轻型电容器。蓄能更快，但最终伤害和储能消耗明显降低。",
    "pro": [
     "狙击模式下蓄满最大能量更快（能量消耗）：+50%",
@@ -5872,7 +5987,7 @@
    "con": [
     "瞄准伤害（最大）：-25%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/5/52/Alteration_shaft_Light_capacitors.png"
   },
   {
    "turret": "镭射炮",
@@ -5881,17 +5996,18 @@
    "published": "2023.04.14",
    "image": "Alteration_shaft_Incendiary_focus.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "狙击模式下的每次射击都会点燃目标。受到街机模式射击暴击伤害的目标也会被点燃。\n 特殊的透镜对焦使敌人笼罩在火焰中，在一段时间内每秒扣除数点伤害。允许在装填期间也能对对手造成伤害。",
    "pro": [
     "暴击伤害和瞄准射击对敌方坦克施加状态效果 “着火”",
     "  暴击伤害：=5 秒",
-    "  瞄准射击：=5 秒"
+    "  瞄准射击：=5 秒",
+    "暴击率：+9% 最大和初始暴击率改变了 +10% — 从 14% 到 15.4%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +9% — 从 12.28% 到 13.34%。（i）"
    ],
    "con": [
     "暴击伤害：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/a/ab/Alteration_shaft_Incendiary_focus.png"
   },
   {
    "turret": "镭射炮",
@@ -5900,17 +6016,18 @@
    "published": "2024.08.16",
    "image": "Alteration_shaft_Freeze_focus.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "狙击模式下的每次射击都会冻结目标。受到街机模式射击暴击伤害的目标也会被冻结。\n特殊的透镜对焦可以通过暴击伤害或瞄准射击减慢敌人横穿战场的移动速度，并几乎将其炮塔在一段时间内焊死在底盘上。可以阻止敌人撤退到掩体或转向攻击者。",
    "pro": [
     "暴击伤害和瞄准射击对敌方坦克施加状态效果 “冷冻”",
     "  暴击伤害：=10 秒",
-    "  瞄准射击：=10 秒"
+    "  瞄准射击：=10 秒",
+    "暴击率：+9% 最大和初始暴击率改变了 +10% — 从 14% 到 15.4%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +9% — 从 12.28% 到 13.34%。（i）"
    ],
    "con": [
     "暴击伤害：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/3/34/Alteration_shaft_Freeze_focus.png"
   },
   {
    "turret": "镭射炮",
@@ -5919,17 +6036,18 @@
    "published": "2024.06.28",
    "image": "Alteration_shaft_Electrifying_focus.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "狙击模式下的每次射击都会对敌人造成“电磁脉冲”状态效果。受到街机模式射击暴击伤害的目标也会获得“电磁脉冲”状态效果。\n特殊的透镜对焦会导致对手的电子设备短时间瘫痪，从而在一段时间内失效并锁定道具的使用。",
    "pro": [
     "暴击伤害和瞄准射击对敌方坦克施加状态效果 “电磁脉冲”",
     "  暴击伤害：=2 秒",
-    "  瞄准射击：=3 秒"
+    "  瞄准射击：=3 秒",
+    "暴击率：+9% 最大和初始暴击率改变了 +10% — 从 14% 到 15.4%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +9% — 从 12.28% 到 13.34%。（i）"
    ],
    "con": [
     "暴击伤害：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/3/38/Alteration_shaft_Electrifying_focus.png"
   },
   {
    "turret": "镭射炮",
@@ -5938,17 +6056,18 @@
    "published": "2023.08.25",
    "image": "Alteration_shaft_Stunning_focus.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "狙击模式下的每次射击都会击晕目标。受到街机模式射击暴击伤害的目标也会被击晕。\n 特殊的透镜对焦可以使对手瘫痪，使其在一段时间内无法射击、激活道具、释放终极技能或自毁。用街机射击解决此类对手会变得容易得多。",
    "pro": [
     "暴击伤害和瞄准射击对敌方坦克施加状态效果 “眩晕”",
     "  暴击伤害：=1 秒",
-    "  瞄准射击：=1.5 秒"
+    "  瞄准射击：=1.5 秒",
+    "暴击率：+9% 最大和初始暴击率改变了 +10% — 从 14% 到 15.4%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +9% — 从 12.28% 到 13.34%。（i）"
    ],
    "con": [
     "暴击伤害：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/7/7d/Alteration_shaft_Stunning_focus.png"
   },
   {
    "turret": "镭射炮",
@@ -5957,17 +6076,18 @@
    "published": "2020.10.29",
    "image": "Alteration_shaft_Armor_piercing_focus.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "特殊的透镜对焦可以在每次狙击和暴击命中时破坏目标的防御，即使威力微弱。任何再次射击都将对敌人造成极其敏感的打击。",
    "pro": [
     "暴击伤害和瞄准射击对敌方坦克施加状态效果 “穿甲”",
     "  暴击伤害：=5 秒",
-    "  瞄准射击：=9 秒"
+    "  瞄准射击：=9 秒",
+    "暴击率：+9% 最大和初始暴击率改变了 +10% — 从 14% 到 15.4%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +9% — 从 12.28% 到 13.34%。（i）"
    ],
    "con": [
     "暴击伤害：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/2/25/Alteration_shaft_Armor_piercing_focus.png"
   },
   {
    "turret": "镭射炮",
@@ -5976,7 +6096,7 @@
    "published": "2024.06.07",
    "image": "Alteration_shaft_Jammer_focus.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "狙击模式下的每次射击都会对敌人造成“干扰器”状态效果。受到街机模式射击暴击伤害的目标也会获得“干扰器”状态效果。\n特殊的透镜对焦可以通过暴击伤害或瞄准射击锁定使用终极技能的能力，并在一段时间内关闭无人机及其强化效果。对手将无法扭转战局并享受无人机带来的优势。",
    "pro": [
     "暴击伤害、普通射击和瞄准射击对敌方坦克施加状态效果 “干扰器”",
@@ -5987,7 +6107,7 @@
    "con": [
     "暴击伤害：-50%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/7/7d/Alteration_shaft_Jammer_focus.png"
   },
   {
    "turret": "镭射炮",
@@ -6006,9 +6126,10 @@
     "  “干扰器”：=9 秒"
    ],
    "con": [
-    "暴击伤害：-90%"
+    "暴击伤害：-90%",
+    "暴击率：-11% 最大和初始暴击率改变了 -12% — 从 14% 到 12.32%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 -11% — 从 12.28% 到 10.97%。（i）"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/0/0a/Alteration_shaft_Pulsar.png"
   },
   {
    "turret": "镭射炮",
@@ -6017,7 +6138,7 @@
    "published": "2025.06.20",
    "image": "Alteration_shaft_Camper.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "当坦克受损最轻时增加炮塔伤害。\n伤害提升调制器的备用电池，通过带有 AI 元素的控制系统与主电源并联。该系统允许在超出伤害调制器标准能力的情况下安全提高炮塔伤害，但前提是保持系统完整性。如果人工智能怀疑坦克底盘失去了完整性，备用电池将被立即断开。当然，这是为了避免出现保修情况。",
    "pro": [
     "标准伤害：+90% 伤害提升仅对标准伤害生效。（i）"
@@ -6026,7 +6147,7 @@
     "当生命值：≤95% 时伤害加成失效",
     "受到状态效果 “冷冻”影响时效果失效"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/f/fe/Alteration_shaft_Camper.png"
   },
   {
    "turret": "镭射炮",
@@ -6035,7 +6156,7 @@
    "published": "2018.10.31",
    "image": "Alteration_shaft_Rapid_fire_mode.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "通过加快射击间隔装填实现三次快速射击。瞄准伤害降低。射击能量恢复速度提高。\n突击改装，允许在街机模式下以三次射击快速连发开火。此时的储能量仅够一次连发。为了在街机模式下达到这种射速，不得不牺牲狙击模式下的伤害。由于配置更新，狙击模式始终会消耗整个能量槽。",
    "pro": [
     "未瞄准射击间隔装填时间：-83%",
@@ -6046,7 +6167,7 @@
     "未瞄准射击所需能量：=369 点",
     "瞄准射击所需能量：=1000 点"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/1/14/Alteration_shaft_Rapid_fire_mode.png"
   },
   {
    "turret": "镭射炮",
@@ -6055,7 +6176,7 @@
    "published": "2021.05.14",
    "image": "Alteration_shaft_Regenerative_emitters.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "增加了治疗友方坦克的机制。标准和狙击伤害降低，且街机模式下的装填时间增加。暴击伤害已禁用。\n“镭射炮”发射器的彻底改进。标准和狙击射击造成的伤害降低，但能恢复友方坦克的护甲。该装备改造开辟了独特的支援机会，因为治疗盟友不再需要暴露在敌人的火力之下。",
    "pro": [
     "击中友方坦克的射击将为其恢复生命值，恢复量等同于命中敌方坦克所造成的伤害。",
@@ -6069,7 +6190,7 @@
     "未瞄准射击间隔装填时间：+15%",
     "自动瞄准水平角度：=0°"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/8/81/Alteration_shaft_Regenerative_emitters.png"
   },
   {
    "turret": "镭射炮",
@@ -6078,7 +6199,7 @@
    "published": "2024.12.27",
    "image": "Alteration_shaft_Quasar.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "提高标准和狙击伤害，但增加射击装填时间。暴击伤害提高，炮塔回转减慢。反向重型电容器提供巨大的伤害，但需要更多时间充能以积聚其全部威力。它们的能量甚至能穿透最坚固的装甲，迫使对手重新审视其战术并躲在掩体中。",
    "pro": [
     "未瞄准伤害：+60%",
@@ -6093,7 +6214,7 @@
     "瞄准射击所需能量：=1000 点",
     "回转加速度：-25%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/0/0d/Alteration_shaft_Quasar.png"
   },
   {
    "turret": "镭射炮",
@@ -6102,7 +6223,7 @@
    "published": "2025.06.27",
    "image": "Alteration_shaft_Stellarator.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "在狙击模式下更快达到最大充能。最小伤害显著增加。最大伤害降低，装填时间增加。\n安装了大功率实验反应堆。有了它，电容器几乎瞬间就能达到极限电量。射速不再受充能时间限制，而是受冷却电容器的时间限制。这彻底颠覆了使用炮塔的最佳战术。进入狙击模式后必须尽快射击，以尽量减少电容器的冷却时间。",
    "pro": [
     "瞄准伤害（最小）：+300%",
@@ -6112,7 +6233,7 @@
     "瞄准伤害（最大）：-15%",
     "瞄准射击所需能量：+60%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/8/82/Alteration_shaft_Stellarator.png"
   },
   {
    "turret": "镭射炮",
@@ -6129,7 +6250,7 @@
     "回转加速度：+15%"
    ],
    "con": [],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/2/20/Alteration_shaft_Excelsior.png"
   },
   {
    "turret": "镭射炮",
@@ -6144,10 +6265,11 @@
     "获得的声望分数：+40%",
     "未瞄准伤害：+15%",
     "暴击伤害：+15%",
+    "暴击率：+25% 最大和初始暴击率改变了 +30% — 从 14% 到 18.2%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +25% — 从 12.28% 到 15.4%。（i）",
     "自动瞄准俯仰角：+15%"
    ],
    "con": [],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/0/07/Alteration_shaft_Phoenix.png"
   },
   {
    "turret": "底盘",
@@ -6156,14 +6278,14 @@
    "published": "2020.04.24",
    "image": "Alteration_hull_Fire_protection.png",
    "price": "245 000 水晶",
-   "container": "",
+   "container": "rare",
    "desc": "该装置可部分抵御着火伤害。安装此装置的坦克更难被引燃，且承受的燃烧伤害降低。然而，此装置无法降低火焰炮的直接伤害。",
    "pro": [
     "承受来自 着火的伤害：-50%",
     "加热速度：-50%"
    ],
    "con": [],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/c/ca/Alteration_hull_Fire_protection.png"
   },
   {
    "turret": "底盘",
@@ -6172,14 +6294,14 @@
    "published": "2020.04.24",
    "image": "Alteration_hull_Freeze_protection.png",
    "price": "245 000 水晶",
-   "container": "",
+   "container": "rare",
    "desc": "该装置可部分抵御冷冻效果。安装此装置的坦克更难被冷冻。然而，此装置无法降低冰风暴的直接伤害。",
    "pro": [
     "来自 冷冻的减速效果：-50%",
     "冷冻速度：-50%"
    ],
    "con": [],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/8/81/Alteration_hull_Freeze_protection.png"
   },
   {
    "turret": "底盘",
@@ -6188,7 +6310,7 @@
    "published": "2020.04.24",
    "image": "Alteration_hull_Lightweight_construction.png",
    "price": "245 000 水晶",
-   "container": "",
+   "container": "rare",
    "desc": "该装置显著降低底盘质量。虽然在实战中没有实际战术用途，但踩到每颗地雷都飞上天或许别有一番乐趣。",
    "pro": [
     "加速度：+15%"
@@ -6196,7 +6318,7 @@
    "con": [
     "质量：-30%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/9/9e/Alteration_hull_Lightweight_construction.png"
   },
   {
    "turret": "底盘",
@@ -6205,7 +6327,7 @@
    "published": "2020.04.24",
    "image": "Alteration_hull_Weighting_construction.png",
    "price": "245 000 水晶",
-   "container": "",
+   "container": "rare",
    "desc": "该装置显著增加底盘质量。受到任何射击撞击或冲撞时，坦克偏离路线的幅度都会减少。加速性能显著下降，但推动其他坦克变得更容易。",
    "pro": [
     "质量：+30%"
@@ -6213,7 +6335,7 @@
    "con": [
     "加速度：-15%"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/7/70/Alteration_hull_Weighting_construction.png"
   },
   {
    "turret": "底盘",
@@ -6222,13 +6344,13 @@
    "published": "2023.10.13",
    "image": "Alteration_hull_Engineer.png",
    "price": "245 000 水晶",
-   "container": "",
+   "container": "rare",
    "desc": "在战斗中拾取任意箱子时修复坦克。\n优秀的工程师可以用随手可得的材料组装一台冰箱。杰出的工程师可以在行进中直接修补坦克装甲。传奇工程师则能扭曲空间让炮弹擦身而过（据这位传奇工程师本人所言）。",
    "pro": [
     "拾取任意箱子增加 1 000 HP"
    ],
    "con": [],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/c/c7/Alteration_hull_Engineer.png"
   },
   {
    "turret": "底盘",
@@ -6237,13 +6359,13 @@
    "published": "2020.04.24",
    "image": "Alteration_hull_Fire_immunity.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "该装置完全免受燃烧伤害。安装此装置的坦克不会受到燃烧伤害。然而，火焰炮仍能对安装此装置的坦克造成直接伤害。",
    "pro": [
     "装置完全免疫状态效果 “着火”"
    ],
    "con": [],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/2/27/Alteration_hull_Fire_immunity.png"
   },
   {
    "turret": "底盘",
@@ -6252,13 +6374,13 @@
    "published": "2020.04.24",
    "image": "Alteration_hull_Freeze_immunity.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "该装置完全免疫冷冻减速。安装此装置的坦克不会被减速。然而，冰风暴仍能对安装此装置的坦克造成伤害。",
    "pro": [
     "装置完全免疫状态效果 “冷冻”"
    ],
    "con": [],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/0/08/Alteration_hull_Freeze_immunity.png"
   },
   {
    "turret": "底盘",
@@ -6267,13 +6389,13 @@
    "published": "2020.04.24",
    "image": "Alteration_hull_EMP_immunity.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "该装置完全免疫电磁脉冲。即使受到猎人中甲的终极技能攻击，安装此装置的坦克当前生效的增益效果也不会被关闭。",
    "pro": [
     "装置完全免疫状态效果 “电磁脉冲”"
    ],
    "con": [],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/2/22/Alteration_hull_EMP_immunity.png"
   },
   {
    "turret": "底盘",
@@ -6282,13 +6404,13 @@
    "published": "2020.04.24",
    "image": "Alteration_hull_Stun_immunity.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "该装置完全免疫眩晕。安装此装置的坦克无法被暂时定身。虽然眩晕在战斗中较为少见，但有时对它的防御可能成为致胜关键。",
    "pro": [
     "装置完全免疫状态效果 “眩晕”"
    ],
    "con": [],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/7/79/Alteration_hull_Stun_immunity.png"
   },
   {
    "turret": "底盘",
@@ -6297,13 +6419,13 @@
    "published": "2020.10.29",
    "image": "Alteration_hull_Pierce_immunity.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "该装置完全防止防御失效。在穿甲效果下，安装此装置的坦克不会失去模块、道具及其他来源所提供的防御效果。",
    "pro": [
     "坦克无法被施加状态效果 “穿甲”"
    ],
    "con": [],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/c/ce/Alteration_hull_Pierce_immunity.png"
   },
   {
    "turret": "底盘",
@@ -6312,13 +6434,13 @@
    "published": "2021.05.28",
    "image": "Alteration_hull_Jammer_immunity.png",
    "price": "4 990 红宝石",
-   "container": "",
+   "container": "epic",
    "desc": "该装置完全防止终极技能被压制。安装此装置的坦克即使被施加干扰效果，也不会失去使用终极技能的能力。",
    "pro": [
     "坦克无法被施加状态效果 “干扰器”"
    ],
    "con": [],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/f/f1/Alteration_hull_Jammer_immunity.png"
   },
   {
    "turret": "底盘",
@@ -6327,7 +6449,7 @@
    "published": "2023.03.31",
    "image": "Alteration_hull_Driver.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "在战斗中加快终极技能的充能速度。终极技能反应堆的辅助冷却回路允许在相对安全的前提下提升能量输出。这或许违反了反应堆的保修条款，但谁会去仔细看免责小字呢，对吧？",
    "pro": [
     "在战斗中加快终极技能充能：",
@@ -6335,7 +6457,7 @@
     "  随时间自然充能速度：+100%"
    ],
    "con": [],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/5/53/Alteration_hull_Driver.png"
   },
   {
    "turret": "底盘",
@@ -6344,7 +6466,7 @@
    "published": "2023.10.27",
    "image": "Alteration_hull_Blaster.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "坦克被摧毁时，附近的敌人会受到巨大伤害。如果敌人不懂得自觉与你的坦克保持安全距离，那就用狠招给他们上一课。",
    "pro": [
     "混沌伤害：",
@@ -6358,7 +6480,7 @@
     "较弱爆炸伤害百分比：50%"
    ],
    "con": [],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/d/da/Alteration_hull_Blaster.png"
   },
   {
    "turret": "底盘",
@@ -6367,13 +6489,13 @@
    "published": "2023.10.27",
    "image": "Alteration_hull_Lifesaver.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "每条生命拥有一次通过紧急维修免于被摧毁的机会。以高科技纳米修复站为形式的可靠“B 计划”，是防止炮塔意外被轰飞的最佳保险。",
    "pro": [
     "受到致命伤害后，免于被消灭并立即 恢复 500 hp（每次重生限一次）"
    ],
    "con": [],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/8/8f/Alteration_hull_Lifesaver.png"
   },
   {
    "turret": "底盘",
@@ -6382,13 +6504,13 @@
    "published": "2024.02.16",
    "image": "Alteration_hull_Miner.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "坦克被摧毁时，一定比例的地雷不会自毁。\n当失去操控坦克的信号时，地雷将无法区分敌我目标。为防止造成不可预知的后果，每颗地雷都内置了自毁机制。此装置即使在坦克被摧毁时也能模拟控制信号，从而保留已布设的地雷。",
    "pro": [
     "坦克被摧毁后保留 70% 保留的地雷为随机选择（已布置的地雷）"
    ],
    "con": [],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/4/45/Alteration_hull_Miner.png"
   },
   {
    "turret": "底盘",
@@ -6397,13 +6519,13 @@
    "published": "2025.04.11",
    "image": "Alteration_hull_Grenadier.png",
    "price": "",
-   "container": "",
+   "container": "legendary",
    "desc": "手榴弹的补充不再需要坦克重生。\n固定在坦克炮塔后部的特制弹药箱，可容纳一打手榴弹。允许英勇地突袭敌方阵地，用手榴弹轰炸敌人，而无需阵亡等待重新装填。",
    "pro": [
     "手榴弹补充无需坦克重生"
    ],
    "con": [],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/8/87/Alteration_hull_Grenadier.png"
   },
   {
    "turret": "底盘",
@@ -6421,7 +6543,7 @@
     "转向加速度：+15%"
    ],
    "con": [],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/8/89/Alteration_hull_Excelsior.png"
   },
   {
    "turret": "底盘",
@@ -6438,7 +6560,7 @@
    "con": [
     "仅适用于跑酷"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/f/f8/Alteration_hull_Extreme_lightweight_construction.png"
   },
   {
    "turret": "底盘",
@@ -6461,7 +6583,7 @@
    "con": [
     "终极技能不再随时间自然充能"
    ],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/5/56/Alteration_hull_Phoenix.png"
   },
   {
    "turret": "底盘",
@@ -6482,7 +6604,7 @@
     "  “冷冻”"
    ],
    "con": [],
-   "image_url": ""
+   "image_url": "https://wiki.3dtank.net/images/b/be/Alteration_hull_Special_protection.png"
   }
  ]
 }
