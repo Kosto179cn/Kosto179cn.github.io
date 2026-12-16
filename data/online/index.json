@@ -3,7 +3,7 @@
   "source": "https://balancer.3dtank.com/balancer",
   "granularity": "hourly",
   "layout": "data/online/<YYYY-MM-DD>/<HH>.json",
-  "updatedAt": "2026-12-14T17:30:35Z",
+  "updatedAt": "2026-12-16T06:30:43Z",
   "days": [
     {
       "date": "2026-11-12",
@@ -1109,18 +1109,67 @@
     },
     {
       "date": "2026-12-15",
-      "samples": 2,
+      "samples": 24,
       "hours": [
         0,
-        1
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
       ],
-      "peak_online": 226,
-      "peak_hour": 0,
-      "low_online": 138,
-      "avg_online": 182.0,
-      "avg_inbattles": 92.5,
+      "peak_online": 690,
+      "peak_hour": 20,
+      "low_online": 37,
+      "avg_online": 328.1,
+      "avg_inbattles": 178.9,
       "dir": "data/online/2026-12-15"
+    },
+    {
+      "date": "2026-12-16",
+      "samples": 15,
+      "hours": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "peak_online": 463,
+      "peak_hour": 13,
+      "low_online": 35,
+      "avg_online": 202.9,
+      "avg_inbattles": 104.5,
+      "dir": "data/online/2026-12-16"
     }
   ],
-  "latestDate": "2026-12-15"
+  "latestDate": "2026-12-16"
 }
