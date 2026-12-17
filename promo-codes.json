@@ -1,31 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T06:11:39.341Z",
+  "updatedAt": "2026-12-17T06:12:30.807Z",
   "servers": {
     "global": [
       {
-        "code": "TNK00-00000-00000-4EPKT-GPH1J",
-        "note": "全部 Mk7 车库装备",
-        "enabled": true
-      },
-      {
-        "code": "TNK00-00000-00000-5X6H2-YEGCA",
-        "note": "全部道具 ×999",
-        "enabled": true
-      },
-      {
-        "code": "TNK00-00000-00000-19M7Q-U9HMY",
-        "note": "全部装备改造",
-        "enabled": true
-      },
-      {
-        "code": "TNK00-00000-00000-3EGZV-5YKIF",
-        "note": "全部皮肤",
-        "enabled": true
-      },
-      {
         "code": "TNK00-00000-00300-XSMXZ-LZ57E",
         "note": "极端轻型结构（跑酷改装，有效期至 2031-11-23）",
+        "enabled": true
+      },
+      {
+        "code": "TNK00-00000-000UV-6VOOQ-RUUNS",
+        "note": "2000经验",
         "enabled": true
       }
     ],
