@@ -1033,7 +1033,7 @@
 
     async function saveToGitHub() {
         if (!token) { toast('请先登录 GitHub Token', true); return; }
-        if (!Object.keys(data.servers).length) data.servers.global = [];
+        if (!Object.keys(data.servers).length) { data.servers.global_cn = []; data.servers.global_en = []; }
         data.version = 1;
         data.updatedAt = new Date().toISOString();
         const contentText = JSON.stringify(data, null, 2) + '\n';
