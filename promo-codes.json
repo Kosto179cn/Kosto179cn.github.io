@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T06:15:12.222Z",
+  "updatedAt": "2026-12-17T10:10:37.311Z",
   "servers": {
     "global_cn": [
       {
@@ -11,6 +11,11 @@
       {
         "code": "TNK00-00000-000UV-6VOOQ-RUUNS",
         "note": "2000经验",
+        "enabled": true
+      },
+      {
+        "code": "TNK00-00000-003FG-HX5G2-KDZEE",
+        "note": "1日vip有效期至2026年12月18日 21:00",
         "enabled": true
       }
     ],
