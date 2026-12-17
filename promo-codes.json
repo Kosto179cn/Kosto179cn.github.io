@@ -1,9 +1,8 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T06:12:30.807Z",
+  "updatedAt": "2026-12-17T06:15:12.222Z",
   "servers": {
-    "global_cn": [],
-    "global_en": [
+    "global_cn": [
       {
         "code": "TNK00-00000-00300-XSMXZ-LZ57E",
         "note": "极端轻型结构（跑酷改装，有效期至 2031-11-23）",
@@ -15,6 +14,7 @@
         "enabled": true
       }
     ],
+    "global_en": [],
     "public-deploy2.test-eu.tankionline.com": []
   }
 }
