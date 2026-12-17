@@ -1,6 +1,6 @@
 {
  "source": "https://wiki.3dtank.net/装备改造",
- "fetched": "2026-12-16 14:31:13",
+ "fetched": "2026-12-17 22:53:12",
  "turrets": {
   "火焰炮": 13,
   "冰风暴": 14,
@@ -13,7 +13,7 @@
   "轰天炮": 19,
   "火箭炮": 21,
   "雷暴炮": 22,
-  "海啸": 20,
+  "海啸": 21,
   "蝎子": 19,
   "马格南": 19,
   "激光炮": 22,
@@ -4295,6 +4295,26 @@
     "额外伤害：无"
    ],
    "image_url": "https://wiki.3dtank.net/images/7/74/Alteration_tsunami_Adaptive_reload.png"
+  },
+  {
+   "turret": "海啸",
+   "name": "“刺剑”射击模式",
+   "rarity": "exotic",
+   "published": "2026.12.18",
+   "image": "Alteration_tsunami_Rapier_firing_mode.png",
+   "price": "",
+   "container": "",
+   "desc": "按住开火键可以延迟第二根炮管的发射时机。\n\n通过加装一个绕过自动双管射击系统的专用开关，可以在松开开火扳机前一直蓄住第二发炮弹。这项小小的改装能让你在与其他炮塔的对决中获得极为重要的优势。只要操控足够灵活，对手打断你瞄准的企图就会变得徒劳无功。",
+   "pro": [
+    "伤害：+30%",
+    "暴击率：+39% 最大和初始暴击率改变了 +50% — 从 18% 到 27%。同时，最小暴击率保持不变，为 0%。这使平均暴击率改变了 +39% — 从 15.25% 到 21.26%。（i）",
+    "装填时间：-50%",
+    "新增蓄留第二发炮弹的功能"
+   ],
+   "con": [
+    "额外伤害：无"
+   ],
+   "image_url": "https://wiki.3dtank.net/images/0/07/Alteration_tsunami_Rapier_firing_mode.png"
   },
   {
    "turret": "海啸",
