@@ -1,0 +1,1148 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>兑换码管理工具 | Kosto Hub</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #f0f2f5;
+            --card: rgba(255, 255, 255, 0.92);
+            --text: #253041;
+            --muted: #6b7688;
+            --primary: #3b6cff;
+            --primary-soft: rgba(59, 108, 255, 0.1);
+            --success: #17a673;
+            --success-soft: rgba(23, 166, 115, 0.12);
+            --danger: #e5484d;
+            --danger-soft: rgba(229, 72, 77, 0.1);
+            --warning: #d98600;
+            --border: rgba(37, 48, 65, 0.1);
+            --shadow: 0 10px 30px rgba(24, 39, 75, 0.08);
+            --radius: 16px;
+        }
+
+        * { box-sizing: border-box; }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            padding: 24px 16px 40px;
+            font-family: "Microsoft Yahei", "PingFang SC", Arial, sans-serif;
+            color: var(--text);
+            background:
+                radial-gradient(circle at 12% 8%, rgba(59, 108, 255, 0.14), transparent 34%),
+                radial-gradient(circle at 88% 12%, rgba(23, 166, 115, 0.12), transparent 32%),
+                linear-gradient(135deg, #f8faff 0%, #eef2f7 100%);
+            background-attachment: fixed;
+        }
+
+        .page {
+            max-width: 1280px;
+            margin: 0 auto;
+        }
+
+        .topbar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 16px;
+            flex-wrap: wrap;
+            padding: 16px 20px;
+            margin-bottom: 18px;
+            background: var(--card);
+            border: 1px solid rgba(255, 255, 255, 0.9);
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            backdrop-filter: blur(12px);
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            min-width: 260px;
+        }
+
+        .back-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 8px 12px;
+            border-radius: 10px;
+            color: var(--primary);
+            background: var(--primary-soft);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+            transition: 0.2s ease;
+        }
+
+        .back-btn:hover {
+            color: #fff;
+            background: var(--primary);
+            transform: translateY(-1px);
+        }
+
+        .title-wrap h1 {
+            margin: 0;
+            font-size: 21px;
+            font-weight: 800;
+            letter-spacing: 0.2px;
+            background: linear-gradient(45deg, #2b5cff, #7b3cff);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .title-wrap p {
+            margin: 3px 0 0;
+            color: var(--muted);
+            font-size: 12px;
+        }
+
+        .token-area {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+
+        .token-input {
+            width: 240px;
+            max-width: 100%;
+            padding: 9px 12px;
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            font-size: 13px;
+            outline: none;
+            background: #fff;
+        }
+
+        .token-input:focus {
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px rgba(59, 108, 255, 0.12);
+        }
+
+        .btn-main,
+        .btn-ghost,
+        .btn-danger,
+        .btn-success {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            border: 0;
+            border-radius: 10px;
+            padding: 9px 14px;
+            font-size: 13px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: 0.2s ease;
+            white-space: nowrap;
+        }
+
+        .btn-main { color: #fff; background: var(--primary); }
+        .btn-main:hover { background: #2d58df; transform: translateY(-1px); }
+        .btn-success { color: #fff; background: var(--success); }
+        .btn-success:hover { background: #12865c; transform: translateY(-1px); }
+        .btn-ghost { color: var(--text); background: #fff; border: 1px solid var(--border); }
+        .btn-ghost:hover { border-color: rgba(59, 108, 255, 0.4); color: var(--primary); }
+        .btn-danger { color: var(--danger); background: var(--danger-soft); }
+        .btn-danger:hover { color: #fff; background: var(--danger); }
+        .btn-main:disabled,
+        .btn-success:disabled,
+        .btn-ghost:disabled {
+            opacity: 0.55;
+            cursor: not-allowed;
+            transform: none;
+        }
+
+        .token-status {
+            font-size: 12px;
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            color: var(--success);
+        }
+
+        .token-status.error { color: var(--danger); }
+
+        .summary-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 14px;
+            margin-bottom: 16px;
+        }
+
+        .summary-card {
+            background: var(--card);
+            border: 1px solid rgba(255, 255, 255, 0.9);
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            padding: 16px 18px;
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .summary-icon {
+            width: 42px;
+            height: 42px;
+            border-radius: 12px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 18px;
+            color: var(--primary);
+            background: var(--primary-soft);
+        }
+
+        .summary-card.green .summary-icon { color: var(--success); background: var(--success-soft); }
+        .summary-card.orange .summary-icon { color: var(--warning); background: rgba(217, 134, 0, 0.12); }
+
+        .summary-value { font-size: 24px; font-weight: 800; line-height: 1; }
+        .summary-label { color: var(--muted); font-size: 12px; margin-top: 4px; }
+
+        .panel {
+            background: var(--card);
+            border: 1px solid rgba(255, 255, 255, 0.9);
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            overflow: hidden;
+        }
+
+        .toolbar {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 10px;
+            padding: 16px 18px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .toolbar .form-select,
+        .toolbar .form-control {
+            border-radius: 10px;
+            border-color: var(--border);
+            font-size: 13px;
+            min-height: 38px;
+        }
+
+        .toolbar .form-select { width: 190px; }
+        .toolbar .form-control { width: 220px; }
+
+        .spacer { flex: 1; }
+
+        .dirty-badge {
+            display: none;
+            align-items: center;
+            gap: 5px;
+            padding: 5px 10px;
+            border-radius: 999px;
+            background: rgba(217, 134, 0, 0.13);
+            color: #a96800;
+            font-size: 12px;
+            font-weight: 600;
+        }
+
+        .dirty-badge.show { display: inline-flex; }
+
+        .table-wrap { overflow-x: auto; }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            min-width: 780px;
+        }
+
+        th {
+            text-align: left;
+            padding: 12px 16px;
+            font-size: 12px;
+            font-weight: 700;
+            color: var(--muted);
+            background: rgba(246, 248, 252, 0.9);
+            border-bottom: 1px solid var(--border);
+            white-space: nowrap;
+        }
+
+        td {
+            padding: 13px 16px;
+            border-bottom: 1px solid rgba(37, 48, 65, 0.07);
+            vertical-align: middle;
+            font-size: 13px;
+        }
+
+        tr:last-child td { border-bottom: 0; }
+        tbody tr:hover { background: rgba(59, 108, 255, 0.035); }
+
+        .group-chip {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            padding: 4px 9px;
+            border-radius: 999px;
+            background: var(--primary-soft);
+            color: var(--primary);
+            font-size: 12px;
+            font-weight: 600;
+            max-width: 240px;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+        }
+
+        .code-text {
+            font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+            font-size: 13px;
+            letter-spacing: 0.2px;
+            word-break: break-all;
+        }
+
+        .status-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            padding: 4px 9px;
+            border-radius: 999px;
+            font-size: 12px;
+            font-weight: 700;
+            white-space: nowrap;
+        }
+
+        .status-pill.on { color: var(--success); background: var(--success-soft); }
+        .status-pill.off { color: var(--muted); background: rgba(107, 118, 136, 0.12); }
+
+        .row-actions {
+            display: flex;
+            gap: 6px;
+            flex-wrap: nowrap;
+        }
+
+        .icon-btn {
+            width: 32px;
+            height: 32px;
+            border-radius: 9px;
+            border: 1px solid var(--border);
+            background: #fff;
+            color: var(--muted);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: 0.18s ease;
+        }
+
+        .icon-btn:hover { color: var(--primary); border-color: rgba(59, 108, 255, 0.35); background: var(--primary-soft); }
+        .icon-btn.danger:hover { color: var(--danger); border-color: rgba(229, 72, 77, 0.35); background: var(--danger-soft); }
+
+        .empty {
+            padding: 46px 20px;
+            text-align: center;
+            color: var(--muted);
+        }
+
+        .empty i { font-size: 34px; opacity: 0.45; margin-bottom: 10px; display: block; }
+
+        .footer-bar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            flex-wrap: wrap;
+            padding: 14px 18px;
+            color: var(--muted);
+            font-size: 12px;
+            border-top: 1px solid var(--border);
+            background: rgba(248, 250, 253, 0.65);
+        }
+
+        .last-status { flex: 1; min-width: 200px; }
+        .last-status.ok { color: var(--success); }
+        .last-status.err { color: var(--danger); }
+
+        /* modal */
+        .modal-mask {
+            position: fixed;
+            inset: 0;
+            z-index: 1000;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: 16px;
+            background: rgba(20, 28, 44, 0.45);
+            backdrop-filter: blur(4px);
+        }
+
+        .modal-mask.show { display: flex; }
+
+        .modal-card {
+            width: 100%;
+            max-width: 520px;
+            border-radius: 18px;
+            background: #fff;
+            box-shadow: 0 24px 70px rgba(15, 25, 50, 0.26);
+            overflow: hidden;
+            animation: modalIn 0.18s ease;
+        }
+
+        @keyframes modalIn {
+            from { opacity: 0; transform: translateY(8px) scale(0.98); }
+            to { opacity: 1; transform: translateY(0) scale(1); }
+        }
+
+        .modal-head {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 16px 20px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .modal-head h3 { margin: 0; font-size: 16px; font-weight: 800; }
+
+        .modal-close {
+            border: 0;
+            background: transparent;
+            color: var(--muted);
+            font-size: 20px;
+            cursor: pointer;
+            line-height: 1;
+        }
+
+        .modal-body { padding: 18px 20px; }
+
+        .field { margin-bottom: 14px; }
+        .field label { display: block; font-size: 12px; font-weight: 700; color: var(--muted); margin-bottom: 6px; }
+        .field input[type="text"] {
+            width: 100%;
+            padding: 10px 12px;
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            font-size: 14px;
+            outline: none;
+        }
+        .field input[type="text"]:focus { border-color: var(--primary); box-shadow: 0 0 0 3px rgba(59, 108, 255, 0.12); }
+
+        .field .hint { margin-top: 5px; font-size: 11px; color: var(--muted); }
+
+        .switch-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 10px 12px;
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            background: #fafbfe;
+        }
+
+        .switch-row span { font-size: 13px; }
+
+        .modal-foot {
+            display: flex;
+            justify-content: flex-end;
+            gap: 10px;
+            padding: 14px 20px;
+            border-top: 1px solid var(--border);
+            background: #fafbfe;
+        }
+
+        .toast {
+            position: fixed;
+            left: 50%;
+            bottom: 24px;
+            transform: translateX(-50%) translateY(12px);
+            opacity: 0;
+            pointer-events: none;
+            z-index: 2000;
+            padding: 10px 18px;
+            border-radius: 999px;
+            background: #1f2937;
+            color: #fff;
+            font-size: 13px;
+            font-weight: 600;
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.22);
+            transition: 0.2s ease;
+            max-width: 90vw;
+            text-align: center;
+        }
+
+        .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+        @media (max-width: 900px) {
+            .summary-grid { grid-template-columns: 1fr; }
+            .toolbar .form-select,
+            .toolbar .form-control { width: 100%; }
+            .toolbar .spacer { display: none; }
+            .toolbar > button { flex: 1; }
+        }
+
+        @media (max-width: 640px) {
+            body { padding: 12px 10px 28px; }
+            .topbar { padding: 14px; }
+            .token-input { width: 100%; }
+            .token-area { width: 100%; }
+            .token-area button { flex: 1; }
+            .summary-card { padding: 14px; }
+        }
+    </style>
+</head>
+<body>
+<div class="page">
+    <div class="topbar">
+        <div class="brand">
+            <a class="back-btn" href="index.html"><i class="fas fa-arrow-left"></i> 主站</a>
+            <div class="title-wrap">
+                <h1>兑换码管理工具</h1>
+                <p>添加、修改、删除各服务器兑换码，保存后写入 GitHub 仓库</p>
+            </div>
+        </div>
+        <div class="token-area">
+            <input type="password" id="githubTokenInput" class="token-input" placeholder="GitHub Personal Access Token" autocomplete="off">
+            <button id="saveTokenBtn" class="btn-main"><i class="fab fa-github"></i> 登录</button>
+            <button id="logoutTokenBtn" class="btn-danger" style="display:none;"><i class="fas fa-sign-out-alt"></i> 登出</button>
+            <span id="tokenStatus" class="token-status"></span>
+        </div>
+    </div>
+
+    <div class="summary-grid">
+        <div class="summary-card">
+            <div class="summary-icon"><i class="fas fa-ticket-alt"></i></div>
+            <div>
+                <div class="summary-value" id="statTotal">0</div>
+                <div class="summary-label">兑换码总数</div>
+            </div>
+        </div>
+        <div class="summary-card green">
+            <div class="summary-icon"><i class="fas fa-check-circle"></i></div>
+            <div>
+                <div class="summary-value" id="statEnabled">0</div>
+                <div class="summary-label">已启用</div>
+            </div>
+        </div>
+        <div class="summary-card orange">
+            <div class="summary-icon"><i class="fas fa-server"></i></div>
+            <div>
+                <div class="summary-value" id="statGroups">0</div>
+                <div class="summary-label">服务器分组</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="panel">
+        <div class="toolbar">
+            <select id="filterGroup" class="form-select">
+                <option value="__all__">全部分组</option>
+            </select>
+            <input type="text" id="searchInput" class="form-control" placeholder="搜索兑换码 / 备注">
+            <span id="dirtyBadge" class="dirty-badge"><i class="fas fa-circle-exclamation"></i> 有未保存修改</span>
+            <div class="spacer"></div>
+            <button id="addCodeBtn" class="btn-success"><i class="fas fa-plus"></i> 新增兑换码</button>
+            <button id="reloadBtn" class="btn-ghost"><i class="fas fa-rotate"></i> 重新加载</button>
+            <button id="saveBtn" class="btn-main"><i class="fab fa-github"></i> 保存到 GitHub</button>
+        </div>
+
+        <div class="table-wrap">
+            <table>
+                <thead>
+                    <tr>
+                        <th style="width: 220px;">服务器分组</th>
+                        <th style="width: 320px;">兑换码</th>
+                        <th>备注</th>
+                        <th style="width: 100px;">状态</th>
+                        <th style="width: 140px;">操作</th>
+                    </tr>
+                </thead>
+                <tbody id="codeTableBody"></tbody>
+            </table>
+        </div>
+
+        <div id="emptyState" class="empty" style="display:none;">
+            <i class="fas fa-ticket"></i>
+            <div>当前筛选条件下没有兑换码</div>
+        </div>
+
+        <div class="footer-bar">
+            <div id="lastStatus" class="last-status">正在载入兑换码数据…</div>
+            <div id="updatedAtText"></div>
+        </div>
+    </div>
+</div>
+
+<!-- 新增 / 编辑弹窗 -->
+<div id="codeModal" class="modal-mask">
+    <div class="modal-card">
+        <div class="modal-head">
+            <h3 id="modalTitle">新增兑换码</h3>
+            <button class="modal-close" id="modalCloseBtn">&times;</button>
+        </div>
+        <div class="modal-body">
+            <div class="field">
+                <label for="modalGroup">服务器分组</label>
+                <input type="text" id="modalGroup" list="groupDatalist" placeholder="global 或服务器域名">
+                <datalist id="groupDatalist"></datalist>
+                <div class="hint">填 <code>global</code> 表示所有服务器通用；也可以填具体服务器域名。</div>
+            </div>
+            <div class="field">
+                <label for="modalCode">兑换码</label>
+                <input type="text" id="modalCode" placeholder="TNK00-00000-00000-XXXXX-XXXXX" autocomplete="off">
+            </div>
+            <div class="field">
+                <label for="modalNote">备注</label>
+                <input type="text" id="modalNote" placeholder="例如：全部 Mk7 车库装备（可选）">
+            </div>
+            <div class="field" style="margin-bottom:0;">
+                <div class="switch-row">
+                    <span>启用该兑换码</span>
+                    <input type="checkbox" id="modalEnabled" class="form-check-input" style="width:20px;height:20px;">
+                </div>
+            </div>
+        </div>
+        <div class="modal-foot">
+            <button id="modalCancelBtn" class="btn-ghost">取消</button>
+            <button id="modalConfirmBtn" class="btn-main">确定</button>
+        </div>
+    </div>
+</div>
+
+<div id="toast" class="toast"></div>
+
+<script>
+(function () {
+    'use strict';
+
+    const GITHUB_OWNER = 'Kosto179cn';
+    const GITHUB_REPO = 'Kosto179cn.github.io';
+    const GITHUB_BRANCH = 'main';
+    const DATA_PATH = 'promo-codes.json';
+    const TOKEN_KEY = 'githubToken';
+
+    let data = { version: 1, updatedAt: null, servers: {} };
+    let fileSha = null;
+    let token = '';
+    let isDirty = false;
+    let editing = null; // { group, index, isNew }
+
+    const $ = function (id) { return document.getElementById(id); };
+
+    function toast(message, isError) {
+        const el = $('toast');
+        el.textContent = message;
+        el.style.background = isError ? '#b91c1c' : '#1f2937';
+        el.classList.add('show');
+        clearTimeout(toast._timer);
+        toast._timer = setTimeout(function () { el.classList.remove('show'); }, 2400);
+    }
+
+    function setStatus(message, kind) {
+        const el = $('lastStatus');
+        el.textContent = message;
+        el.className = 'last-status' + (kind ? ' ' + kind : '');
+    }
+
+    function escapeHtml(value) {
+        return String(value == null ? '' : value)
+            .replace(/&/g, '&amp;')
+            .replace(/</g, '&lt;')
+            .replace(/>/g, '&gt;')
+            .replace(/"/g, '&quot;')
+            .replace(/'/g, '&#39;');
+    }
+
+    function cleanCode(value) {
+        return String(value || '').trim().toUpperCase();
+    }
+
+    function defaultData() {
+        return { version: 1, updatedAt: new Date().toISOString(), servers: { global: [] } };
+    }
+
+    function normalizeData(input) {
+        const out = defaultData();
+        out.version = Number(input && input.version) || 1;
+        out.updatedAt = input && input.updatedAt ? String(input.updatedAt) : null;
+        out.servers = {};
+        const servers = (input && input.servers && typeof input.servers === 'object') ? input.servers : {};
+        Object.keys(servers).forEach(function (group) {
+            const list = Array.isArray(servers[group]) ? servers[group] : [];
+            out.servers[group] = list.map(function (item) {
+                if (typeof item === 'string') {
+                    return { code: cleanCode(item), note: '', enabled: true };
+                }
+                return {
+                    code: cleanCode(item && item.code),
+                    note: item && item.note != null ? String(item.note) : '',
+                    enabled: !(item && item.enabled === false)
+                };
+            }).filter(function (item) { return !!item.code; });
+        });
+        if (!Object.keys(out.servers).length) out.servers.global = [];
+        return out;
+    }
+
+    function totalCodes() {
+        return Object.keys(data.servers).reduce(function (sum, group) {
+            return sum + (data.servers[group] || []).length;
+        }, 0);
+    }
+
+    function enabledCodes() {
+        return Object.keys(data.servers).reduce(function (sum, group) {
+            return sum + (data.servers[group] || []).filter(function (item) { return item.enabled; }).length;
+        }, 0);
+    }
+
+    function setDirty(value) {
+        isDirty = !!value;
+        $('dirtyBadge').classList.toggle('show', isDirty);
+    }
+
+    function renderGroupOptions() {
+        const select = $('filterGroup');
+        const current = select.value || '__all__';
+        const groups = Object.keys(data.servers);
+        select.innerHTML = '<option value="__all__">全部分组 (' + totalCodes() + ')</option>' +
+            groups.map(function (group) {
+                return '<option value="' + escapeHtml(group) + '">' + escapeHtml(group) + ' (' + (data.servers[group] || []).length + ')</option>';
+            }).join('');
+        if (Array.from(select.options).some(function (opt) { return opt.value === current; })) {
+            select.value = current;
+        }
+
+        $('groupDatalist').innerHTML = groups.map(function (group) {
+            return '<option value="' + escapeHtml(group) + '"></option>';
+        }).join('');
+    }
+
+    function renderStats() {
+        $('statTotal').textContent = totalCodes();
+        $('statEnabled').textContent = enabledCodes();
+        $('statGroups').textContent = Object.keys(data.servers).length;
+        $('updatedAtText').textContent = data.updatedAt ? ('最后更新：' + data.updatedAt) : '';
+    }
+
+    function renderTable() {
+        const filterGroup = $('filterGroup').value || '__all__';
+        const keyword = ($('searchInput').value || '').trim().toLowerCase();
+        const tbody = $('codeTableBody');
+        const rows = [];
+
+        Object.keys(data.servers).forEach(function (group) {
+            if (filterGroup !== '__all__' && filterGroup !== group) return;
+            (data.servers[group] || []).forEach(function (item, index) {
+                if (keyword) {
+                    const haystack = (group + ' ' + item.code + ' ' + (item.note || '')).toLowerCase();
+                    if (haystack.indexOf(keyword) < 0) return;
+                }
+                rows.push({ group: group, index: index, item: item });
+            });
+        });
+
+        if (!rows.length) {
+            tbody.innerHTML = '';
+            $('emptyState').style.display = 'block';
+            return;
+        }
+        $('emptyState').style.display = 'none';
+
+        tbody.innerHTML = rows.map(function (row) {
+            const item = row.item;
+            const statusHtml = item.enabled
+                ? '<span class="status-pill on"><i class="fas fa-circle-check"></i> 启用</span>'
+                : '<span class="status-pill off"><i class="fas fa-circle-minus"></i> 停用</span>';
+            return '<tr>' +
+                '<td><span class="group-chip" title="' + escapeHtml(row.group) + '"><i class="fas fa-server"></i> ' + escapeHtml(row.group) + '</span></td>' +
+                '<td><span class="code-text">' + escapeHtml(item.code) + '</span></td>' +
+                '<td>' + (item.note ? escapeHtml(item.note) : '<span style="color:#9aa4b5;">—</span>') + '</td>' +
+                '<td>' + statusHtml + '</td>' +
+                '<td><div class="row-actions">' +
+                    '<button class="icon-btn" title="复制兑换码" data-action="copy" data-group="' + escapeHtml(row.group) + '" data-index="' + row.index + '"><i class="fas fa-copy"></i></button>' +
+                    '<button class="icon-btn" title="编辑" data-action="edit" data-group="' + escapeHtml(row.group) + '" data-index="' + row.index + '"><i class="fas fa-pen"></i></button>' +
+                    '<button class="icon-btn danger" title="删除" data-action="delete" data-group="' + escapeHtml(row.group) + '" data-index="' + row.index + '"><i class="fas fa-trash-can"></i></button>' +
+                '</div></td>' +
+            '</tr>';
+        }).join('');
+    }
+
+    function renderAll() {
+        renderGroupOptions();
+        renderStats();
+        renderTable();
+    }
+
+    function openModal(mode, group, index) {
+        editing = { mode: mode, group: group, index: index == null ? -1 : index };
+        const item = mode === 'edit' ? (data.servers[group] || [])[index] : null;
+        $('modalTitle').textContent = mode === 'edit' ? '编辑兑换码' : '新增兑换码';
+        $('modalGroup').value = item ? group : (group && group !== '__all__' ? group : 'global');
+        $('modalCode').value = item ? item.code : '';
+        $('modalNote').value = item ? (item.note || '') : '';
+        $('modalEnabled').checked = item ? !!item.enabled : true;
+        $('codeModal').classList.add('show');
+        setTimeout(function () { (item ? $('modalNote') : $('modalCode')).focus(); }, 40);
+    }
+
+    function closeModal() {
+        $('codeModal').classList.remove('show');
+        editing = null;
+    }
+
+    function showModalError(message) {
+        toast(message, true);
+    }
+
+    function saveModal() {
+        if (!editing) return;
+        const group = ($('modalGroup').value || '').trim();
+        const code = cleanCode($('modalCode').value);
+        const note = ($('modalNote').value || '').trim();
+        const enabled = $('modalEnabled').checked;
+
+        if (!group) { showModalError('请输入服务器分组'); return; }
+        if (!code) { showModalError('请输入兑换码'); return; }
+        if (code.length < 4) { showModalError('兑换码太短，请检查'); return; }
+
+        if (editing.mode === 'edit') {
+            const oldGroup = editing.group;
+            const oldIndex = editing.index;
+            const list = data.servers[oldGroup] || [];
+            const duplicate = list.some(function (item, i) {
+                return i !== oldIndex && cleanCode(item.code) === code;
+            });
+            if (duplicate) { showModalError('该分组下已存在相同兑换码'); return; }
+            const updated = { code: code, note: note, enabled: enabled };
+            if (group === oldGroup) {
+                list[oldIndex] = updated;
+            } else {
+                list.splice(oldIndex, 1);
+                if (!data.servers[group]) data.servers[group] = [];
+                data.servers[group].push(updated);
+            }
+        } else {
+            if (!data.servers[group]) data.servers[group] = [];
+            const duplicate = data.servers[group].some(function (item) {
+                return cleanCode(item.code) === code;
+            });
+            if (duplicate) { showModalError('该分组下已存在相同兑换码'); return; }
+            data.servers[group].push({ code: code, note: note, enabled: enabled });
+        }
+
+        setDirty(true);
+        closeModal();
+        renderAll();
+        toast('已更新本地列表，记得点击「保存到 GitHub」');
+    }
+
+    function deleteCode(group, index) {
+        const list = data.servers[group] || [];
+        const item = list[index];
+        if (!item) return;
+        if (!window.confirm('确定删除兑换码 ' + item.code + ' 吗？')) return;
+        list.splice(index, 1);
+        setDirty(true);
+        renderAll();
+        toast('已删除，本地尚未提交');
+    }
+
+    async function copyText(text) {
+        try {
+            await navigator.clipboard.writeText(text);
+            toast('已复制兑换码');
+        } catch (e) {
+            const ta = document.createElement('textarea');
+            ta.value = text;
+            ta.style.position = 'fixed';
+            ta.style.opacity = '0';
+            document.body.appendChild(ta);
+            ta.select();
+            try { document.execCommand('copy'); toast('已复制兑换码'); }
+            catch (err) { toast('复制失败', true); }
+            document.body.removeChild(ta);
+        }
+    }
+
+    /* ---------- GitHub Token / API ---------- */
+    function encodeUtf8Base64(text) {
+        const bytes = new TextEncoder().encode(text);
+        let binary = '';
+        bytes.forEach(function (b) { binary += String.fromCharCode(b); });
+        return btoa(binary);
+    }
+
+    function decodeUtf8Base64(base64) {
+        const binary = atob(String(base64 || '').replace(/\s/g, ''));
+        const bytes = new Uint8Array(binary.length);
+        for (let i = 0; i < binary.length; i++) bytes[i] = binary.charCodeAt(i);
+        return new TextDecoder('utf-8').decode(bytes);
+    }
+
+    function encryptToken(value) {
+        try {
+            return btoa(JSON.stringify({ token: value, timestamp: Date.now(), salt: Math.random().toString(36).slice(2, 8) }));
+        } catch (e) { return value; }
+    }
+
+    function decryptToken(value) {
+        if (!value) return '';
+        try {
+            const obj = JSON.parse(atob(value));
+            if (obj && typeof obj.token === 'string') return obj.token;
+        } catch (e) { /* 兼容明文 */ }
+        return String(value);
+    }
+
+    function githubHeaders(includeAuth) {
+        const headers = {
+            'Accept': 'application/vnd.github+json'
+        };
+        if (includeAuth && token) headers['Authorization'] = 'token ' + token;
+        return headers;
+    }
+
+    async function validateToken(candidate) {
+        if (!candidate) return false;
+        try {
+            const resp = await fetch('https://api.github.com/user', {
+                headers: githubHeadersWith(candidate)
+            });
+            return resp.ok;
+        } catch (e) { return false; }
+    }
+
+    function githubHeadersWith(candidate) {
+        return {
+            'Accept': 'application/vnd.github+json',
+            'Authorization': 'token ' + candidate
+        };
+    }
+
+    function setTokenUi(loggedIn) {
+        $('saveTokenBtn').style.display = loggedIn ? 'none' : '';
+        $('githubTokenInput').style.display = loggedIn ? 'none' : '';
+        $('logoutTokenBtn').style.display = loggedIn ? '' : 'none';
+        const status = $('tokenStatus');
+        if (loggedIn) {
+            status.className = 'token-status';
+            status.innerHTML = '<i class="fas fa-circle-check"></i> 已连接 GitHub';
+        } else {
+            status.className = 'token-status';
+            status.innerHTML = '';
+        }
+    }
+
+    async function loginWithToken(raw) {
+        const candidate = String(raw || '').trim().replace(/[^\x20-\x7E]/g, '');
+        if (!candidate) { toast('请输入 GitHub Token', true); return; }
+        const status = $('tokenStatus');
+        status.className = 'token-status';
+        status.textContent = '验证中…';
+        const ok = await validateToken(candidate);
+        if (!ok) {
+            status.className = 'token-status error';
+            status.innerHTML = '<i class="fas fa-circle-exclamation"></i> Token 无效';
+            toast('Token 无效或没有权限', true);
+            return;
+        }
+        token = candidate;
+        localStorage.setItem(TOKEN_KEY, encryptToken(token));
+        setTokenUi(true);
+        toast('登录成功，正在加载 GitHub 数据…');
+        await loadFromGitHub();
+    }
+
+    function logoutToken() {
+        token = '';
+        localStorage.removeItem(TOKEN_KEY);
+        setTokenUi(false);
+        $('githubTokenInput').value = '';
+        toast('已登出，之后仍可查看本地公开数据但无法保存');
+        loadPublicData();
+    }
+
+    async function loadPublicData() {
+        try {
+            const resp = await fetch(DATA_PATH + '?t=' + Date.now());
+            if (!resp.ok) throw new Error('HTTP ' + resp.status);
+            const json = await resp.json();
+            data = normalizeData(json);
+            renderAll();
+            setStatus('已载入公开兑换码数据（未登录，只读）', 'ok');
+        } catch (e) {
+            if (!totalCodes()) {
+                data = defaultData();
+                renderAll();
+            }
+            setStatus('读取公开数据失败：' + (e && e.message ? e.message : e), 'err');
+        }
+    }
+
+    async function loadFromGitHub() {
+        if (!token) { await loadPublicData(); return; }
+        setStatus('正在从 GitHub 读取 ' + DATA_PATH + ' …');
+        const url = 'https://api.github.com/repos/' + GITHUB_OWNER + '/' + GITHUB_REPO + '/contents/' + DATA_PATH + '?ref=' + encodeURIComponent(GITHUB_BRANCH);
+        try {
+            const resp = await fetch(url, { headers: githubHeaders(true) });
+            if (resp.status === 404) {
+                data = defaultData();
+                fileSha = null;
+                renderAll();
+                setDirty(false);
+                setStatus('仓库里还没有 ' + DATA_PATH + '，保存时会自动创建', 'ok');
+                return;
+            }
+            if (!resp.ok) throw new Error('HTTP ' + resp.status);
+            const payload = await resp.json();
+            fileSha = payload.sha || null;
+            const text = decodeUtf8Base64(payload.content || '');
+            data = normalizeData(JSON.parse(text));
+            renderAll();
+            setDirty(false);
+            setStatus('已从 GitHub 载入 ' + totalCodes() + ' 个兑换码', 'ok');
+        } catch (e) {
+            setStatus('从 GitHub 读取失败：' + (e && e.message ? e.message : e), 'err');
+            toast('从 GitHub 读取失败', true);
+        }
+    }
+
+    async function saveToGitHub() {
+        if (!token) { toast('请先登录 GitHub Token', true); return; }
+        if (!Object.keys(data.servers).length) data.servers.global = [];
+        data.version = 1;
+        data.updatedAt = new Date().toISOString();
+        const contentText = JSON.stringify(data, null, 2) + '\n';
+        const url = 'https://api.github.com/repos/' + GITHUB_OWNER + '/' + GITHUB_REPO + '/contents/' + DATA_PATH;
+        $('saveBtn').disabled = true;
+        setStatus('正在保存到 GitHub…');
+        try {
+            // 若没有 sha，先尝试取一次（文件已存在时必须带 sha 才能更新）
+            if (!fileSha) {
+                const check = await fetch(url + '?ref=' + encodeURIComponent(GITHUB_BRANCH), { headers: githubHeaders(true) });
+                if (check.ok) {
+                    const info = await check.json();
+                    fileSha = info.sha || null;
+                }
+            }
+            const body = {
+                message: 'chore(promo): 更新兑换码列表',
+                content: encodeUtf8Base64(contentText),
+                branch: GITHUB_BRANCH
+            };
+            if (fileSha) body.sha = fileSha;
+            const resp = await fetch(url, {
+                method: 'PUT',
+                headers: githubHeaders(true),
+                body: JSON.stringify(body)
+            });
+            const result = await resp.json().catch(function () { return {}; });
+            if (!resp.ok) throw new Error((result && result.message) || ('HTTP ' + resp.status));
+            if (result && result.content && result.content.sha) fileSha = result.content.sha;
+            setDirty(false);
+            renderStats();
+            setStatus('已提交到 GitHub：' + (result && result.commit && result.commit.sha ? result.commit.sha.slice(0, 7) : '成功'), 'ok');
+            toast('已保存并提交到 GitHub');
+        } catch (e) {
+            setStatus('保存失败：' + (e && e.message ? e.message : e), 'err');
+            toast('保存失败：' + (e && e.message ? e.message : e), true);
+        } finally {
+            $('saveBtn').disabled = false;
+        }
+    }
+
+    async function initToken() {
+        const stored = localStorage.getItem(TOKEN_KEY);
+        if (!stored) {
+            setTokenUi(false);
+            await loadPublicData();
+            return;
+        }
+        const candidate = decryptToken(stored);
+        if (!candidate) {
+            setTokenUi(false);
+            await loadPublicData();
+            return;
+        }
+        token = candidate;
+        const ok = await validateToken(candidate);
+        if (ok) {
+            setTokenUi(true);
+            $('githubTokenInput').value = '';
+            await loadFromGitHub();
+        } else {
+            token = '';
+            setTokenUi(false);
+            await loadPublicData();
+        }
+    }
+
+    /* ---------- 事件绑定 ---------- */
+    $('saveTokenBtn').addEventListener('click', function () {
+        loginWithToken($('githubTokenInput').value);
+    });
+
+    $('githubTokenInput').addEventListener('keydown', function (e) {
+        if (e.key === 'Enter') loginWithToken($('githubTokenInput').value);
+    });
+
+    $('logoutTokenBtn').addEventListener('click', logoutToken);
+    $('filterGroup').addEventListener('change', renderTable);
+    $('searchInput').addEventListener('input', renderTable);
+
+    $('addCodeBtn').addEventListener('click', function () {
+        openModal('add', $('filterGroup').value, -1);
+    });
+
+    $('reloadBtn').addEventListener('click', function () {
+        if (isDirty && !window.confirm('当前有未保存修改，重新加载会丢失这些修改，继续吗？')) return;
+        loadFromGitHub();
+    });
+
+    $('saveBtn').addEventListener('click', saveToGitHub);
+
+    $('modalCloseBtn').addEventListener('click', closeModal);
+    $('modalCancelBtn').addEventListener('click', closeModal);
+    $('modalConfirmBtn').addEventListener('click', saveModal);
+
+    $('modalCode').addEventListener('keydown', function (e) {
+        if (e.key === 'Enter') saveModal();
+    });
+    $('modalNote').addEventListener('keydown', function (e) {
+        if (e.key === 'Enter') saveModal();
+    });
+
+    $('codeModal').addEventListener('click', function (e) {
+        if (e.target === $('codeModal')) closeModal();
+    });
+
+    document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && $('codeModal').classList.contains('show')) closeModal();
+    });
+
+    $('codeTableBody').addEventListener('click', function (e) {
+        const btn = e.target.closest('button[data-action]');
+        if (!btn) return;
+        const action = btn.getAttribute('data-action');
+        const group = btn.getAttribute('data-group');
+        const index = Number(btn.getAttribute('data-index'));
+        const item = (data.servers[group] || [])[index];
+        if (!item) return;
+        if (action === 'copy') copyText(item.code);
+        else if (action === 'edit') openModal('edit', group, index);
+        else if (action === 'delete') deleteCode(group, index);
+    });
+
+    window.addEventListener('beforeunload', function (e) {
+        if (isDirty) {
+            e.preventDefault();
+            e.returnValue = '';
+        }
+    });
+
+    initToken();
+})();
+</script>
+</body>
+</html>

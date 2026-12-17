@@ -62,5 +62,13 @@
     "icon": "fa-file",
     "category": "other",
     "theme": "theme-other"
+  },
+  {
+    "filename": "promo-editor.html",
+    "title": "兑换码管理工具 | Kosto Hub",
+    "desc": "添加、修改、删除各服务器兑换码，保存后写入 GitHub 仓库。",
+    "icon": "fa-gift",
+    "category": "admin",
+    "theme": "theme-admin"
   }
 ]
