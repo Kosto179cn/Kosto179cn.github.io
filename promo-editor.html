@@ -583,9 +583,9 @@
         <div class="modal-body">
             <div class="field">
                 <label for="modalGroup">服务器分组</label>
-                <input type="text" id="modalGroup" list="groupDatalist" placeholder="global 或服务器域名">
+                <input type="text" id="modalGroup" list="groupDatalist" placeholder="global_cn / global_en 或服务器域名">
                 <datalist id="groupDatalist"></datalist>
-                <div class="hint">填 <code>global</code> 表示所有服务器通用；也可以填具体服务器域名。</div>
+                <div class="hint">填 <code>global_cn</code> 表示国服通用；填 <code>global_en</code> 表示外服通用；也可以填具体服务器域名（如 <code>public-deploy2.test-eu.tankionline.com</code>）。</div>
             </div>
             <div class="field">
                 <label for="modalCode">兑换码</label>
@@ -658,7 +658,12 @@
     }
 
     function defaultData() {
-        return { version: 1, updatedAt: new Date().toISOString(), servers: { global: [] } };
+        return { version: 1, updatedAt: new Date().toISOString(), servers: { global_cn: [], global_en: [] } };
+    }
+
+    const GROUP_LABELS = { global_cn: '国服通用', global_en: '外服通用' };
+    function groupLabel(group) {
+        return GROUP_LABELS[group] ? (GROUP_LABELS[group] + ' · ' + group) : group;
     }
 
     function normalizeData(input) {
@@ -669,7 +674,10 @@
         const servers = (input && input.servers && typeof input.servers === 'object') ? input.servers : {};
         Object.keys(servers).forEach(function (group) {
             const list = Array.isArray(servers[group]) ? servers[group] : [];
-            out.servers[group] = list.map(function (item) {
+            // 兼容旧版 global：统一并入外服通用，避免两个区域混用
+            const target = group === 'global' ? 'global_en' : group;
+            if (!out.servers[target]) out.servers[target] = [];
+            const normalized = list.map(function (item) {
                 if (typeof item === 'string') {
                     return { code: cleanCode(item), note: '', enabled: true };
                 }
@@ -679,8 +687,21 @@
                     enabled: !(item && item.enabled === false)
                 };
             }).filter(function (item) { return !!item.code; });
+            normalized.forEach(function (item) {
+                if (!out.servers[target].some(function (x) { return x.code === item.code; })) {
+                    out.servers[target].push(item);
+                }
+            });
         });
-        if (!Object.keys(out.servers).length) out.servers.global = [];
+        if (!out.servers.global_cn) out.servers.global_cn = [];
+        if (!out.servers.global_en) out.servers.global_en = [];
+        const ordered = {};
+        ordered.global_cn = out.servers.global_cn;
+        ordered.global_en = out.servers.global_en;
+        Object.keys(out.servers).forEach(function (group) {
+            if (group !== 'global_cn' && group !== 'global_en') ordered[group] = out.servers[group];
+        });
+        out.servers = ordered;
         return out;
     }
 
@@ -707,14 +728,16 @@
         const groups = Object.keys(data.servers);
         select.innerHTML = '<option value="__all__">全部分组 (' + totalCodes() + ')</option>' +
             groups.map(function (group) {
-                return '<option value="' + escapeHtml(group) + '">' + escapeHtml(group) + ' (' + (data.servers[group] || []).length + ')</option>';
+                return '<option value="' + escapeHtml(group) + '">' + escapeHtml(groupLabel(group)) + ' (' + (data.servers[group] || []).length + ')</option>';
             }).join('');
         if (Array.from(select.options).some(function (opt) { return opt.value === current; })) {
             select.value = current;
         }
 
-        $('groupDatalist').innerHTML = groups.map(function (group) {
-            return '<option value="' + escapeHtml(group) + '"></option>';
+        const datalistGroups = groups.slice();
+        ['global_cn', 'global_en'].forEach(function (g) { if (datalistGroups.indexOf(g) < 0) datalistGroups.unshift(g); });
+        $('groupDatalist').innerHTML = datalistGroups.map(function (group) {
+            return '<option value="' + escapeHtml(group) + '">' + escapeHtml(groupLabel(group)) + '</option>';
         }).join('');
     }
 
@@ -755,7 +778,7 @@
                 ? '<span class="status-pill on"><i class="fas fa-circle-check"></i> 启用</span>'
                 : '<span class="status-pill off"><i class="fas fa-circle-minus"></i> 停用</span>';
             return '<tr>' +
-                '<td><span class="group-chip" title="' + escapeHtml(row.group) + '"><i class="fas fa-server"></i> ' + escapeHtml(row.group) + '</span></td>' +
+                '<td><span class="group-chip" title="' + escapeHtml(row.group) + '"><i class="fas fa-server"></i> ' + escapeHtml(groupLabel(row.group)) + '</span></td>' +
                 '<td><span class="code-text">' + escapeHtml(item.code) + '</span></td>' +
                 '<td>' + (item.note ? escapeHtml(item.note) : '<span style="color:#9aa4b5;">—</span>') + '</td>' +
                 '<td>' + statusHtml + '</td>' +
@@ -778,7 +801,7 @@
         editing = { mode: mode, group: group, index: index == null ? -1 : index };
         const item = mode === 'edit' ? (data.servers[group] || [])[index] : null;
         $('modalTitle').textContent = mode === 'edit' ? '编辑兑换码' : '新增兑换码';
-        $('modalGroup').value = item ? group : (group && group !== '__all__' ? group : 'global');
+        $('modalGroup').value = item ? group : (group && group !== '__all__' ? group : 'global_cn');
         $('modalCode').value = item ? item.code : '';
         $('modalNote').value = item ? (item.note || '') : '';
         $('modalEnabled').checked = item ? !!item.enabled : true;
