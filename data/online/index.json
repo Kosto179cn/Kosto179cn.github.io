@@ -3,7 +3,7 @@
   "source": "https://balancer.3dtank.com/balancer",
   "granularity": "hourly",
   "layout": "data/online/<YYYY-MM-DD>/<HH>.json",
-  "updatedAt": "2026-12-18T17:30:38Z",
+  "updatedAt": "2026-12-18T18:30:35Z",
   "days": [
     {
       "date": "2026-11-12",
@@ -1253,16 +1253,17 @@
     },
     {
       "date": "2026-12-19",
-      "samples": 2,
+      "samples": 3,
       "hours": [
         0,
-        1
+        1,
+        2
       ],
       "peak_online": 405,
       "peak_hour": 0,
-      "low_online": 284,
-      "avg_online": 344.5,
-      "avg_inbattles": 191.0,
+      "low_online": 198,
+      "avg_online": 295.7,
+      "avg_inbattles": 163.7,
       "dir": "data/online/2026-12-19"
     }
   ],
