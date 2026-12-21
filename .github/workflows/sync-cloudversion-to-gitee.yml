@@ -24,7 +24,7 @@ jobs:
     - name: Clone Gitee repository
       run: |
         echo "Cloning Gitee repository..."
-        git clone https://${{ secrets.GITEE_USERNAME }}:${{ secrets.GITEE_TOKEN }}@gitee.com/Kosto179/kosto.git gitee-repo || exit 1
+        git clone https://${{ secrets.GITEE_USERNAME }}:${{ secrets.GITEE_TOKEN }}@gitee.com/lsssy16/kosto.git gitee-repo || exit 1
         echo "Clone successful"
 
     - name: Update cloudversion script in Gitee repo

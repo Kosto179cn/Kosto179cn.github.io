@@ -16,22 +16,6 @@ jobs:
       with:
         fetch-depth: 0
 
-    - name: Setup Node.js
-      uses: actions/setup-node@v4
-      with:
-        node-version: '18'
-
-    - name: Get file content and URL encode
-      id: encode
-      run: |
-        # Read the dictionary.json file
-        CONTENT=$(cat chinese_words_replacer/dictionary.json)
-        # URL encode the content using Node.js
-        ENCODED_CONTENT=$(node -e "console.log(encodeURIComponent(process.argv[1]))" "$CONTENT")
-        echo "encoded_content=$ENCODED_CONTENT" >> $GITHUB_OUTPUT
-        echo "Content length: ${#CONTENT} characters"
-        echo "Encoded length: ${#ENCODED_CONTENT} characters"
-
     - name: Configure Git
       run: |
         git config --global user.name "GitHub Actions"
@@ -40,7 +24,7 @@ jobs:
     - name: Clone Gitee repository
       run: |
         echo "Cloning Gitee repository..."
-        git clone https://${{ secrets.GITEE_USERNAME }}:${{ secrets.GITEE_TOKEN }}@gitee.com/Kosto179/kosto.git gitee-repo || exit 1
+        git clone https://${{ secrets.GITEE_USERNAME }}:${{ secrets.GITEE_TOKEN }}@gitee.com/lsssy16/kosto.git gitee-repo || exit 1
         echo "Clone successful"
 
     - name: Update dictionary in Gitee repo
@@ -51,8 +35,8 @@ jobs:
         ls -la
         # Create json directory if it doesn't exist
         mkdir -p json
-        # Write the URL encoded content to file
-        echo '${{ steps.encode.outputs.encoded_content }}' > json/dictionary.json
+        # 直接复制原始 JSON 文件，禁止 URL 编码，避免 Gitee 端变成 %7B... 无法解析
+        cp ../chinese_words_replacer/dictionary.json json/dictionary.json
         echo "File created: json/dictionary.json"
         echo "File size: $(wc -c < json/dictionary.json) bytes"
 
