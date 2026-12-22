@@ -62,13 +62,5 @@
     "icon": "fa-file",
     "category": "other",
     "theme": "theme-other"
-  },
-  {
-    "filename": "online.html",
-    "title": "国服每时段在线人数",
-    "desc": "每小时采集的在线/战斗人数趋势与分时明细。",
-    "icon": "fa-chart-column",
-    "category": "tool",
-    "theme": "theme-tool"
   }
 ]

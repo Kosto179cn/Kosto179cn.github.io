@@ -19,7 +19,7 @@ on:
 permissions:
   contents: write
 
-# 和 update-pages-json / collect-online-stats 的 push 错开，避免并发写冲突
+# 和 update-pages-json 的 push 错开，避免并发写冲突
 concurrency:
   group: kosto-alter-data
   cancel-in-progress: false
