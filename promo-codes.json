@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T13:27:55.146Z",
+  "updatedAt": "2026-12-24T13:10:59.189Z",
   "servers": {
     "global_cn": [
       {
@@ -16,6 +16,11 @@
       {
         "code": "TNK00-00000-003FG-HX5G2-KDZEE",
         "note": "1日vip有效期至2026年12月18日 21:00",
+        "enabled": true
+      },
+      {
+        "code": "TNK00-00000-003N6-9M5P0-CHBVT",
+        "note": "一日兑换码",
         "enabled": true
       }
     ],
