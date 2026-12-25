@@ -1,6 +1,6 @@
 {
  "source": "https://wiki.3dtank.net/装备改造",
- "fetched": "2026-12-19 22:16:43",
+ "fetched": "2026-12-25 23:28:27",
  "turrets": {
   "火焰炮": 13,
   "冰风暴": 14,
@@ -6601,7 +6601,7 @@
     "  “穿甲”"
    ],
    "con": [
-    "终极技能不再随时间自然充能"
+    "终极技能不再随时间自然充能，也无法通过声望分数充能"
    ],
    "image_url": "https://wiki.3dtank.net/images/5/56/Alteration_hull_Phoenix.png"
   },
