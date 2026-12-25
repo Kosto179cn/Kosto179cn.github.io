@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T13:27:55.146Z",
+  "updatedAt": "2026-12-24T14:34:40.760Z",
   "servers": {
     "global_cn": [
       {
@@ -14,18 +14,12 @@
         "enabled": true
       },
       {
-        "code": "TNK00-00000-003FG-HX5G2-KDZEE",
-        "note": "1日vip有效期至2026年12月18日 21:00",
+        "code": "TNK00-00000-003N6-9M5P0-CHBVT",
+        "note": "一日兑换码",
         "enabled": true
       }
     ],
-    "global_en": [
-      {
-        "code": "TNK00-00000-06UHG-H4N7F-EF6QD",
-        "note": "一日vip",
-        "enabled": true
-      }
-    ],
+    "global_en": [],
     "public-deploy2.test-eu.tankionline.com": []
   }
 }
