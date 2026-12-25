@@ -1,0 +1,566 @@
+﻿type,group,zh,en,note
+core,炮塔 (Turrets),火焰炮,Firebird,
+core,炮塔 (Turrets),冰风暴,Freeze,
+core,炮塔 (Turrets),磁力炮,Isida,
+core,炮塔 (Turrets),特斯拉,Tesla,
+core,炮塔 (Turrets),滑膛炮,Hammer,
+core,炮塔 (Turrets),离子炮,Twins,
+core,炮塔 (Turrets),火龙珠,Ricochet,
+core,炮塔 (Turrets),轰天炮,Smoky,
+core,炮塔 (Turrets),火箭炮,Striker,
+core,炮塔 (Turrets),极速炮,Vulcan,
+core,炮塔 (Turrets),雷暴炮,Thunder,
+core,炮塔 (Turrets),海啸,Tsunami,
+core,炮塔 (Turrets),蝎子,Scorpion,
+core,炮塔 (Turrets),马格南,Magnum,
+core,炮塔 (Turrets),激光炮,Railgun,
+core,炮塔 (Turrets),电磁炮,Gauss,
+core,炮塔 (Turrets),镭射炮,Shaft,
+core,炮塔 (Turrets),终结者,Terminator,
+core,炮塔 (Turrets),大锤,B0-NK,
+core,炮塔 (Turrets),雪人（炮塔）,Snowman,
+core,炮塔 (Turrets),番茄炮,Tomato Gun,
+core,炮塔 (Turrets),炮塔,Turret,
+core,底盘 (Hulls),黄蜂轻甲,Wasp,
+core,底盘 (Hulls),霍珀,Hopper,
+core,底盘 (Hulls),蜂王,Hornet,
+core,底盘 (Hulls),维京,Viking,
+core,底盘 (Hulls),猎人中甲,Hunter,
+core,底盘 (Hulls),十字军,Crusader,
+core,底盘 (Hulls),圣骑士,Paladin,
+core,底盘 (Hulls),主宰者,Dictator,
+core,底盘 (Hulls),阿瑞斯,Ares,
+core,底盘 (Hulls),泰坦,Titan,
+core,底盘 (Hulls),猛犸象,Mammoth,
+core,底盘 (Hulls),剑圣,Juggernaut,
+core,底盘 (Hulls),底盘,Hull,
+core,无人机 (Drones),神谕者,Oracle,
+core,无人机 (Drones),布鲁特斯,Brutus,
+core,无人机 (Drones),机械师（无人机）,Mechanic,
+core,无人机 (Drones),破坏者（无人机）,Saboteur,
+core,无人机 (Drones),助推器,Booster,
+core,无人机 (Drones),守卫者,Defender,
+core,无人机 (Drones),欺诈者,Trickster,
+core,无人机 (Drones),亥伯龙神,Hyperion,
+core,无人机 (Drones),危机,Crisis,
+core,无人机 (Drones),亥伯龙神 XT,Hyperion XT,
+core,无人机 (Drones),危机 XT,Crisis XT,
+core,无人机 (Drones),无人机,Drone,
+core,战斗模式 (Battle Modes),控制点,Control Points,
+core,战斗模式 (Battle Modes),围城大战,Siege Mode,
+core,战斗模式 (Battle Modes),团队剑圣,Team Juggernaut,
+core,战斗模式 (Battle Modes),团队对战,Team Deathmatch,
+core,战斗模式 (Battle Modes),橄榄球,Rugby,
+core,战斗模式 (Battle Modes),互夺军旗,Capture the Flag,
+core,战斗模式 (Battle Modes),突袭,Assault,
+core,战斗模式 (Battle Modes),死亡混战,Deathmatch,
+core,战斗模式 (Battle Modes),个人剑圣,Solo Juggernaut,
+core,战斗模式 (Battle Modes),军备竞赛,Arms Race,
+core,战斗模式 (Battle Modes),战斗模式,Battle Modes,
+core,战斗模式 (Battle Modes),模式对战,Format Battles,
+core,战斗模式 (Battle Modes),匹配,Matchmaking,
+core,战斗模式 (Battle Modes),专家战场,PRO Battles,
+core,手榴弹 (Grenades),炸弹,Bomb,
+core,手榴弹 (Grenades),迫击炮弹,Mortar,
+core,手榴弹 (Grenades),烟雾弹,Smoke,
+core,手榴弹 (Grenades),医护兵,Medic,
+core,手榴弹 (Grenades),传送,Teleport,
+core,手榴弹 (Grenades),礼花弹,Salyut,
+core,手榴弹 (Grenades),南瓜弹,Pumpkin,
+core,手榴弹 (Grenades),雪球弹,Snowball,
+core,手榴弹 (Grenades),沙皇炸弹,Tsar,
+core,手榴弹 (Grenades),手榴弹,Grenade,
+core,状态效果 (Status Effects),无敌,Immunity,
+core,状态效果 (Status Effects),增压,Supercharge,
+core,状态效果 (Status Effects),极化,Polarizer,
+core,状态效果 (Status Effects),着火,Burning,
+core,状态效果 (Status Effects),冷冻,Freezing,
+core,状态效果 (Status Effects),电磁脉冲,Electromagnetic Pulse (EMP),
+core,状态效果 (Status Effects),眩晕,Stun,
+core,状态效果 (Status Effects),穿甲,Armor-Piercing (AP),
+core,状态效果 (Status Effects),干扰器,Jammer,
+core,状态效果 (Status Effects),自毁,Self-Destruction,
+core,状态效果 (Status Effects),状态效果,Status Effect,
+core,道具 (Supplies),维修工具,Repair Kit,
+core,道具 (Supplies),护甲提升,Boosted Armor,
+core,道具 (Supplies),伤害提升,Boosted Damage,
+core,道具 (Supplies),速度提升,Speed Boost,
+core,道具 (Supplies),地雷,Mine,
+core,道具 (Supplies),手榴弹,Grenade,
+core,道具 (Supplies),金箱子,Gold Box,
+core,道具 (Supplies),核能,Nuclear Energy,
+core,道具 (Supplies),水晶,Crystal Box,
+core,道具 (Supplies),道具,Supplies,
+core,道具 (Supplies),空投箱,Supply Drop,
+core,道具 (Supplies),智能道具冷却机制,Dependent Cooldown,
+core,防御模块 (Modules),狐狸,Fox,
+core,防御模块 (Modules),獾,Badger,
+core,防御模块 (Modules),山猫,Ocelot,
+core,防御模块 (Modules),鼬,Weasel,
+core,防御模块 (Modules),狼,Wolf,
+core,防御模块 (Modules),黑豹,Panther,
+core,防御模块 (Modules),狮子,Lion,
+core,防御模块 (Modules),鲨鱼,Shark,
+core,防御模块 (Modules),海豚,Dolphin,
+core,防御模块 (Modules),虎鲸,Orka,
+core,防御模块 (Modules),灰熊,Grizzly,
+core,防御模块 (Modules),乌鸦,Raven,
+core,防御模块 (Modules),秃鹫,Vulture,
+core,防御模块 (Modules),狮鹫,Griffin,
+core,防御模块 (Modules),猎鹰,Falcon,
+core,防御模块 (Modules),猫头鹰,Owl,
+core,防御模块 (Modules),鹰,Eagle,
+core,防御模块 (Modules),蜘蛛,Spider,
+core,防御模块 (Modules),犰狳,Armadillo,
+core,防御模块 (Modules),防御模块,Protection Module,
+core,终极技能 (Overdrives),黄蜂轻甲终极技能 — N2 炸弹,N2-Bomb,
+core,终极技能 (Overdrives),霍珀终极技能 — 爆炸跳跃,Detonation Jump,
+core,终极技能 (Overdrives),蜂王终极技能 — 侦察雷达,Scout Radar,
+core,终极技能 (Overdrives),维京终极技能 — 狂暴反应堆,Berserk Reactor,
+core,终极技能 (Overdrives),十字军终极技能 — 低温冲击波,Cryo Cannon,
+core,终极技能 (Overdrives),猎人中甲终极技能 — 电磁脉冲,Electromagnetic Pulse,
+core,终极技能 (Overdrives),圣骑士终极技能 — 偏振器,Supportive Polarizer,
+core,终极技能 (Overdrives),主宰者终极技能 — 超负荷,Supplies Overload,
+core,终极技能 (Overdrives),阿瑞斯终极技能 — 高炉煤气炮,BFG Cannon,
+core,终极技能 (Overdrives),泰坦终极技能 — 保护穹顶,Protective Shield Generator,
+core,终极技能 (Overdrives),猛犸象终极技能 — AT 领域,AT-field,
+core,终极技能 (Overdrives),剑圣终极技能 — 排斥脉冲,Impulse Generator,
+core,终极技能 (Overdrives),终极技能,Overdrive,
+core,装备与外观 (Equipment & Cosmetics),装备改造,Augment,
+core,装备与外观 (Equipment & Cosmetics),微升级,Micro-upgrades,
+core,装备与外观 (Equipment & Cosmetics),改装级别,Modification (Mk),
+core,装备与外观 (Equipment & Cosmetics),升级,Upgrade,
+core,装备与外观 (Equipment & Cosmetics),装备评分,Gear Score,
+core,装备与外观 (Equipment & Cosmetics),迷彩,Paint,
+core,装备与外观 (Equipment & Cosmetics),皮肤,Skin,
+core,装备与外观 (Equipment & Cosmetics),弹道颜色,Shot Effect,
+core,装备与外观 (Equipment & Cosmetics),外观,Appearance,
+core,伤害与战斗参数 (Combat Stats),伤害,Damage,
+core,伤害与战斗参数 (Combat Stats),治疗,Healing,
+core,伤害与战斗参数 (Combat Stats),暴击伤害,Critical Damage,
+core,伤害与战斗参数 (Combat Stats),暴击,Critical Hit,
+core,伤害与战斗参数 (Combat Stats),射程,Range,
+core,伤害与战斗参数 (Combat Stats),伤害衰减距离,Damage Drop-off,
+core,伤害与战斗参数 (Combat Stats),绝对射程限制,Maximum Range,
+core,伤害与战斗参数 (Combat Stats),炮塔旋转速度,Turret Rotation Speed,
+core,伤害与战斗参数 (Combat Stats),底盘转向速度,Hull Turning Speed,
+core,伤害与战斗参数 (Combat Stats),最高速度,Max Speed,
+core,伤害与战斗参数 (Combat Stats),重量,Weight,
+core,伤害与战斗参数 (Combat Stats),功率,Power,
+core,伤害与战斗参数 (Combat Stats),防护,Protection,
+core,伤害与战斗参数 (Combat Stats),生命值,Health,
+core,伤害与战斗参数 (Combat Stats),装甲,Armor,
+core,伤害与战斗参数 (Combat Stats),装填时间,Reload Time,
+core,伤害与战斗参数 (Combat Stats),弹匣容量,Magazine Size,
+core,伤害与战斗参数 (Combat Stats),弹药数量,Ammo Count,
+core,伤害与战斗参数 (Combat Stats),射击模式,Firing Mode,
+core,伤害与战斗参数 (Combat Stats),后坐力,Recoil,
+core,伤害与战斗参数 (Combat Stats),溅射伤害,Splash Damage,
+core,伤害与战斗参数 (Combat Stats),面积伤害,Area Damage,
+core,伤害与战斗参数 (Combat Stats),穿透,Penetration,
+core,伤害与战斗参数 (Combat Stats),重生,Respawn,
+core,伤害与战斗参数 (Combat Stats),复活点,Spawn Point,
+core,伤害与战斗参数 (Combat Stats),复活无敌,Spawn Immunity,
+core,伤害与战斗参数 (Combat Stats),充能,Charging,
+core,货币与礼盒 (Currencies & Containers),游戏货币,Game Currencies,
+core,货币与礼盒 (Currencies & Containers),坦克币,Tankoins,
+core,货币与礼盒 (Currencies & Containers),红宝石,Rubies,
+core,货币与礼盒 (Currencies & Containers),水晶,Crystals,
+core,货币与礼盒 (Currencies & Containers),幸运礼盒,Containers,
+core,货币与礼盒 (Currencies & Containers),普通幸运礼盒,Common Containers,
+core,货币与礼盒 (Currencies & Containers),稀有幸运礼盒,Rare Containers,
+core,货币与礼盒 (Currencies & Containers),史诗幸运礼盒,Epic Containers,
+core,货币与礼盒 (Currencies & Containers),传奇幸运礼盒,Legendary Containers,
+core,货币与礼盒 (Currencies & Containers),异国情调,Exotic,
+core,货币与礼盒 (Currencies & Containers),钥匙,Keys,
+core,货币与礼盒 (Currencies & Containers),金币箱,Coinboxes,
+core,货币与礼盒 (Currencies & Containers),XT 礼盒,XT Containers,
+core,货币与礼盒 (Currencies & Containers),挑战,Challenges,
+core,货币与礼盒 (Currencies & Containers),高级账号,Premium Account,
+core,货币与礼盒 (Currencies & Containers),通行证,Passes,
+core,货币与礼盒 (Currencies & Containers),任务,Missions,
+core,货币与礼盒 (Currencies & Containers),日常任务,Daily Missions,
+core,货币与礼盒 (Currencies & Containers),成就,Achievements,
+core,货币与礼盒 (Currencies & Containers),礼物,Gifts,
+core,货币与礼盒 (Currencies & Containers),礼包,Product Kits,
+core,游戏系统与界面 (Systems & UI),游戏机制,Game Mechanics,
+core,游戏系统与界面 (Systems & UI),车库,Garage,
+core,游戏系统与界面 (Systems & UI),大厅,Lobby,
+core,游戏系统与界面 (Systems & UI),战场,Battle,
+core,游戏系统与界面 (Systems & UI),战斗界面,Battle Interface,
+core,游戏系统与界面 (Systems & UI),设置,Settings,
+core,游戏系统与界面 (Systems & UI),账号安全,Account Security,
+core,游戏系统与界面 (Systems & UI),帮助,Help,
+core,游戏系统与界面 (Systems & UI),技术支持,Tech Support,
+core,游戏系统与界面 (Systems & UI),新手引导,How to Start,
+core,游戏系统与界面 (Systems & UI),坦克操控,Tank Controls,
+core,游戏系统与界面 (Systems & UI),更改装备,Changing Equipment in Battle,
+core,游戏系统与界面 (Systems & UI),商店,Shop,
+core,游戏系统与界面 (Systems & UI),兑换码,Promo Codes,
+core,游戏系统与界面 (Systems & UI),折扣优惠,Special Offers,
+core,游戏系统与界面 (Systems & UI),抢先体验,Early Access,
+core,游戏系统与界面 (Systems & UI),社区,Community,
+core,游戏系统与界面 (Systems & UI),推荐系统,Referral System,
+core,游戏系统与界面 (Systems & UI),聊天,Chat,
+core,游戏系统与界面 (Systems & UI),表情,Emotes,
+core,游戏系统与界面 (Systems & UI),群组,Groups,
+core,游戏系统与界面 (Systems & UI),好友系统,Friends System,
+core,游戏系统与界面 (Systems & UI),军团系统,Clan System,
+core,游戏系统与界面 (Systems & UI),跑酷,Parkour,
+core,游戏系统与界面 (Systems & UI),论坛,Forum,
+core,游戏系统与界面 (Systems & UI),管理员助手,Assistants of Administration,
+core,游戏系统与界面 (Systems & UI),主播计划,Youtuber TO Program,
+core,游戏系统与界面 (Systems & UI),电子竞技,ESports,
+core,游戏系统与界面 (Systems & UI),博物馆,Museum,
+core,游戏系统与界面 (Systems & UI),游戏历史,History of the Game,
+core,游戏系统与界面 (Systems & UI),功勋奖章,Medal of Merit,
+core,游戏系统与界面 (Systems & UI),秘密房间,Secret Rooms,
+core,游戏系统与界面 (Systems & UI),关于游戏,About the Game,
+core,游戏系统与界面 (Systems & UI),法律问答,Legal Questions and Answers,
+core,游戏系统与界面 (Systems & UI),等级,Ranks,
+core,游戏系统与界面 (Systems & UI),评分与统计,Ratings and Statistics,
+core,游戏系统与界面 (Systems & UI),经典坦克,Tanki Classic,
+core,游戏系统与界面 (Systems & UI),反刷屏系统,Anti-flood System,
+core,游戏系统与界面 (Systems & UI),战场列表,Battle List,
+core,游戏系统与界面 (Systems & UI),组队,Group,
+core,游戏系统与界面 (Systems & UI),人机,Bots,
+core,游戏系统与界面 (Systems & UI),雷达,Radar,
+core,游戏系统与界面 (Systems & UI),坦克高亮显示,Tank Highlighting,
+core,游戏系统与界面 (Systems & UI),战斗聊天,Battle Chat,
+core,游戏系统与界面 (Systems & UI),战场统计,Battle Statistics,
+augment,装备改造 / 火焰炮,肾上腺素,Adrenaline,图片 slug 匹配
+augment,装备改造 / 火焰炮,高压泵,High-pressure pump,图片 slug 匹配
+augment,装备改造 / 火焰炮,紧凑型油箱,Compact fuel tanks,图片 slug 匹配
+augment,装备改造 / 火焰炮,燃烧混合物,Incendiary mix,图片 slug 匹配
+augment,装备改造 / 火焰炮,磁性混合物,Magnetic Mix,图片 slug 匹配
+augment,装备改造 / 火焰炮,麻痹混合物,Paralyzing mix,图片 slug 匹配
+augment,装备改造 / 火焰炮,有毒混合物,Toxic Mix,同组顺序匹配
+augment,装备改造 / 火焰炮,干扰混合物,Jamming Mix,图片 slug 匹配
+augment,装备改造 / 火焰炮,脉冲星,Pulsar,图片 slug 匹配
+augment,装备改造 / 火焰炮,露营者,Camper,图片 slug 匹配
+augment,装备改造 / 火焰炮,致命混合物,Critical Mix,图片 slug 匹配
+augment,装备改造 / 火焰炮,卓越,Excelsior,图片 slug 匹配
+augment,装备改造 / 火焰炮,凤凰,Phoenix,同组顺序匹配
+augment,装备改造 / 冰风暴,肾上腺素,Adrenaline,图片 slug 匹配
+augment,装备改造 / 冰风暴,高压泵,High-pressure pump,图片 slug 匹配
+augment,装备改造 / 冰风暴,腐蚀混合物,Corrosive mix,图片 slug 匹配
+augment,装备改造 / 冰风暴,震荡冻结,Shock freeze,图片 slug 匹配
+augment,装备改造 / 冰风暴,磁性混合物,Magnetic Mix,图片 slug 匹配
+augment,装备改造 / 冰风暴,麻痹混合物,Paralyzing Mix,图片 slug 匹配
+augment,装备改造 / 冰风暴,有毒混合物,Toxic Mix,图片 slug 匹配
+augment,装备改造 / 冰风暴,干扰混合物,Jamming Mix,同组顺序匹配
+augment,装备改造 / 冰风暴,脉冲星,Pulsar,图片 slug 匹配
+augment,装备改造 / 冰风暴,露营者,Camper,图片 slug 匹配
+augment,装备改造 / 冰风暴,致命混合物,Critical Mix,图片 slug 匹配
+augment,装备改造 / 冰风暴,稳定混合物,Stable Mix,图片 slug 匹配
+augment,装备改造 / 冰风暴,卓越,Excelsior,图片 slug 匹配
+augment,装备改造 / 冰风暴,凤凰,Phoenix,同组顺序匹配
+augment,装备改造 / 磁力炮,肾上腺素,Adrenaline,图片 slug 匹配
+augment,装备改造 / 磁力炮,宽带发射器,Broadband radiators,图片 slug 匹配
+augment,装备改造 / 磁力炮,支援纳米机器人,Support nanobots,图片 slug 匹配
+augment,装备改造 / 磁力炮,纳米反应器,Nanomass reactor,图片 slug 匹配
+augment,装备改造 / 磁力炮,磁性纳米机器人,Magnetic Nanobots,图片 slug 匹配
+augment,装备改造 / 磁力炮,眩晕纳米机器人,Stunning Nanobots,同组顺序匹配
+augment,装备改造 / 磁力炮,毒性纳米机器人,Toxic Nanobots,同组顺序匹配
+augment,装备改造 / 磁力炮,干扰纳米机器人,Jamming Nanobots,图片 slug 匹配
+augment,装备改造 / 磁力炮,脉冲星,Pulsar,图片 slug 匹配
+augment,装备改造 / 磁力炮,露营者,Camper,图片 slug 匹配
+augment,装备改造 / 磁力炮,吸血鬼纳米机器人,Vampire Nanobots,图片 slug 匹配
+augment,装备改造 / 磁力炮,可持续纳米机器人,Sustainable Nanobots,图片 slug 匹配
+augment,装备改造 / 磁力炮,注射冲击纳米机器人,Shock Nanobot Injection,图片 slug 匹配
+augment,装备改造 / 磁力炮,卓越,Excelsior,图片 slug 匹配
+augment,装备改造 / 磁力炮,凤凰,Phoenix,同组顺序匹配
+augment,装备改造 / 特斯拉,肾上腺素,Adrenaline,图片 slug 匹配
+augment,装备改造 / 特斯拉,负能量场,Minus-field,图片 slug 匹配
+augment,装备改造 / 特斯拉,加速协议,Acceleration Protocol,同组顺序匹配
+augment,装备改造 / 特斯拉,拖延协议,Dilatory Protocol,同组顺序匹配
+augment,装备改造 / 特斯拉,放热闪电,Exothermic Lightning,同组顺序匹配
+augment,装备改造 / 特斯拉,吸热闪电,Endothermic Lightning,同组顺序匹配
+augment,装备改造 / 特斯拉,超导发射,Superconducting Discharge,同组顺序匹配
+augment,装备改造 / 特斯拉,震撼闪电,Shocking Lightning,同组顺序匹配
+augment,装备改造 / 特斯拉,穿甲发射,Armor-piercing Discharge,同组顺序匹配
+augment,装备改造 / 特斯拉,干扰发射,Jamming Discharge,同组顺序匹配
+augment,装备改造 / 特斯拉,脉冲星,Pulsar,图片 slug 匹配
+augment,装备改造 / 特斯拉,露营者,Camper,图片 slug 匹配
+augment,装备改造 / 特斯拉,电动炮塔,Electroturret,同组顺序匹配
+augment,装备改造 / 特斯拉,休克疗法,Shock therapy,图片 slug 匹配
+augment,装备改造 / 特斯拉,电压增强,Increased Voltage,图片 slug 匹配
+augment,装备改造 / 特斯拉,波动拳,Hadouken,图片 slug 匹配
+augment,装备改造 / 特斯拉,卓越,Excelsior,图片 slug 匹配
+augment,装备改造 / 特斯拉,凤凰,Phoenix,同组顺序匹配
+augment,装备改造 / 滑膛炮,肾上腺素,Adrenaline,图片 slug 匹配
+augment,装备改造 / 滑膛炮,重炮手,Slugger,图片 slug 匹配
+augment,装备改造 / 滑膛炮,高容量弹鼓,High-capacity ammo clip,图片 slug 匹配
+augment,装备改造 / 滑膛炮,电子偶,Duplet,图片 slug 匹配
+augment,装备改造 / 滑膛炮,龙息,Dragon's Breath,图片 slug 匹配
+augment,装备改造 / 滑膛炮,飞龙之息,Wyvern's Breath,图片 slug 匹配
+augment,装备改造 / 滑膛炮,磁性颗粒,Magnetic Pellets,同组顺序匹配
+augment,装备改造 / 滑膛炮,眩晕颗粒,Stunning Pellets,同组顺序匹配
+augment,装备改造 / 滑膛炮,穿甲射击,Armor-Piercing Shot,图片 slug 匹配
+augment,装备改造 / 滑膛炮,干扰射击,Jamming Shot,同组顺序匹配
+augment,装备改造 / 滑膛炮,脉冲星,Pulsar,图片 slug 匹配
+augment,装备改造 / 滑膛炮,露营者,Camper,图片 slug 匹配
+augment,装备改造 / 滑膛炮,自适应重载,Adaptive reload,图片 slug 匹配
+augment,装备改造 / 滑膛炮,大口径短炮,Blunderbuss,图片 slug 匹配
+augment,装备改造 / 滑膛炮,突击弹药库,Assault Magazine,图片 slug 匹配
+augment,装备改造 / 滑膛炮,大口径颗粒,Large Caliber Pellets,同组顺序匹配
+augment,装备改造 / 滑膛炮,重型重炮手,Heavy Slugger,图片 slug 匹配
+augment,装备改造 / 滑膛炮,猎人电子偶,Hunter Duplet,图片 slug 匹配
+augment,装备改造 / 滑膛炮,左轮手枪,Revolver,图片 slug 匹配
+augment,装备改造 / 滑膛炮,拳师,Boxer,图片 slug 匹配
+augment,装备改造 / 滑膛炮,针炮,Needle Gun,同组顺序匹配
+augment,装备改造 / 滑膛炮,卓越,Excelsior,图片 slug 匹配
+augment,装备改造 / 滑膛炮,凤凰,Phoenix,图片 slug 匹配
+augment,装备改造 / 离子炮,肾上腺素,Adrenaline,图片 slug 匹配
+augment,装备改造 / 离子炮,稳定等离子体,Stabilized plasma,图片 slug 匹配
+augment,装备改造 / 离子炮,等离子体加速器,Plasma accelerators,图片 slug 匹配
+augment,装备改造 / 离子炮,重型等离子炮,Heavy Plasmagun,图片 slug 匹配
+augment,装备改造 / 离子炮,喷雾器,Vaporizer,同组顺序匹配
+augment,装备改造 / 离子炮,低温管,Cryotron,图片 slug 匹配
+augment,装备改造 / 离子炮,磁控管,Magnetron,图片 slug 匹配
+augment,装备改造 / 离子炮,构造等离子体,Tectonic Plasma,图片 slug 匹配
+augment,装备改造 / 离子炮,等离子注射器,Plasma Injector,图片 slug 匹配
+augment,装备改造 / 离子炮,等离子体干扰器,Plasma Disruptor,图片 slug 匹配
+augment,装备改造 / 离子炮,脉冲星,Pulsar,图片 slug 匹配
+augment,装备改造 / 离子炮,露营者,Camper,图片 slug 匹配
+augment,装备改造 / 离子炮,等离子涡轮加速器,Plasma Turbo Accelerators,图片 slug 匹配
+augment,装备改造 / 离子炮,等离子发生器,Plasmatron,图片 slug 匹配
+augment,装备改造 / 离子炮,暴风雨,Tempest,图片 slug 匹配
+augment,装备改造 / 离子炮,卓越,Excelsior,图片 slug 匹配
+augment,装备改造 / 离子炮,凤凰,Phoenix,同组顺序匹配
+augment,装备改造 / 火龙珠,肾上腺素,Adrenaline,图片 slug 匹配
+augment,装备改造 / 火龙珠,不稳定等离子体,Destabilized plasma,图片 slug 匹配
+augment,装备改造 / 火龙珠,负场稳定,Minus-field stabilization,图片 slug 匹配
+augment,装备改造 / 火龙珠,等离子焰炬,Plasma-torch,图片 slug 匹配
+augment,装备改造 / 火龙珠,炙热领域,Sizzling Field,图片 slug 匹配
+augment,装备改造 / 火龙珠,低温领域,Cryo field,同组顺序匹配
+augment,装备改造 / 火龙珠,磁控管,Magnetron,图片 slug 匹配
+augment,装备改造 / 火龙珠,构造场,Tectonic field,图片 slug 匹配
+augment,装备改造 / 火龙珠,超级智能负能量场,Super-smart Minus-Field,图片 slug 匹配
+augment,装备改造 / 火龙珠,干扰场,Jamming field,图片 slug 匹配
+augment,装备改造 / 火龙珠,脉冲星,Pulsar,图片 slug 匹配
+augment,装备改造 / 火龙珠,露营者,Camper,图片 slug 匹配
+augment,装备改造 / 火龙珠,狂暴,Berserk,图片 slug 匹配
+augment,装备改造 / 火龙珠,赫利俄斯,Helios,图片 slug 匹配
+augment,装备改造 / 火龙珠,等离子体共振器,Plasma Resonator,图片 slug 匹配
+augment,装备改造 / 火龙珠,拳师,BOXER,图片 slug 匹配
+augment,装备改造 / 火龙珠,卓越,Excelsior,图片 slug 匹配
+augment,装备改造 / 火龙珠,凤凰,Phoenix,图片 slug 匹配
+augment,装备改造 / 轰天炮,肾上腺素,Adrenaline,图片 slug 匹配
+augment,装备改造 / 轰天炮,突击弹药,Assault rounds,同组顺序匹配
+augment,装备改造 / 轰天炮,精确瞄准系统,High-precision aiming system,图片 slug 匹配
+augment,装备改造 / 轰天炮,超累积炮弹,Supercumulative rounds,同组顺序匹配
+augment,装备改造 / 轰天炮,燃烧弹,Incendiary rounds,同组顺序匹配
+augment,装备改造 / 轰天炮,冷冻炮弹,Cryo rounds,同组顺序匹配
+augment,装备改造 / 轰天炮,电磁脉冲炮弹,EMP Rounds,同组顺序匹配
+augment,装备改造 / 轰天炮,麻痹炮弹,Paralyzing Rounds,同组顺序匹配
+augment,装备改造 / 轰天炮,穿甲弹,Armor-Piercing Rounds,同组顺序匹配
+augment,装备改造 / 轰天炮,干扰弹,Jamming Rounds,同组顺序匹配
+augment,装备改造 / 轰天炮,脉冲星,Pulsar,图片 slug 匹配
+augment,装备改造 / 轰天炮,露营者,Camper,图片 slug 匹配
+augment,装备改造 / 轰天炮,自动加农炮,Autocannon,图片 slug 匹配
+augment,装备改造 / 轰天炮,橡胶炮弹,Rubberized Rounds,同组顺序匹配
+augment,装备改造 / 轰天炮,爆炸性炮弹,Explosive Rounds,同组顺序匹配
+augment,装备改造 / 轰天炮,分类弹药,Sorted Ammunition,同组顺序匹配
+augment,装备改造 / 轰天炮,超高速炮弹,Hyperspeed Rounds,同组顺序匹配
+augment,装备改造 / 轰天炮,卓越,Excelsior,图片 slug 匹配
+augment,装备改造 / 轰天炮,凤凰,Phoenix,同组顺序匹配
+augment,装备改造 / 火箭炮,肾上腺素,Adrenaline,图片 slug 匹配
+augment,装备改造 / 火箭炮,远程火箭炸药,Remote rocket explosives,图片 slug 匹配
+augment,装备改造 / 火箭炮,导弹发射器 «猎人»,Missile launcher «Hunter»,图片 slug 匹配
+augment,装备改造 / 火箭炮,导弹发射器 «旋风»,Missile launcher «Cyclone»,图片 slug 匹配
+augment,装备改造 / 火箭炮,燃烧导弹,Incendiary Missiles,同组顺序匹配
+augment,装备改造 / 火箭炮,冷冻导弹,Cryo Missiles,同组顺序匹配
+augment,装备改造 / 火箭炮,磁性导弹,Magnetic Missiles,同组顺序匹配
+augment,装备改造 / 火箭炮,眩晕导弹,Stunning Missiles,同组顺序匹配
+augment,装备改造 / 火箭炮,穿甲导弹,Armor-Piercing Missiles,同组顺序匹配
+augment,装备改造 / 火箭炮,干扰导弹,Jamming Missiles,同组顺序匹配
+augment,装备改造 / 火箭炮,脉冲星,Pulsar,图片 slug 匹配
+augment,装备改造 / 火箭炮,露营者,Camper,图片 slug 匹配
+augment,装备改造 / 火箭炮,导弹发射器 «铀»,Missile launcher «Uranium»,图片 slug 匹配
+augment,装备改造 / 火箭炮,导弹发射器 «串联»,Missile launcher «Tandem»,图片 slug 匹配
+augment,装备改造 / 火箭炮,导弹发射器 «九头蛇»,Missile launcher «Hydra»,图片 slug 匹配
+augment,装备改造 / 火箭炮,导弹发射器 «浮士德»,Missile launcher «Faust»,图片 slug 匹配
+augment,装备改造 / 火箭炮,真空导弹,Vacuum Missiles,同组顺序匹配
+augment,装备改造 / 火箭炮,导弹发射器 «流星»,Missile Launcher «Meteor»,同组顺序匹配
+augment,装备改造 / 火箭炮,导弹发射器 «铜指虎»,Missile Launcher «Brass Knuckles»,同组顺序匹配
+augment,装备改造 / 火箭炮,卓越,Excelsior,图片 slug 匹配
+augment,装备改造 / 火箭炮,凤凰,Phoenix,同组顺序匹配
+augment,装备改造 / 极速炮,肾上腺素,Adrenaline,图片 slug 匹配
+augment,装备改造 / 极速炮,射击速度调节器,Shooting Speed Regulator,图片 slug 匹配
+augment,装备改造 / 极速炮,更快速的水平跟踪,Reinforced aiming transmission,图片 slug 匹配
+augment,装备改造 / 极速炮,燃烧带,Incendiary band,图片 slug 匹配
+augment,装备改造 / 极速炮,冷冻带,Freezing Band,图片 slug 匹配
+augment,装备改造 / 极速炮,磁性带,Magnetic Band,图片 slug 匹配
+augment,装备改造 / 极速炮,眩晕带,Stunning Band,图片 slug 匹配
+augment,装备改造 / 极速炮,穿甲带,Armor-Piercing Band,同组顺序匹配
+augment,装备改造 / 极速炮,干扰带,Jamming Band,图片 slug 匹配
+augment,装备改造 / 极速炮,脉冲星,Pulsar,图片 slug 匹配
+augment,装备改造 / 极速炮,露营者,Camper,图片 slug 匹配
+augment,装备改造 / 极速炮,橡胶炮弹,Rubberized Rounds,图片 slug 匹配
+augment,装备改造 / 极速炮,碎纸机,Shredder,图片 slug 匹配
+augment,装备改造 / 极速炮,爆炸带,Explosive Band,图片 slug 匹配
+augment,装备改造 / 极速炮,大口径,Large Caliber,图片 slug 匹配
+augment,装备改造 / 极速炮,超高速炮弹,Hyperspeed Shells,同组顺序匹配
+augment,装备改造 / 极速炮,卓越,Excelsior,图片 slug 匹配
+augment,装备改造 / 极速炮,凤凰,Phoenix,同组顺序匹配
+augment,装备改造 / 雷暴炮,肾上腺素,Adrenaline,图片 slug 匹配
+augment,装备改造 / 雷暴炮,轻型军械自动装载机,Small caliber charging machine,图片 slug 匹配
+augment,装备改造 / 雷暴炮,穿甲弹药,Subcaliber rounds,同组顺序匹配
+augment,装备改造 / 雷暴炮,«大锤» 炮弹,«Sledgehammer» rounds,同组顺序匹配
+augment,装备改造 / 雷暴炮,«蝾螈» 炮弹,«Salamander» shells,人工校正
+augment,装备改造 / 雷暴炮,«飞龙» 炮弹,«Wyvern» shells,人工校正
+augment,装备改造 / 雷暴炮,«万磁王» 炮弹,«Magneto» shells,图片 slug 匹配
+augment,装备改造 / 雷暴炮,«和平卫士» 炮弹,«Peacekeeper» shells,同组顺序匹配
+augment,装备改造 / 雷暴炮,«腐蚀» 炮弹,«Corrosion» shells,同组顺序匹配
+augment,装备改造 / 雷暴炮,«噪音» 炮弹,«Noise» shells,同组顺序匹配
+augment,装备改造 / 雷暴炮,脉冲星,Pulsar,图片 slug 匹配
+augment,装备改造 / 雷暴炮,露营者,Camper,同组顺序匹配
+augment,装备改造 / 雷暴炮,精确弹药装载,Strict Ammunition Load,图片 slug 匹配
+augment,装备改造 / 雷暴炮,真空炮弹,Vacuum shells,图片 slug 匹配
+augment,装备改造 / 雷暴炮,超高速炮弹,Hyperspeed shells,图片 slug 匹配
+augment,装备改造 / 雷暴炮,自适应重载,Adaptive reload,图片 slug 匹配
+augment,装备改造 / 雷暴炮,«纳米技术» 炮弹,«Nanotech» shells,图片 slug 匹配
+augment,装备改造 / 雷暴炮,«铁砧» 炮弹,«Anvil» shells,图片 slug 匹配
+augment,装备改造 / 雷暴炮,螺栓,Bolter,图片 slug 匹配
+augment,装备改造 / 雷暴炮,大和,Yamato,图片 slug 匹配
+augment,装备改造 / 雷暴炮,卓越,Excelsior,图片 slug 匹配
+augment,装备改造 / 雷暴炮,凤凰,Phoenix,同组顺序匹配
+augment,装备改造 / 海啸,肾上腺素,Adrenaline,图片 slug 匹配
+augment,装备改造 / 海啸,手动射击模式,Manual Firing Mode,图片 slug 匹配
+augment,装备改造 / 海啸,爆炸性炮弹,Explosive Shells,图片 slug 匹配
+augment,装备改造 / 海啸,钨芯弹药,Tungsten Shells,图片 slug 匹配
+augment,装备改造 / 海啸,«热浪» 炮弹,"""Heat"" Shells",同组顺序匹配
+augment,装备改造 / 海啸,«冷冻» 炮弹,"""Cryo"" Shells",图片 slug 匹配
+augment,装备改造 / 海啸,«闪电» 炮弹,"""Lightning"" Shells",图片 slug 匹配
+augment,装备改造 / 海啸,«震荡» 炮弹,"""Shock"" Shells",图片 slug 匹配
+augment,装备改造 / 海啸,«钻头» 炮弹,"""Drill"" Shells",同组顺序匹配
+augment,装备改造 / 海啸,«噪音» 炮弹,"""Noise"" Shells",同组顺序匹配
+augment,装备改造 / 海啸,脉冲星,Pulsar,图片 slug 匹配
+augment,装备改造 / 海啸,露营者,Camper,图片 slug 匹配
+augment,装备改造 / 海啸,“双发”射击模式,Duplet,同组顺序匹配
+augment,装备改造 / 海啸,超级海啸,Megatsunami,图片 slug 匹配
+augment,装备改造 / 海啸,“三连发”射击模式,Triplet Firing Mode,同组顺序匹配
+augment,装备改造 / 海啸,自动加农炮,Autocannon,图片 slug 匹配
+augment,装备改造 / 海啸,分类弹药,Sorted Ammunition,图片 slug 匹配
+augment,装备改造 / 海啸,自适应重载,Adaptive Reload,图片 slug 匹配
+augment,装备改造 / 海啸,“刺剑”射击模式,"""Rapier"" Firing Mode",同组顺序匹配
+augment,装备改造 / 海啸,卓越,Excelsior,图片 slug 匹配
+augment,装备改造 / 海啸,凤凰,Phoenix,图片 slug 匹配
+augment,装备改造 / 蝎子,肾上腺素,Adrenaline,图片 slug 匹配
+augment,装备改造 / 蝎子,爆炸性炮弹,Explosive Shells,图片 slug 匹配
+augment,装备改造 / 蝎子,爆炸弹头,Explosive warheads,同组顺序匹配
+augment,装备改造 / 蝎子,导弹发射器 «狼群»,Missile launcher «Wolfpack»,同组顺序匹配
+augment,装备改造 / 蝎子,燃烧弹,Incendiary shells,同组顺序匹配
+augment,装备改造 / 蝎子,冷冻炮弹,Cryo Shells,图片 slug 匹配
+augment,装备改造 / 蝎子,电磁脉冲炮弹,EMP shells,同组顺序匹配
+augment,装备改造 / 蝎子,眩晕弹,Stun shells,同组顺序匹配
+augment,装备改造 / 蝎子,穿甲弹,Armor-piercing shells,同组顺序匹配
+augment,装备改造 / 蝎子,干扰弹,Jamming Shells,同组顺序匹配
+augment,装备改造 / 蝎子,脉冲星,Pulsar,图片 slug 匹配
+augment,装备改造 / 蝎子,露营者,Camper,图片 slug 匹配
+augment,装备改造 / 蝎子,导弹发射器 «龙卷风»,Missile launcher «Tornado»,图片 slug 匹配
+augment,装备改造 / 蝎子,导弹发射器 «蜂群»,Missile launcher «Swarm»,图片 slug 匹配
+augment,装备改造 / 蝎子,铀弹,Uranium Shells,图片 slug 匹配
+augment,装备改造 / 蝎子,导弹发射器 «矛»,Missile launcher «Spear»,同组顺序匹配
+augment,装备改造 / 蝎子,真空炮弹,Vacuum shell,同组顺序匹配
+augment,装备改造 / 蝎子,卓越,Excelsior,图片 slug 匹配
+augment,装备改造 / 蝎子,凤凰,Phoenix,同组顺序匹配
+augment,装备改造 / 马格南,肾上腺素,Adrenaline,图片 slug 匹配
+augment,装备改造 / 马格南,加强炮架,Reinforced gun carriage,图片 slug 匹配
+augment,装备改造 / 马格南,鱼叉导弹,Harpoon,图片 slug 匹配
+augment,装备改造 / 马格南,自动火药装载机,Automated gunpowder loading mechanism,图片 slug 匹配
+augment,装备改造 / 马格南,燃烧核心,Incendiary core,图片 slug 匹配
+augment,装备改造 / 马格南,冷冻炮弹,Freezing Core,同组顺序匹配
+augment,装备改造 / 马格南,磁性核心,Magnetic core,图片 slug 匹配
+augment,装备改造 / 马格南,眩晕核心,Stunning Core,图片 slug 匹配
+augment,装备改造 / 马格南,穿甲核心,Armor-Piercing Core,图片 slug 匹配
+augment,装备改造 / 马格南,干扰核心,Jamming Core,同组顺序匹配
+augment,装备改造 / 马格南,脉冲星,Pulsar,图片 slug 匹配
+augment,装备改造 / 马格南,露营者,Camper,图片 slug 匹配
+augment,装备改造 / 马格南,迫击炮弹,Mortar,图片 slug 匹配
+augment,装备改造 / 马格南,真空核心,Vacuum core,同组顺序匹配
+augment,装备改造 / 马格南,轰炸机,Bombard,图片 slug 匹配
+augment,装备改造 / 马格南,破坏者,Destroyer,图片 slug 匹配
+augment,装备改造 / 马格南,卡隆炮,Carronade,图片 slug 匹配
+augment,装备改造 / 马格南,卓越,Excelsior,图片 slug 匹配
+augment,装备改造 / 马格南,凤凰,Phoenix,同组顺序匹配
+augment,装备改造 / 激光炮,肾上腺素,Adrenaline,图片 slug 匹配
+augment,装备改造 / 激光炮,稳定炮弹,Round stabilization,图片 slug 匹配
+augment,装备改造 / 激光炮,更快速的水平跟踪,Reinforced aiming transmission,图片 slug 匹配
+augment,装备改造 / 激光炮,电磁加速器“侦察机”,Electromagnetic accelerator «Scout»,图片 slug 匹配
+augment,装备改造 / 激光炮,燃烧弹,Incendiary Rounds,人工校正
+augment,装备改造 / 激光炮,冷冻炮弹,Cryo Rounds,人工校正
+augment,装备改造 / 激光炮,电磁脉冲炮弹,EMP Rounds,同组顺序匹配
+augment,装备改造 / 激光炮,眩晕弹,Stun Rounds,同组顺序匹配
+augment,装备改造 / 激光炮,超级穿甲弹,Super Armor-Piercing Rounds,同组顺序匹配
+augment,装备改造 / 激光炮,干扰弹,Jamming Shells,图片 slug 匹配
+augment,装备改造 / 激光炮,脉冲星,Pulsar,图片 slug 匹配
+augment,装备改造 / 激光炮,露营者,Camper,图片 slug 匹配
+augment,装备改造 / 激光炮,大口径弹药,Large caliber rounds,同组顺序匹配
+augment,装备改造 / 激光炮,不稳定炮弹,Round destabilization,同组顺序匹配
+augment,装备改造 / 激光炮,“死亡使者” 强制器,«Death Herald» compulsator,图片 slug 匹配
+augment,装备改造 / 激光炮,超空间炮弹,Hyperspace rounds,同组顺序匹配
+augment,装备改造 / 激光炮,超高速炮弹,Hyperspeed shells,图片 slug 匹配
+augment,装备改造 / 激光炮,«霰弹枪» 炮弹,«Shotgun» rounds,同组顺序匹配
+augment,装备改造 / 激光炮,«圣剑» 炮弹,Excalibur rounds,同组顺序匹配
+augment,装备改造 / 激光炮,引爆器,Detonator,图片 slug 匹配
+augment,装备改造 / 激光炮,卓越,Excelsior,图片 slug 匹配
+augment,装备改造 / 激光炮,凤凰,Phoenix,同组顺序匹配
+augment,装备改造 / 电磁炮,肾上腺素,Adrenaline,图片 slug 匹配
+augment,装备改造 / 电磁炮,更快的水平跟踪,Faster Horizontal Tracking,图片 slug 匹配
+augment,装备改造 / 电磁炮,入侵瞄准处理器,Hacked Aiming Processor,图片 slug 匹配
+augment,装备改造 / 电磁炮,大口径,Large Caliber,图片 slug 匹配
+augment,装备改造 / 电磁炮,燃烧齐射,Incendiary Salvo,图片 slug 匹配
+augment,装备改造 / 电磁炮,冷冻齐射,Freezing Salvo,同组顺序匹配
+augment,装备改造 / 电磁炮,电磁齐射,Electromagnetic salvo,图片 slug 匹配
+augment,装备改造 / 电磁炮,眩晕齐射,Stunning Salvo,图片 slug 匹配
+augment,装备改造 / 电磁炮,穿甲齐射,Armor-Piercing Salvo,图片 slug 匹配
+augment,装备改造 / 电磁炮,干扰齐射,Jamming Salvo,同组顺序匹配
+augment,装备改造 / 电磁炮,脉冲星,Pulsar,图片 slug 匹配
+augment,装备改造 / 电磁炮,露营者,Camper,图片 slug 匹配
+augment,装备改造 / 电磁炮,超级螺线管,Super Solenoids,同组顺序匹配
+augment,装备改造 / 电磁炮,超高速炮弹,Hyperspeed Shells,图片 slug 匹配
+augment,装备改造 / 电磁炮,螺线管冷却,Solenoid Cooling,图片 slug 匹配
+augment,装备改造 / 电磁炮,涅墨西斯,Nemesis,图片 slug 匹配
+augment,装备改造 / 电磁炮,拳师,Boxer,图片 slug 匹配
+augment,装备改造 / 电磁炮,卓越,Excelsior,图片 slug 匹配
+augment,装备改造 / 电磁炮,凤凰,Phoenix,同组顺序匹配
+augment,装备改造 / 镭射炮,肾上腺素,Adrenaline,图片 slug 匹配
+augment,装备改造 / 镭射炮,短波发射器,Short-band emitter,图片 slug 匹配
+augment,装备改造 / 镭射炮,重型电容器,Heavy capacitors,图片 slug 匹配
+augment,装备改造 / 镭射炮,轻型电容器,Light capacitors,图片 slug 匹配
+augment,装备改造 / 镭射炮,燃烧瞄准镜,Incendiary Sight,同组顺序匹配
+augment,装备改造 / 镭射炮,冷冻瞄准镜,Freezing Sight,同组顺序匹配
+augment,装备改造 / 镭射炮,电光瞄准镜,Electrifying Sight,同组顺序匹配
+augment,装备改造 / 镭射炮,眩晕瞄准镜,Stunning Sight,同组顺序匹配
+augment,装备改造 / 镭射炮,穿甲瞄准镜,Armor-Piercing Sight,同组顺序匹配
+augment,装备改造 / 镭射炮,干扰瞄准镜,Jamming Sight,同组顺序匹配
+augment,装备改造 / 镭射炮,脉冲星,Pulsar,图片 slug 匹配
+augment,装备改造 / 镭射炮,露营者,Camper,图片 slug 匹配
+augment,装备改造 / 镭射炮,快速射击模式,Rapid-fire mode,图片 slug 匹配
+augment,装备改造 / 镭射炮,治疗发射器,Healing Emitters,同组顺序匹配
+augment,装备改造 / 镭射炮,类星体,Quasar,图片 slug 匹配
+augment,装备改造 / 镭射炮,仿星器,Stellarator,图片 slug 匹配
+augment,装备改造 / 镭射炮,卓越,Excelsior,图片 slug 匹配
+augment,装备改造 / 镭射炮,凤凰,Phoenix,同组顺序匹配
+augment,装备改造 / 底盘通用,耐热性,Heat Resistance,图片 slug 匹配
+augment,装备改造 / 底盘通用,耐寒性,Cold Resistance,图片 slug 匹配
+augment,装备改造 / 底盘通用,轻型结构,Lightweight Construction,同组顺序匹配
+augment,装备改造 / 底盘通用,重型结构,Heavyweight Construction,同组顺序匹配
+augment,装备改造 / 底盘通用,工程师,Engineer,图片 slug 匹配
+augment,装备改造 / 底盘通用,抗热,Heat Immunity,图片 slug 匹配
+augment,装备改造 / 底盘通用,抗寒,Cold Immunity,图片 slug 匹配
+augment,装备改造 / 底盘通用,抗电磁脉冲,EMP Immunity,同组顺序匹配
+augment,装备改造 / 底盘通用,抗眩晕,Stun Immunity,图片 slug 匹配
+augment,装备改造 / 底盘通用,攻强免疫,AP Immunity,同组顺序匹配
+augment,装备改造 / 底盘通用,抗干扰器,Jammer Immunity,图片 slug 匹配
+augment,装备改造 / 底盘通用,驱动器,Driver,图片 slug 匹配
+augment,装备改造 / 底盘通用,爆破手,Blaster,图片 slug 匹配
+augment,装备改造 / 底盘通用,救生员,Lifeguard,同组顺序匹配
+augment,装备改造 / 底盘通用,工兵,Miner,图片 slug 匹配
+augment,装备改造 / 底盘通用,榴弹兵,Grenadier,图片 slug 匹配
+augment,装备改造 / 底盘通用,卓越,Excelsior,图片 slug 匹配
+augment,装备改造 / 底盘通用,极端轻型结构,Extreme Lightweight Construction,图片 slug 匹配
+augment,装备改造 / 底盘通用,凤凰,Phoenix,图片 slug 匹配
+augment,装备改造 / 底盘通用,特殊防护,Special Protection,图片 slug 匹配

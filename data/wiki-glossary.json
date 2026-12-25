@@ -1,0 +1,3981 @@
+{
+ "sources": {
+  "cn": "https://wiki.3dtank.net/",
+  "en": "https://en.tankiwiki.com/"
+ },
+ "counts": {
+  "core": 229,
+  "augments": 336,
+  "total": 565
+ },
+ "core": {
+  "炮塔 (Turrets)": [
+   {
+    "zh": "火焰炮",
+    "en": "Firebird"
+   },
+   {
+    "zh": "冰风暴",
+    "en": "Freeze"
+   },
+   {
+    "zh": "磁力炮",
+    "en": "Isida"
+   },
+   {
+    "zh": "特斯拉",
+    "en": "Tesla"
+   },
+   {
+    "zh": "滑膛炮",
+    "en": "Hammer"
+   },
+   {
+    "zh": "离子炮",
+    "en": "Twins"
+   },
+   {
+    "zh": "火龙珠",
+    "en": "Ricochet"
+   },
+   {
+    "zh": "轰天炮",
+    "en": "Smoky"
+   },
+   {
+    "zh": "火箭炮",
+    "en": "Striker"
+   },
+   {
+    "zh": "极速炮",
+    "en": "Vulcan"
+   },
+   {
+    "zh": "雷暴炮",
+    "en": "Thunder"
+   },
+   {
+    "zh": "海啸",
+    "en": "Tsunami"
+   },
+   {
+    "zh": "蝎子",
+    "en": "Scorpion"
+   },
+   {
+    "zh": "马格南",
+    "en": "Magnum"
+   },
+   {
+    "zh": "激光炮",
+    "en": "Railgun"
+   },
+   {
+    "zh": "电磁炮",
+    "en": "Gauss"
+   },
+   {
+    "zh": "镭射炮",
+    "en": "Shaft"
+   },
+   {
+    "zh": "终结者",
+    "en": "Terminator"
+   },
+   {
+    "zh": "大锤",
+    "en": "B0-NK"
+   },
+   {
+    "zh": "雪人（炮塔）",
+    "en": "Snowman"
+   },
+   {
+    "zh": "番茄炮",
+    "en": "Tomato Gun"
+   },
+   {
+    "zh": "炮塔",
+    "en": "Turret"
+   }
+  ],
+  "底盘 (Hulls)": [
+   {
+    "zh": "黄蜂轻甲",
+    "en": "Wasp"
+   },
+   {
+    "zh": "霍珀",
+    "en": "Hopper"
+   },
+   {
+    "zh": "蜂王",
+    "en": "Hornet"
+   },
+   {
+    "zh": "维京",
+    "en": "Viking"
+   },
+   {
+    "zh": "猎人中甲",
+    "en": "Hunter"
+   },
+   {
+    "zh": "十字军",
+    "en": "Crusader"
+   },
+   {
+    "zh": "圣骑士",
+    "en": "Paladin"
+   },
+   {
+    "zh": "主宰者",
+    "en": "Dictator"
+   },
+   {
+    "zh": "阿瑞斯",
+    "en": "Ares"
+   },
+   {
+    "zh": "泰坦",
+    "en": "Titan"
+   },
+   {
+    "zh": "猛犸象",
+    "en": "Mammoth"
+   },
+   {
+    "zh": "剑圣",
+    "en": "Juggernaut"
+   },
+   {
+    "zh": "底盘",
+    "en": "Hull"
+   }
+  ],
+  "无人机 (Drones)": [
+   {
+    "zh": "神谕者",
+    "en": "Oracle"
+   },
+   {
+    "zh": "布鲁特斯",
+    "en": "Brutus"
+   },
+   {
+    "zh": "机械师（无人机）",
+    "en": "Mechanic"
+   },
+   {
+    "zh": "破坏者（无人机）",
+    "en": "Saboteur"
+   },
+   {
+    "zh": "助推器",
+    "en": "Booster"
+   },
+   {
+    "zh": "守卫者",
+    "en": "Defender"
+   },
+   {
+    "zh": "欺诈者",
+    "en": "Trickster"
+   },
+   {
+    "zh": "亥伯龙神",
+    "en": "Hyperion"
+   },
+   {
+    "zh": "危机",
+    "en": "Crisis"
+   },
+   {
+    "zh": "亥伯龙神 XT",
+    "en": "Hyperion XT"
+   },
+   {
+    "zh": "危机 XT",
+    "en": "Crisis XT"
+   },
+   {
+    "zh": "无人机",
+    "en": "Drone"
+   }
+  ],
+  "战斗模式 (Battle Modes)": [
+   {
+    "zh": "控制点",
+    "en": "Control Points"
+   },
+   {
+    "zh": "围城大战",
+    "en": "Siege Mode"
+   },
+   {
+    "zh": "团队剑圣",
+    "en": "Team Juggernaut"
+   },
+   {
+    "zh": "团队对战",
+    "en": "Team Deathmatch"
+   },
+   {
+    "zh": "橄榄球",
+    "en": "Rugby"
+   },
+   {
+    "zh": "互夺军旗",
+    "en": "Capture the Flag"
+   },
+   {
+    "zh": "突袭",
+    "en": "Assault"
+   },
+   {
+    "zh": "死亡混战",
+    "en": "Deathmatch"
+   },
+   {
+    "zh": "个人剑圣",
+    "en": "Solo Juggernaut"
+   },
+   {
+    "zh": "军备竞赛",
+    "en": "Arms Race"
+   },
+   {
+    "zh": "战斗模式",
+    "en": "Battle Modes"
+   },
+   {
+    "zh": "模式对战",
+    "en": "Format Battles"
+   },
+   {
+    "zh": "匹配",
+    "en": "Matchmaking"
+   },
+   {
+    "zh": "专家战场",
+    "en": "PRO Battles"
+   }
+  ],
+  "手榴弹 (Grenades)": [
+   {
+    "zh": "炸弹",
+    "en": "Bomb"
+   },
+   {
+    "zh": "迫击炮弹",
+    "en": "Mortar"
+   },
+   {
+    "zh": "烟雾弹",
+    "en": "Smoke"
+   },
+   {
+    "zh": "医护兵",
+    "en": "Medic"
+   },
+   {
+    "zh": "传送",
+    "en": "Teleport"
+   },
+   {
+    "zh": "礼花弹",
+    "en": "Salyut"
+   },
+   {
+    "zh": "南瓜弹",
+    "en": "Pumpkin"
+   },
+   {
+    "zh": "雪球弹",
+    "en": "Snowball"
+   },
+   {
+    "zh": "沙皇炸弹",
+    "en": "Tsar"
+   },
+   {
+    "zh": "手榴弹",
+    "en": "Grenade"
+   }
+  ],
+  "状态效果 (Status Effects)": [
+   {
+    "zh": "无敌",
+    "en": "Immunity"
+   },
+   {
+    "zh": "增压",
+    "en": "Supercharge"
+   },
+   {
+    "zh": "极化",
+    "en": "Polarizer"
+   },
+   {
+    "zh": "着火",
+    "en": "Burning"
+   },
+   {
+    "zh": "冷冻",
+    "en": "Freezing"
+   },
+   {
+    "zh": "电磁脉冲",
+    "en": "Electromagnetic Pulse (EMP)"
+   },
+   {
+    "zh": "眩晕",
+    "en": "Stun"
+   },
+   {
+    "zh": "穿甲",
+    "en": "Armor-Piercing (AP)"
+   },
+   {
+    "zh": "干扰器",
+    "en": "Jammer"
+   },
+   {
+    "zh": "自毁",
+    "en": "Self-Destruction"
+   },
+   {
+    "zh": "状态效果",
+    "en": "Status Effect"
+   }
+  ],
+  "道具 (Supplies)": [
+   {
+    "zh": "维修工具",
+    "en": "Repair Kit"
+   },
+   {
+    "zh": "护甲提升",
+    "en": "Boosted Armor"
+   },
+   {
+    "zh": "伤害提升",
+    "en": "Boosted Damage"
+   },
+   {
+    "zh": "速度提升",
+    "en": "Speed Boost"
+   },
+   {
+    "zh": "地雷",
+    "en": "Mine"
+   },
+   {
+    "zh": "手榴弹",
+    "en": "Grenade"
+   },
+   {
+    "zh": "金箱子",
+    "en": "Gold Box"
+   },
+   {
+    "zh": "核能",
+    "en": "Nuclear Energy"
+   },
+   {
+    "zh": "水晶",
+    "en": "Crystal Box"
+   },
+   {
+    "zh": "道具",
+    "en": "Supplies"
+   },
+   {
+    "zh": "空投箱",
+    "en": "Supply Drop"
+   },
+   {
+    "zh": "智能道具冷却机制",
+    "en": "Dependent Cooldown"
+   }
+  ],
+  "防御模块 (Modules)": [
+   {
+    "zh": "狐狸",
+    "en": "Fox"
+   },
+   {
+    "zh": "獾",
+    "en": "Badger"
+   },
+   {
+    "zh": "山猫",
+    "en": "Ocelot"
+   },
+   {
+    "zh": "鼬",
+    "en": "Weasel"
+   },
+   {
+    "zh": "狼",
+    "en": "Wolf"
+   },
+   {
+    "zh": "黑豹",
+    "en": "Panther"
+   },
+   {
+    "zh": "狮子",
+    "en": "Lion"
+   },
+   {
+    "zh": "鲨鱼",
+    "en": "Shark"
+   },
+   {
+    "zh": "海豚",
+    "en": "Dolphin"
+   },
+   {
+    "zh": "虎鲸",
+    "en": "Orka"
+   },
+   {
+    "zh": "灰熊",
+    "en": "Grizzly"
+   },
+   {
+    "zh": "乌鸦",
+    "en": "Raven"
+   },
+   {
+    "zh": "秃鹫",
+    "en": "Vulture"
+   },
+   {
+    "zh": "狮鹫",
+    "en": "Griffin"
+   },
+   {
+    "zh": "猎鹰",
+    "en": "Falcon"
+   },
+   {
+    "zh": "猫头鹰",
+    "en": "Owl"
+   },
+   {
+    "zh": "鹰",
+    "en": "Eagle"
+   },
+   {
+    "zh": "蜘蛛",
+    "en": "Spider"
+   },
+   {
+    "zh": "犰狳",
+    "en": "Armadillo"
+   },
+   {
+    "zh": "防御模块",
+    "en": "Protection Module"
+   }
+  ],
+  "终极技能 (Overdrives)": [
+   {
+    "zh": "黄蜂轻甲终极技能 — N2 炸弹",
+    "en": "N2-Bomb"
+   },
+   {
+    "zh": "霍珀终极技能 — 爆炸跳跃",
+    "en": "Detonation Jump"
+   },
+   {
+    "zh": "蜂王终极技能 — 侦察雷达",
+    "en": "Scout Radar"
+   },
+   {
+    "zh": "维京终极技能 — 狂暴反应堆",
+    "en": "Berserk Reactor"
+   },
+   {
+    "zh": "十字军终极技能 — 低温冲击波",
+    "en": "Cryo Cannon"
+   },
+   {
+    "zh": "猎人中甲终极技能 — 电磁脉冲",
+    "en": "Electromagnetic Pulse"
+   },
+   {
+    "zh": "圣骑士终极技能 — 偏振器",
+    "en": "Supportive Polarizer"
+   },
+   {
+    "zh": "主宰者终极技能 — 超负荷",
+    "en": "Supplies Overload"
+   },
+   {
+    "zh": "阿瑞斯终极技能 — 高炉煤气炮",
+    "en": "BFG Cannon"
+   },
+   {
+    "zh": "泰坦终极技能 — 保护穹顶",
+    "en": "Protective Shield Generator"
+   },
+   {
+    "zh": "猛犸象终极技能 — AT 领域",
+    "en": "AT-field"
+   },
+   {
+    "zh": "剑圣终极技能 — 排斥脉冲",
+    "en": "Impulse Generator"
+   },
+   {
+    "zh": "终极技能",
+    "en": "Overdrive"
+   }
+  ],
+  "装备与外观 (Equipment & Cosmetics)": [
+   {
+    "zh": "装备改造",
+    "en": "Augment"
+   },
+   {
+    "zh": "微升级",
+    "en": "Micro-upgrades"
+   },
+   {
+    "zh": "改装级别",
+    "en": "Modification (Mk)"
+   },
+   {
+    "zh": "升级",
+    "en": "Upgrade"
+   },
+   {
+    "zh": "装备评分",
+    "en": "Gear Score"
+   },
+   {
+    "zh": "迷彩",
+    "en": "Paint"
+   },
+   {
+    "zh": "皮肤",
+    "en": "Skin"
+   },
+   {
+    "zh": "弹道颜色",
+    "en": "Shot Effect"
+   },
+   {
+    "zh": "外观",
+    "en": "Appearance"
+   }
+  ],
+  "伤害与战斗参数 (Combat Stats)": [
+   {
+    "zh": "伤害",
+    "en": "Damage"
+   },
+   {
+    "zh": "治疗",
+    "en": "Healing"
+   },
+   {
+    "zh": "暴击伤害",
+    "en": "Critical Damage"
+   },
+   {
+    "zh": "暴击",
+    "en": "Critical Hit"
+   },
+   {
+    "zh": "射程",
+    "en": "Range"
+   },
+   {
+    "zh": "伤害衰减距离",
+    "en": "Damage Drop-off"
+   },
+   {
+    "zh": "绝对射程限制",
+    "en": "Maximum Range"
+   },
+   {
+    "zh": "炮塔旋转速度",
+    "en": "Turret Rotation Speed"
+   },
+   {
+    "zh": "底盘转向速度",
+    "en": "Hull Turning Speed"
+   },
+   {
+    "zh": "最高速度",
+    "en": "Max Speed"
+   },
+   {
+    "zh": "重量",
+    "en": "Weight"
+   },
+   {
+    "zh": "功率",
+    "en": "Power"
+   },
+   {
+    "zh": "防护",
+    "en": "Protection"
+   },
+   {
+    "zh": "生命值",
+    "en": "Health"
+   },
+   {
+    "zh": "装甲",
+    "en": "Armor"
+   },
+   {
+    "zh": "装填时间",
+    "en": "Reload Time"
+   },
+   {
+    "zh": "弹匣容量",
+    "en": "Magazine Size"
+   },
+   {
+    "zh": "弹药数量",
+    "en": "Ammo Count"
+   },
+   {
+    "zh": "射击模式",
+    "en": "Firing Mode"
+   },
+   {
+    "zh": "后坐力",
+    "en": "Recoil"
+   },
+   {
+    "zh": "溅射伤害",
+    "en": "Splash Damage"
+   },
+   {
+    "zh": "面积伤害",
+    "en": "Area Damage"
+   },
+   {
+    "zh": "穿透",
+    "en": "Penetration"
+   },
+   {
+    "zh": "重生",
+    "en": "Respawn"
+   },
+   {
+    "zh": "复活点",
+    "en": "Spawn Point"
+   },
+   {
+    "zh": "复活无敌",
+    "en": "Spawn Immunity"
+   },
+   {
+    "zh": "充能",
+    "en": "Charging"
+   }
+  ],
+  "货币与礼盒 (Currencies & Containers)": [
+   {
+    "zh": "游戏货币",
+    "en": "Game Currencies"
+   },
+   {
+    "zh": "坦克币",
+    "en": "Tankoins"
+   },
+   {
+    "zh": "红宝石",
+    "en": "Rubies"
+   },
+   {
+    "zh": "水晶",
+    "en": "Crystals"
+   },
+   {
+    "zh": "幸运礼盒",
+    "en": "Containers"
+   },
+   {
+    "zh": "普通幸运礼盒",
+    "en": "Common Containers"
+   },
+   {
+    "zh": "稀有幸运礼盒",
+    "en": "Rare Containers"
+   },
+   {
+    "zh": "史诗幸运礼盒",
+    "en": "Epic Containers"
+   },
+   {
+    "zh": "传奇幸运礼盒",
+    "en": "Legendary Containers"
+   },
+   {
+    "zh": "异国情调",
+    "en": "Exotic"
+   },
+   {
+    "zh": "钥匙",
+    "en": "Keys"
+   },
+   {
+    "zh": "金币箱",
+    "en": "Coinboxes"
+   },
+   {
+    "zh": "XT 礼盒",
+    "en": "XT Containers"
+   },
+   {
+    "zh": "挑战",
+    "en": "Challenges"
+   },
+   {
+    "zh": "高级账号",
+    "en": "Premium Account"
+   },
+   {
+    "zh": "通行证",
+    "en": "Passes"
+   },
+   {
+    "zh": "任务",
+    "en": "Missions"
+   },
+   {
+    "zh": "日常任务",
+    "en": "Daily Missions"
+   },
+   {
+    "zh": "成就",
+    "en": "Achievements"
+   },
+   {
+    "zh": "礼物",
+    "en": "Gifts"
+   },
+   {
+    "zh": "礼包",
+    "en": "Product Kits"
+   }
+  ],
+  "游戏系统与界面 (Systems & UI)": [
+   {
+    "zh": "游戏机制",
+    "en": "Game Mechanics"
+   },
+   {
+    "zh": "车库",
+    "en": "Garage"
+   },
+   {
+    "zh": "大厅",
+    "en": "Lobby"
+   },
+   {
+    "zh": "战场",
+    "en": "Battle"
+   },
+   {
+    "zh": "战斗界面",
+    "en": "Battle Interface"
+   },
+   {
+    "zh": "设置",
+    "en": "Settings"
+   },
+   {
+    "zh": "账号安全",
+    "en": "Account Security"
+   },
+   {
+    "zh": "帮助",
+    "en": "Help"
+   },
+   {
+    "zh": "技术支持",
+    "en": "Tech Support"
+   },
+   {
+    "zh": "新手引导",
+    "en": "How to Start"
+   },
+   {
+    "zh": "坦克操控",
+    "en": "Tank Controls"
+   },
+   {
+    "zh": "更改装备",
+    "en": "Changing Equipment in Battle"
+   },
+   {
+    "zh": "商店",
+    "en": "Shop"
+   },
+   {
+    "zh": "兑换码",
+    "en": "Promo Codes"
+   },
+   {
+    "zh": "折扣优惠",
+    "en": "Special Offers"
+   },
+   {
+    "zh": "抢先体验",
+    "en": "Early Access"
+   },
+   {
+    "zh": "社区",
+    "en": "Community"
+   },
+   {
+    "zh": "推荐系统",
+    "en": "Referral System"
+   },
+   {
+    "zh": "聊天",
+    "en": "Chat"
+   },
+   {
+    "zh": "表情",
+    "en": "Emotes"
+   },
+   {
+    "zh": "群组",
+    "en": "Groups"
+   },
+   {
+    "zh": "好友系统",
+    "en": "Friends System"
+   },
+   {
+    "zh": "军团系统",
+    "en": "Clan System"
+   },
+   {
+    "zh": "跑酷",
+    "en": "Parkour"
+   },
+   {
+    "zh": "论坛",
+    "en": "Forum"
+   },
+   {
+    "zh": "管理员助手",
+    "en": "Assistants of Administration"
+   },
+   {
+    "zh": "主播计划",
+    "en": "Youtuber TO Program"
+   },
+   {
+    "zh": "电子竞技",
+    "en": "ESports"
+   },
+   {
+    "zh": "博物馆",
+    "en": "Museum"
+   },
+   {
+    "zh": "游戏历史",
+    "en": "History of the Game"
+   },
+   {
+    "zh": "功勋奖章",
+    "en": "Medal of Merit"
+   },
+   {
+    "zh": "秘密房间",
+    "en": "Secret Rooms"
+   },
+   {
+    "zh": "关于游戏",
+    "en": "About the Game"
+   },
+   {
+    "zh": "法律问答",
+    "en": "Legal Questions and Answers"
+   },
+   {
+    "zh": "等级",
+    "en": "Ranks"
+   },
+   {
+    "zh": "评分与统计",
+    "en": "Ratings and Statistics"
+   },
+   {
+    "zh": "经典坦克",
+    "en": "Tanki Classic"
+   },
+   {
+    "zh": "反刷屏系统",
+    "en": "Anti-flood System"
+   },
+   {
+    "zh": "战场列表",
+    "en": "Battle List"
+   },
+   {
+    "zh": "组队",
+    "en": "Group"
+   },
+   {
+    "zh": "人机",
+    "en": "Bots"
+   },
+   {
+    "zh": "雷达",
+    "en": "Radar"
+   },
+   {
+    "zh": "坦克高亮显示",
+    "en": "Tank Highlighting"
+   },
+   {
+    "zh": "战斗聊天",
+    "en": "Battle Chat"
+   },
+   {
+    "zh": "战场统计",
+    "en": "Battle Statistics"
+   }
+  ]
+ },
+ "augments": [
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "火焰炮",
+   "turret_en": "Firebird",
+   "zh": "肾上腺素",
+   "en": "Adrenaline",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "火焰炮",
+   "turret_en": "Firebird",
+   "zh": "高压泵",
+   "en": "High-pressure pump",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "火焰炮",
+   "turret_en": "Firebird",
+   "zh": "紧凑型油箱",
+   "en": "Compact fuel tanks",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "火焰炮",
+   "turret_en": "Firebird",
+   "zh": "燃烧混合物",
+   "en": "Incendiary mix",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "火焰炮",
+   "turret_en": "Firebird",
+   "zh": "磁性混合物",
+   "en": "Magnetic Mix",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "火焰炮",
+   "turret_en": "Firebird",
+   "zh": "麻痹混合物",
+   "en": "Paralyzing mix",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "火焰炮",
+   "turret_en": "Firebird",
+   "zh": "有毒混合物",
+   "en": "Toxic Mix",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "火焰炮",
+   "turret_en": "Firebird",
+   "zh": "干扰混合物",
+   "en": "Jamming Mix",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "火焰炮",
+   "turret_en": "Firebird",
+   "zh": "脉冲星",
+   "en": "Pulsar",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "火焰炮",
+   "turret_en": "Firebird",
+   "zh": "露营者",
+   "en": "Camper",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "火焰炮",
+   "turret_en": "Firebird",
+   "zh": "致命混合物",
+   "en": "Critical Mix",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "火焰炮",
+   "turret_en": "Firebird",
+   "zh": "卓越",
+   "en": "Excelsior",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "火焰炮",
+   "turret_en": "Firebird",
+   "zh": "凤凰",
+   "en": "Phoenix",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "冰风暴",
+   "turret_en": "Freeze",
+   "zh": "肾上腺素",
+   "en": "Adrenaline",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "冰风暴",
+   "turret_en": "Freeze",
+   "zh": "高压泵",
+   "en": "High-pressure pump",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "冰风暴",
+   "turret_en": "Freeze",
+   "zh": "腐蚀混合物",
+   "en": "Corrosive mix",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "冰风暴",
+   "turret_en": "Freeze",
+   "zh": "震荡冻结",
+   "en": "Shock freeze",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "冰风暴",
+   "turret_en": "Freeze",
+   "zh": "磁性混合物",
+   "en": "Magnetic Mix",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "冰风暴",
+   "turret_en": "Freeze",
+   "zh": "麻痹混合物",
+   "en": "Paralyzing Mix",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "冰风暴",
+   "turret_en": "Freeze",
+   "zh": "有毒混合物",
+   "en": "Toxic Mix",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "冰风暴",
+   "turret_en": "Freeze",
+   "zh": "干扰混合物",
+   "en": "Jamming Mix",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "冰风暴",
+   "turret_en": "Freeze",
+   "zh": "脉冲星",
+   "en": "Pulsar",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "冰风暴",
+   "turret_en": "Freeze",
+   "zh": "露营者",
+   "en": "Camper",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "冰风暴",
+   "turret_en": "Freeze",
+   "zh": "致命混合物",
+   "en": "Critical Mix",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "冰风暴",
+   "turret_en": "Freeze",
+   "zh": "稳定混合物",
+   "en": "Stable Mix",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "冰风暴",
+   "turret_en": "Freeze",
+   "zh": "卓越",
+   "en": "Excelsior",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "冰风暴",
+   "turret_en": "Freeze",
+   "zh": "凤凰",
+   "en": "Phoenix",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "磁力炮",
+   "turret_en": "Isida",
+   "zh": "肾上腺素",
+   "en": "Adrenaline",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "磁力炮",
+   "turret_en": "Isida",
+   "zh": "宽带发射器",
+   "en": "Broadband radiators",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "磁力炮",
+   "turret_en": "Isida",
+   "zh": "支援纳米机器人",
+   "en": "Support nanobots",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "磁力炮",
+   "turret_en": "Isida",
+   "zh": "纳米反应器",
+   "en": "Nanomass reactor",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "磁力炮",
+   "turret_en": "Isida",
+   "zh": "磁性纳米机器人",
+   "en": "Magnetic Nanobots",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "磁力炮",
+   "turret_en": "Isida",
+   "zh": "眩晕纳米机器人",
+   "en": "Stunning Nanobots",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "磁力炮",
+   "turret_en": "Isida",
+   "zh": "毒性纳米机器人",
+   "en": "Toxic Nanobots",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "磁力炮",
+   "turret_en": "Isida",
+   "zh": "干扰纳米机器人",
+   "en": "Jamming Nanobots",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "磁力炮",
+   "turret_en": "Isida",
+   "zh": "脉冲星",
+   "en": "Pulsar",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "磁力炮",
+   "turret_en": "Isida",
+   "zh": "露营者",
+   "en": "Camper",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "磁力炮",
+   "turret_en": "Isida",
+   "zh": "吸血鬼纳米机器人",
+   "en": "Vampire Nanobots",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "磁力炮",
+   "turret_en": "Isida",
+   "zh": "可持续纳米机器人",
+   "en": "Sustainable Nanobots",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "磁力炮",
+   "turret_en": "Isida",
+   "zh": "注射冲击纳米机器人",
+   "en": "Shock Nanobot Injection",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "磁力炮",
+   "turret_en": "Isida",
+   "zh": "卓越",
+   "en": "Excelsior",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "磁力炮",
+   "turret_en": "Isida",
+   "zh": "凤凰",
+   "en": "Phoenix",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "特斯拉",
+   "turret_en": "Tesla",
+   "zh": "肾上腺素",
+   "en": "Adrenaline",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "特斯拉",
+   "turret_en": "Tesla",
+   "zh": "负能量场",
+   "en": "Minus-field",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "特斯拉",
+   "turret_en": "Tesla",
+   "zh": "加速协议",
+   "en": "Acceleration Protocol",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "特斯拉",
+   "turret_en": "Tesla",
+   "zh": "拖延协议",
+   "en": "Dilatory Protocol",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "特斯拉",
+   "turret_en": "Tesla",
+   "zh": "放热闪电",
+   "en": "Exothermic Lightning",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "特斯拉",
+   "turret_en": "Tesla",
+   "zh": "吸热闪电",
+   "en": "Endothermic Lightning",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "特斯拉",
+   "turret_en": "Tesla",
+   "zh": "超导发射",
+   "en": "Superconducting Discharge",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "特斯拉",
+   "turret_en": "Tesla",
+   "zh": "震撼闪电",
+   "en": "Shocking Lightning",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "特斯拉",
+   "turret_en": "Tesla",
+   "zh": "穿甲发射",
+   "en": "Armor-piercing Discharge",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "特斯拉",
+   "turret_en": "Tesla",
+   "zh": "干扰发射",
+   "en": "Jamming Discharge",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "特斯拉",
+   "turret_en": "Tesla",
+   "zh": "脉冲星",
+   "en": "Pulsar",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "特斯拉",
+   "turret_en": "Tesla",
+   "zh": "露营者",
+   "en": "Camper",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "特斯拉",
+   "turret_en": "Tesla",
+   "zh": "电动炮塔",
+   "en": "Electroturret",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "特斯拉",
+   "turret_en": "Tesla",
+   "zh": "休克疗法",
+   "en": "Shock therapy",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "特斯拉",
+   "turret_en": "Tesla",
+   "zh": "电压增强",
+   "en": "Increased Voltage",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "特斯拉",
+   "turret_en": "Tesla",
+   "zh": "波动拳",
+   "en": "Hadouken",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "特斯拉",
+   "turret_en": "Tesla",
+   "zh": "卓越",
+   "en": "Excelsior",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "特斯拉",
+   "turret_en": "Tesla",
+   "zh": "凤凰",
+   "en": "Phoenix",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "滑膛炮",
+   "turret_en": "Hammer",
+   "zh": "肾上腺素",
+   "en": "Adrenaline",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "滑膛炮",
+   "turret_en": "Hammer",
+   "zh": "重炮手",
+   "en": "Slugger",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "滑膛炮",
+   "turret_en": "Hammer",
+   "zh": "高容量弹鼓",
+   "en": "High-capacity ammo clip",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "滑膛炮",
+   "turret_en": "Hammer",
+   "zh": "电子偶",
+   "en": "Duplet",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "滑膛炮",
+   "turret_en": "Hammer",
+   "zh": "龙息",
+   "en": "Dragon's Breath",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "滑膛炮",
+   "turret_en": "Hammer",
+   "zh": "飞龙之息",
+   "en": "Wyvern's Breath",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "滑膛炮",
+   "turret_en": "Hammer",
+   "zh": "磁性颗粒",
+   "en": "Magnetic Pellets",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "滑膛炮",
+   "turret_en": "Hammer",
+   "zh": "眩晕颗粒",
+   "en": "Stunning Pellets",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "滑膛炮",
+   "turret_en": "Hammer",
+   "zh": "穿甲射击",
+   "en": "Armor-Piercing Shot",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "滑膛炮",
+   "turret_en": "Hammer",
+   "zh": "干扰射击",
+   "en": "Jamming Shot",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "滑膛炮",
+   "turret_en": "Hammer",
+   "zh": "脉冲星",
+   "en": "Pulsar",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "滑膛炮",
+   "turret_en": "Hammer",
+   "zh": "露营者",
+   "en": "Camper",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "滑膛炮",
+   "turret_en": "Hammer",
+   "zh": "自适应重载",
+   "en": "Adaptive reload",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "滑膛炮",
+   "turret_en": "Hammer",
+   "zh": "大口径短炮",
+   "en": "Blunderbuss",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "滑膛炮",
+   "turret_en": "Hammer",
+   "zh": "突击弹药库",
+   "en": "Assault Magazine",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "滑膛炮",
+   "turret_en": "Hammer",
+   "zh": "大口径颗粒",
+   "en": "Large Caliber Pellets",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "滑膛炮",
+   "turret_en": "Hammer",
+   "zh": "重型重炮手",
+   "en": "Heavy Slugger",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "滑膛炮",
+   "turret_en": "Hammer",
+   "zh": "猎人电子偶",
+   "en": "Hunter Duplet",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "滑膛炮",
+   "turret_en": "Hammer",
+   "zh": "左轮手枪",
+   "en": "Revolver",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "滑膛炮",
+   "turret_en": "Hammer",
+   "zh": "拳师",
+   "en": "Boxer",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "滑膛炮",
+   "turret_en": "Hammer",
+   "zh": "针炮",
+   "en": "Needle Gun",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "滑膛炮",
+   "turret_en": "Hammer",
+   "zh": "卓越",
+   "en": "Excelsior",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "滑膛炮",
+   "turret_en": "Hammer",
+   "zh": "凤凰",
+   "en": "Phoenix",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "离子炮",
+   "turret_en": "Twins",
+   "zh": "肾上腺素",
+   "en": "Adrenaline",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "离子炮",
+   "turret_en": "Twins",
+   "zh": "稳定等离子体",
+   "en": "Stabilized plasma",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "离子炮",
+   "turret_en": "Twins",
+   "zh": "等离子体加速器",
+   "en": "Plasma accelerators",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "离子炮",
+   "turret_en": "Twins",
+   "zh": "重型等离子炮",
+   "en": "Heavy Plasmagun",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "离子炮",
+   "turret_en": "Twins",
+   "zh": "喷雾器",
+   "en": "Vaporizer",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "离子炮",
+   "turret_en": "Twins",
+   "zh": "低温管",
+   "en": "Cryotron",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "离子炮",
+   "turret_en": "Twins",
+   "zh": "磁控管",
+   "en": "Magnetron",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "离子炮",
+   "turret_en": "Twins",
+   "zh": "构造等离子体",
+   "en": "Tectonic Plasma",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "离子炮",
+   "turret_en": "Twins",
+   "zh": "等离子注射器",
+   "en": "Plasma Injector",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "离子炮",
+   "turret_en": "Twins",
+   "zh": "等离子体干扰器",
+   "en": "Plasma Disruptor",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "离子炮",
+   "turret_en": "Twins",
+   "zh": "脉冲星",
+   "en": "Pulsar",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "离子炮",
+   "turret_en": "Twins",
+   "zh": "露营者",
+   "en": "Camper",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "离子炮",
+   "turret_en": "Twins",
+   "zh": "等离子涡轮加速器",
+   "en": "Plasma Turbo Accelerators",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "离子炮",
+   "turret_en": "Twins",
+   "zh": "等离子发生器",
+   "en": "Plasmatron",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "离子炮",
+   "turret_en": "Twins",
+   "zh": "暴风雨",
+   "en": "Tempest",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "离子炮",
+   "turret_en": "Twins",
+   "zh": "卓越",
+   "en": "Excelsior",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "离子炮",
+   "turret_en": "Twins",
+   "zh": "凤凰",
+   "en": "Phoenix",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "火龙珠",
+   "turret_en": "Ricochet",
+   "zh": "肾上腺素",
+   "en": "Adrenaline",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "火龙珠",
+   "turret_en": "Ricochet",
+   "zh": "不稳定等离子体",
+   "en": "Destabilized plasma",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "火龙珠",
+   "turret_en": "Ricochet",
+   "zh": "负场稳定",
+   "en": "Minus-field stabilization",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "火龙珠",
+   "turret_en": "Ricochet",
+   "zh": "等离子焰炬",
+   "en": "Plasma-torch",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "火龙珠",
+   "turret_en": "Ricochet",
+   "zh": "炙热领域",
+   "en": "Sizzling Field",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "火龙珠",
+   "turret_en": "Ricochet",
+   "zh": "低温领域",
+   "en": "Cryo field",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "火龙珠",
+   "turret_en": "Ricochet",
+   "zh": "磁控管",
+   "en": "Magnetron",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "火龙珠",
+   "turret_en": "Ricochet",
+   "zh": "构造场",
+   "en": "Tectonic field",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "火龙珠",
+   "turret_en": "Ricochet",
+   "zh": "超级智能负能量场",
+   "en": "Super-smart Minus-Field",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "火龙珠",
+   "turret_en": "Ricochet",
+   "zh": "干扰场",
+   "en": "Jamming field",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "火龙珠",
+   "turret_en": "Ricochet",
+   "zh": "脉冲星",
+   "en": "Pulsar",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "火龙珠",
+   "turret_en": "Ricochet",
+   "zh": "露营者",
+   "en": "Camper",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "火龙珠",
+   "turret_en": "Ricochet",
+   "zh": "狂暴",
+   "en": "Berserk",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "火龙珠",
+   "turret_en": "Ricochet",
+   "zh": "赫利俄斯",
+   "en": "Helios",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "火龙珠",
+   "turret_en": "Ricochet",
+   "zh": "等离子体共振器",
+   "en": "Plasma Resonator",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "火龙珠",
+   "turret_en": "Ricochet",
+   "zh": "拳师",
+   "en": "BOXER",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "火龙珠",
+   "turret_en": "Ricochet",
+   "zh": "卓越",
+   "en": "Excelsior",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "火龙珠",
+   "turret_en": "Ricochet",
+   "zh": "凤凰",
+   "en": "Phoenix",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "轰天炮",
+   "turret_en": "Smoky",
+   "zh": "肾上腺素",
+   "en": "Adrenaline",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "轰天炮",
+   "turret_en": "Smoky",
+   "zh": "突击弹药",
+   "en": "Assault rounds",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "轰天炮",
+   "turret_en": "Smoky",
+   "zh": "精确瞄准系统",
+   "en": "High-precision aiming system",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "轰天炮",
+   "turret_en": "Smoky",
+   "zh": "超累积炮弹",
+   "en": "Supercumulative rounds",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "轰天炮",
+   "turret_en": "Smoky",
+   "zh": "燃烧弹",
+   "en": "Incendiary rounds",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "轰天炮",
+   "turret_en": "Smoky",
+   "zh": "冷冻炮弹",
+   "en": "Cryo rounds",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "轰天炮",
+   "turret_en": "Smoky",
+   "zh": "电磁脉冲炮弹",
+   "en": "EMP Rounds",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "轰天炮",
+   "turret_en": "Smoky",
+   "zh": "麻痹炮弹",
+   "en": "Paralyzing Rounds",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "轰天炮",
+   "turret_en": "Smoky",
+   "zh": "穿甲弹",
+   "en": "Armor-Piercing Rounds",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "轰天炮",
+   "turret_en": "Smoky",
+   "zh": "干扰弹",
+   "en": "Jamming Rounds",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "轰天炮",
+   "turret_en": "Smoky",
+   "zh": "脉冲星",
+   "en": "Pulsar",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "轰天炮",
+   "turret_en": "Smoky",
+   "zh": "露营者",
+   "en": "Camper",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "轰天炮",
+   "turret_en": "Smoky",
+   "zh": "自动加农炮",
+   "en": "Autocannon",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "轰天炮",
+   "turret_en": "Smoky",
+   "zh": "橡胶炮弹",
+   "en": "Rubberized Rounds",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "轰天炮",
+   "turret_en": "Smoky",
+   "zh": "爆炸性炮弹",
+   "en": "Explosive Rounds",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "轰天炮",
+   "turret_en": "Smoky",
+   "zh": "分类弹药",
+   "en": "Sorted Ammunition",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "轰天炮",
+   "turret_en": "Smoky",
+   "zh": "超高速炮弹",
+   "en": "Hyperspeed Rounds",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "轰天炮",
+   "turret_en": "Smoky",
+   "zh": "卓越",
+   "en": "Excelsior",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "轰天炮",
+   "turret_en": "Smoky",
+   "zh": "凤凰",
+   "en": "Phoenix",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "火箭炮",
+   "turret_en": "Striker",
+   "zh": "肾上腺素",
+   "en": "Adrenaline",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "火箭炮",
+   "turret_en": "Striker",
+   "zh": "远程火箭炸药",
+   "en": "Remote rocket explosives",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "火箭炮",
+   "turret_en": "Striker",
+   "zh": "导弹发射器 «猎人»",
+   "en": "Missile launcher «Hunter»",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "火箭炮",
+   "turret_en": "Striker",
+   "zh": "导弹发射器 «旋风»",
+   "en": "Missile launcher «Cyclone»",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "火箭炮",
+   "turret_en": "Striker",
+   "zh": "燃烧导弹",
+   "en": "Incendiary Missiles",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "火箭炮",
+   "turret_en": "Striker",
+   "zh": "冷冻导弹",
+   "en": "Cryo Missiles",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "火箭炮",
+   "turret_en": "Striker",
+   "zh": "磁性导弹",
+   "en": "Magnetic Missiles",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "火箭炮",
+   "turret_en": "Striker",
+   "zh": "眩晕导弹",
+   "en": "Stunning Missiles",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "火箭炮",
+   "turret_en": "Striker",
+   "zh": "穿甲导弹",
+   "en": "Armor-Piercing Missiles",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "火箭炮",
+   "turret_en": "Striker",
+   "zh": "干扰导弹",
+   "en": "Jamming Missiles",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "火箭炮",
+   "turret_en": "Striker",
+   "zh": "脉冲星",
+   "en": "Pulsar",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "火箭炮",
+   "turret_en": "Striker",
+   "zh": "露营者",
+   "en": "Camper",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "火箭炮",
+   "turret_en": "Striker",
+   "zh": "导弹发射器 «铀»",
+   "en": "Missile launcher «Uranium»",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "火箭炮",
+   "turret_en": "Striker",
+   "zh": "导弹发射器 «串联»",
+   "en": "Missile launcher «Tandem»",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "火箭炮",
+   "turret_en": "Striker",
+   "zh": "导弹发射器 «九头蛇»",
+   "en": "Missile launcher «Hydra»",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "火箭炮",
+   "turret_en": "Striker",
+   "zh": "导弹发射器 «浮士德»",
+   "en": "Missile launcher «Faust»",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "火箭炮",
+   "turret_en": "Striker",
+   "zh": "真空导弹",
+   "en": "Vacuum Missiles",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "火箭炮",
+   "turret_en": "Striker",
+   "zh": "导弹发射器 «流星»",
+   "en": "Missile Launcher «Meteor»",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "火箭炮",
+   "turret_en": "Striker",
+   "zh": "导弹发射器 «铜指虎»",
+   "en": "Missile Launcher «Brass Knuckles»",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "火箭炮",
+   "turret_en": "Striker",
+   "zh": "卓越",
+   "en": "Excelsior",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "火箭炮",
+   "turret_en": "Striker",
+   "zh": "凤凰",
+   "en": "Phoenix",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "极速炮",
+   "turret_en": "Vulcan",
+   "zh": "肾上腺素",
+   "en": "Adrenaline",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "极速炮",
+   "turret_en": "Vulcan",
+   "zh": "射击速度调节器",
+   "en": "Shooting Speed Regulator",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "极速炮",
+   "turret_en": "Vulcan",
+   "zh": "更快速的水平跟踪",
+   "en": "Reinforced aiming transmission",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "极速炮",
+   "turret_en": "Vulcan",
+   "zh": "燃烧带",
+   "en": "Incendiary band",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "极速炮",
+   "turret_en": "Vulcan",
+   "zh": "冷冻带",
+   "en": "Freezing Band",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "极速炮",
+   "turret_en": "Vulcan",
+   "zh": "磁性带",
+   "en": "Magnetic Band",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "极速炮",
+   "turret_en": "Vulcan",
+   "zh": "眩晕带",
+   "en": "Stunning Band",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "极速炮",
+   "turret_en": "Vulcan",
+   "zh": "穿甲带",
+   "en": "Armor-Piercing Band",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "极速炮",
+   "turret_en": "Vulcan",
+   "zh": "干扰带",
+   "en": "Jamming Band",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "极速炮",
+   "turret_en": "Vulcan",
+   "zh": "脉冲星",
+   "en": "Pulsar",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "极速炮",
+   "turret_en": "Vulcan",
+   "zh": "露营者",
+   "en": "Camper",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "极速炮",
+   "turret_en": "Vulcan",
+   "zh": "橡胶炮弹",
+   "en": "Rubberized Rounds",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "极速炮",
+   "turret_en": "Vulcan",
+   "zh": "碎纸机",
+   "en": "Shredder",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "极速炮",
+   "turret_en": "Vulcan",
+   "zh": "爆炸带",
+   "en": "Explosive Band",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "极速炮",
+   "turret_en": "Vulcan",
+   "zh": "大口径",
+   "en": "Large Caliber",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "极速炮",
+   "turret_en": "Vulcan",
+   "zh": "超高速炮弹",
+   "en": "Hyperspeed Shells",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "极速炮",
+   "turret_en": "Vulcan",
+   "zh": "卓越",
+   "en": "Excelsior",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "极速炮",
+   "turret_en": "Vulcan",
+   "zh": "凤凰",
+   "en": "Phoenix",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "雷暴炮",
+   "turret_en": "Thunder",
+   "zh": "肾上腺素",
+   "en": "Adrenaline",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "雷暴炮",
+   "turret_en": "Thunder",
+   "zh": "轻型军械自动装载机",
+   "en": "Small caliber charging machine",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "雷暴炮",
+   "turret_en": "Thunder",
+   "zh": "穿甲弹药",
+   "en": "Subcaliber rounds",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "雷暴炮",
+   "turret_en": "Thunder",
+   "zh": "«大锤» 炮弹",
+   "en": "«Sledgehammer» rounds",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "雷暴炮",
+   "turret_en": "Thunder",
+   "zh": "«蝾螈» 炮弹",
+   "en": "«Salamander» shells",
+   "match": "manual"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "雷暴炮",
+   "turret_en": "Thunder",
+   "zh": "«飞龙» 炮弹",
+   "en": "«Wyvern» shells",
+   "match": "manual"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "雷暴炮",
+   "turret_en": "Thunder",
+   "zh": "«万磁王» 炮弹",
+   "en": "«Magneto» shells",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "雷暴炮",
+   "turret_en": "Thunder",
+   "zh": "«和平卫士» 炮弹",
+   "en": "«Peacekeeper» shells",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "雷暴炮",
+   "turret_en": "Thunder",
+   "zh": "«腐蚀» 炮弹",
+   "en": "«Corrosion» shells",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "雷暴炮",
+   "turret_en": "Thunder",
+   "zh": "«噪音» 炮弹",
+   "en": "«Noise» shells",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "雷暴炮",
+   "turret_en": "Thunder",
+   "zh": "脉冲星",
+   "en": "Pulsar",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "雷暴炮",
+   "turret_en": "Thunder",
+   "zh": "露营者",
+   "en": "Camper",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "雷暴炮",
+   "turret_en": "Thunder",
+   "zh": "精确弹药装载",
+   "en": "Strict Ammunition Load",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "雷暴炮",
+   "turret_en": "Thunder",
+   "zh": "真空炮弹",
+   "en": "Vacuum shells",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "雷暴炮",
+   "turret_en": "Thunder",
+   "zh": "超高速炮弹",
+   "en": "Hyperspeed shells",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "雷暴炮",
+   "turret_en": "Thunder",
+   "zh": "自适应重载",
+   "en": "Adaptive reload",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "雷暴炮",
+   "turret_en": "Thunder",
+   "zh": "«纳米技术» 炮弹",
+   "en": "«Nanotech» shells",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "雷暴炮",
+   "turret_en": "Thunder",
+   "zh": "«铁砧» 炮弹",
+   "en": "«Anvil» shells",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "雷暴炮",
+   "turret_en": "Thunder",
+   "zh": "螺栓",
+   "en": "Bolter",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "雷暴炮",
+   "turret_en": "Thunder",
+   "zh": "大和",
+   "en": "Yamato",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "雷暴炮",
+   "turret_en": "Thunder",
+   "zh": "卓越",
+   "en": "Excelsior",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "雷暴炮",
+   "turret_en": "Thunder",
+   "zh": "凤凰",
+   "en": "Phoenix",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "海啸",
+   "turret_en": "Tsunami",
+   "zh": "肾上腺素",
+   "en": "Adrenaline",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "海啸",
+   "turret_en": "Tsunami",
+   "zh": "手动射击模式",
+   "en": "Manual Firing Mode",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "海啸",
+   "turret_en": "Tsunami",
+   "zh": "爆炸性炮弹",
+   "en": "Explosive Shells",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "海啸",
+   "turret_en": "Tsunami",
+   "zh": "钨芯弹药",
+   "en": "Tungsten Shells",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "海啸",
+   "turret_en": "Tsunami",
+   "zh": "«热浪» 炮弹",
+   "en": "\"Heat\" Shells",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "海啸",
+   "turret_en": "Tsunami",
+   "zh": "«冷冻» 炮弹",
+   "en": "\"Cryo\" Shells",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "海啸",
+   "turret_en": "Tsunami",
+   "zh": "«闪电» 炮弹",
+   "en": "\"Lightning\" Shells",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "海啸",
+   "turret_en": "Tsunami",
+   "zh": "«震荡» 炮弹",
+   "en": "\"Shock\" Shells",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "海啸",
+   "turret_en": "Tsunami",
+   "zh": "«钻头» 炮弹",
+   "en": "\"Drill\" Shells",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "海啸",
+   "turret_en": "Tsunami",
+   "zh": "«噪音» 炮弹",
+   "en": "\"Noise\" Shells",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "海啸",
+   "turret_en": "Tsunami",
+   "zh": "脉冲星",
+   "en": "Pulsar",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "海啸",
+   "turret_en": "Tsunami",
+   "zh": "露营者",
+   "en": "Camper",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "海啸",
+   "turret_en": "Tsunami",
+   "zh": "“双发”射击模式",
+   "en": "Duplet",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "海啸",
+   "turret_en": "Tsunami",
+   "zh": "超级海啸",
+   "en": "Megatsunami",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "海啸",
+   "turret_en": "Tsunami",
+   "zh": "“三连发”射击模式",
+   "en": "Triplet Firing Mode",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "海啸",
+   "turret_en": "Tsunami",
+   "zh": "自动加农炮",
+   "en": "Autocannon",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "海啸",
+   "turret_en": "Tsunami",
+   "zh": "分类弹药",
+   "en": "Sorted Ammunition",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "海啸",
+   "turret_en": "Tsunami",
+   "zh": "自适应重载",
+   "en": "Adaptive Reload",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "海啸",
+   "turret_en": "Tsunami",
+   "zh": "“刺剑”射击模式",
+   "en": "\"Rapier\" Firing Mode",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "海啸",
+   "turret_en": "Tsunami",
+   "zh": "卓越",
+   "en": "Excelsior",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "海啸",
+   "turret_en": "Tsunami",
+   "zh": "凤凰",
+   "en": "Phoenix",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "蝎子",
+   "turret_en": "Scorpion",
+   "zh": "肾上腺素",
+   "en": "Adrenaline",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "蝎子",
+   "turret_en": "Scorpion",
+   "zh": "爆炸性炮弹",
+   "en": "Explosive Shells",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "蝎子",
+   "turret_en": "Scorpion",
+   "zh": "爆炸弹头",
+   "en": "Explosive warheads",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "蝎子",
+   "turret_en": "Scorpion",
+   "zh": "导弹发射器 «狼群»",
+   "en": "Missile launcher «Wolfpack»",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "蝎子",
+   "turret_en": "Scorpion",
+   "zh": "燃烧弹",
+   "en": "Incendiary shells",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "蝎子",
+   "turret_en": "Scorpion",
+   "zh": "冷冻炮弹",
+   "en": "Cryo Shells",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "蝎子",
+   "turret_en": "Scorpion",
+   "zh": "电磁脉冲炮弹",
+   "en": "EMP shells",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "蝎子",
+   "turret_en": "Scorpion",
+   "zh": "眩晕弹",
+   "en": "Stun shells",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "蝎子",
+   "turret_en": "Scorpion",
+   "zh": "穿甲弹",
+   "en": "Armor-piercing shells",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "蝎子",
+   "turret_en": "Scorpion",
+   "zh": "干扰弹",
+   "en": "Jamming Shells",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "蝎子",
+   "turret_en": "Scorpion",
+   "zh": "脉冲星",
+   "en": "Pulsar",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "蝎子",
+   "turret_en": "Scorpion",
+   "zh": "露营者",
+   "en": "Camper",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "蝎子",
+   "turret_en": "Scorpion",
+   "zh": "导弹发射器 «龙卷风»",
+   "en": "Missile launcher «Tornado»",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "蝎子",
+   "turret_en": "Scorpion",
+   "zh": "导弹发射器 «蜂群»",
+   "en": "Missile launcher «Swarm»",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "蝎子",
+   "turret_en": "Scorpion",
+   "zh": "铀弹",
+   "en": "Uranium Shells",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "蝎子",
+   "turret_en": "Scorpion",
+   "zh": "导弹发射器 «矛»",
+   "en": "Missile launcher «Spear»",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "蝎子",
+   "turret_en": "Scorpion",
+   "zh": "真空炮弹",
+   "en": "Vacuum shell",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "蝎子",
+   "turret_en": "Scorpion",
+   "zh": "卓越",
+   "en": "Excelsior",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "蝎子",
+   "turret_en": "Scorpion",
+   "zh": "凤凰",
+   "en": "Phoenix",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "马格南",
+   "turret_en": "Magnum",
+   "zh": "肾上腺素",
+   "en": "Adrenaline",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "马格南",
+   "turret_en": "Magnum",
+   "zh": "加强炮架",
+   "en": "Reinforced gun carriage",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "马格南",
+   "turret_en": "Magnum",
+   "zh": "鱼叉导弹",
+   "en": "Harpoon",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "马格南",
+   "turret_en": "Magnum",
+   "zh": "自动火药装载机",
+   "en": "Automated gunpowder loading mechanism",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "马格南",
+   "turret_en": "Magnum",
+   "zh": "燃烧核心",
+   "en": "Incendiary core",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "马格南",
+   "turret_en": "Magnum",
+   "zh": "冷冻炮弹",
+   "en": "Freezing Core",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "马格南",
+   "turret_en": "Magnum",
+   "zh": "磁性核心",
+   "en": "Magnetic core",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "马格南",
+   "turret_en": "Magnum",
+   "zh": "眩晕核心",
+   "en": "Stunning Core",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "马格南",
+   "turret_en": "Magnum",
+   "zh": "穿甲核心",
+   "en": "Armor-Piercing Core",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "马格南",
+   "turret_en": "Magnum",
+   "zh": "干扰核心",
+   "en": "Jamming Core",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "马格南",
+   "turret_en": "Magnum",
+   "zh": "脉冲星",
+   "en": "Pulsar",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "马格南",
+   "turret_en": "Magnum",
+   "zh": "露营者",
+   "en": "Camper",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "马格南",
+   "turret_en": "Magnum",
+   "zh": "迫击炮弹",
+   "en": "Mortar",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "马格南",
+   "turret_en": "Magnum",
+   "zh": "真空核心",
+   "en": "Vacuum core",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "马格南",
+   "turret_en": "Magnum",
+   "zh": "轰炸机",
+   "en": "Bombard",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "马格南",
+   "turret_en": "Magnum",
+   "zh": "破坏者",
+   "en": "Destroyer",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "马格南",
+   "turret_en": "Magnum",
+   "zh": "卡隆炮",
+   "en": "Carronade",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "马格南",
+   "turret_en": "Magnum",
+   "zh": "卓越",
+   "en": "Excelsior",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "马格南",
+   "turret_en": "Magnum",
+   "zh": "凤凰",
+   "en": "Phoenix",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "激光炮",
+   "turret_en": "Railgun",
+   "zh": "肾上腺素",
+   "en": "Adrenaline",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "激光炮",
+   "turret_en": "Railgun",
+   "zh": "稳定炮弹",
+   "en": "Round stabilization",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "激光炮",
+   "turret_en": "Railgun",
+   "zh": "更快速的水平跟踪",
+   "en": "Reinforced aiming transmission",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "激光炮",
+   "turret_en": "Railgun",
+   "zh": "电磁加速器“侦察机”",
+   "en": "Electromagnetic accelerator «Scout»",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "激光炮",
+   "turret_en": "Railgun",
+   "zh": "燃烧弹",
+   "en": "Incendiary Rounds",
+   "match": "manual"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "激光炮",
+   "turret_en": "Railgun",
+   "zh": "冷冻炮弹",
+   "en": "Cryo Rounds",
+   "match": "manual"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "激光炮",
+   "turret_en": "Railgun",
+   "zh": "电磁脉冲炮弹",
+   "en": "EMP Rounds",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "激光炮",
+   "turret_en": "Railgun",
+   "zh": "眩晕弹",
+   "en": "Stun Rounds",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "激光炮",
+   "turret_en": "Railgun",
+   "zh": "超级穿甲弹",
+   "en": "Super Armor-Piercing Rounds",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "激光炮",
+   "turret_en": "Railgun",
+   "zh": "干扰弹",
+   "en": "Jamming Shells",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "激光炮",
+   "turret_en": "Railgun",
+   "zh": "脉冲星",
+   "en": "Pulsar",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "激光炮",
+   "turret_en": "Railgun",
+   "zh": "露营者",
+   "en": "Camper",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "激光炮",
+   "turret_en": "Railgun",
+   "zh": "大口径弹药",
+   "en": "Large caliber rounds",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "激光炮",
+   "turret_en": "Railgun",
+   "zh": "不稳定炮弹",
+   "en": "Round destabilization",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "激光炮",
+   "turret_en": "Railgun",
+   "zh": "“死亡使者” 强制器",
+   "en": "«Death Herald» compulsator",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "激光炮",
+   "turret_en": "Railgun",
+   "zh": "超空间炮弹",
+   "en": "Hyperspace rounds",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "激光炮",
+   "turret_en": "Railgun",
+   "zh": "超高速炮弹",
+   "en": "Hyperspeed shells",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "激光炮",
+   "turret_en": "Railgun",
+   "zh": "«霰弹枪» 炮弹",
+   "en": "«Shotgun» rounds",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "激光炮",
+   "turret_en": "Railgun",
+   "zh": "«圣剑» 炮弹",
+   "en": "Excalibur rounds",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "激光炮",
+   "turret_en": "Railgun",
+   "zh": "引爆器",
+   "en": "Detonator",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "激光炮",
+   "turret_en": "Railgun",
+   "zh": "卓越",
+   "en": "Excelsior",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "激光炮",
+   "turret_en": "Railgun",
+   "zh": "凤凰",
+   "en": "Phoenix",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "电磁炮",
+   "turret_en": "Gauss",
+   "zh": "肾上腺素",
+   "en": "Adrenaline",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "电磁炮",
+   "turret_en": "Gauss",
+   "zh": "更快的水平跟踪",
+   "en": "Faster Horizontal Tracking",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "电磁炮",
+   "turret_en": "Gauss",
+   "zh": "入侵瞄准处理器",
+   "en": "Hacked Aiming Processor",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "电磁炮",
+   "turret_en": "Gauss",
+   "zh": "大口径",
+   "en": "Large Caliber",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "电磁炮",
+   "turret_en": "Gauss",
+   "zh": "燃烧齐射",
+   "en": "Incendiary Salvo",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "电磁炮",
+   "turret_en": "Gauss",
+   "zh": "冷冻齐射",
+   "en": "Freezing Salvo",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "电磁炮",
+   "turret_en": "Gauss",
+   "zh": "电磁齐射",
+   "en": "Electromagnetic salvo",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "电磁炮",
+   "turret_en": "Gauss",
+   "zh": "眩晕齐射",
+   "en": "Stunning Salvo",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "电磁炮",
+   "turret_en": "Gauss",
+   "zh": "穿甲齐射",
+   "en": "Armor-Piercing Salvo",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "电磁炮",
+   "turret_en": "Gauss",
+   "zh": "干扰齐射",
+   "en": "Jamming Salvo",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "电磁炮",
+   "turret_en": "Gauss",
+   "zh": "脉冲星",
+   "en": "Pulsar",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "电磁炮",
+   "turret_en": "Gauss",
+   "zh": "露营者",
+   "en": "Camper",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "电磁炮",
+   "turret_en": "Gauss",
+   "zh": "超级螺线管",
+   "en": "Super Solenoids",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "电磁炮",
+   "turret_en": "Gauss",
+   "zh": "超高速炮弹",
+   "en": "Hyperspeed Shells",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "电磁炮",
+   "turret_en": "Gauss",
+   "zh": "螺线管冷却",
+   "en": "Solenoid Cooling",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "电磁炮",
+   "turret_en": "Gauss",
+   "zh": "涅墨西斯",
+   "en": "Nemesis",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "电磁炮",
+   "turret_en": "Gauss",
+   "zh": "拳师",
+   "en": "Boxer",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "电磁炮",
+   "turret_en": "Gauss",
+   "zh": "卓越",
+   "en": "Excelsior",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "电磁炮",
+   "turret_en": "Gauss",
+   "zh": "凤凰",
+   "en": "Phoenix",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "镭射炮",
+   "turret_en": "Shaft",
+   "zh": "肾上腺素",
+   "en": "Adrenaline",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "镭射炮",
+   "turret_en": "Shaft",
+   "zh": "短波发射器",
+   "en": "Short-band emitter",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "镭射炮",
+   "turret_en": "Shaft",
+   "zh": "重型电容器",
+   "en": "Heavy capacitors",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "镭射炮",
+   "turret_en": "Shaft",
+   "zh": "轻型电容器",
+   "en": "Light capacitors",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "镭射炮",
+   "turret_en": "Shaft",
+   "zh": "燃烧瞄准镜",
+   "en": "Incendiary Sight",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "镭射炮",
+   "turret_en": "Shaft",
+   "zh": "冷冻瞄准镜",
+   "en": "Freezing Sight",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "镭射炮",
+   "turret_en": "Shaft",
+   "zh": "电光瞄准镜",
+   "en": "Electrifying Sight",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "镭射炮",
+   "turret_en": "Shaft",
+   "zh": "眩晕瞄准镜",
+   "en": "Stunning Sight",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "镭射炮",
+   "turret_en": "Shaft",
+   "zh": "穿甲瞄准镜",
+   "en": "Armor-Piercing Sight",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "镭射炮",
+   "turret_en": "Shaft",
+   "zh": "干扰瞄准镜",
+   "en": "Jamming Sight",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "镭射炮",
+   "turret_en": "Shaft",
+   "zh": "脉冲星",
+   "en": "Pulsar",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "镭射炮",
+   "turret_en": "Shaft",
+   "zh": "露营者",
+   "en": "Camper",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "镭射炮",
+   "turret_en": "Shaft",
+   "zh": "快速射击模式",
+   "en": "Rapid-fire mode",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "镭射炮",
+   "turret_en": "Shaft",
+   "zh": "治疗发射器",
+   "en": "Healing Emitters",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "镭射炮",
+   "turret_en": "Shaft",
+   "zh": "类星体",
+   "en": "Quasar",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "镭射炮",
+   "turret_en": "Shaft",
+   "zh": "仿星器",
+   "en": "Stellarator",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "镭射炮",
+   "turret_en": "Shaft",
+   "zh": "卓越",
+   "en": "Excelsior",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "turret",
+   "turret_zh": "镭射炮",
+   "turret_en": "Shaft",
+   "zh": "凤凰",
+   "en": "Phoenix",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "hull",
+   "turret_zh": "底盘通用",
+   "turret_en": "Hulls",
+   "zh": "耐热性",
+   "en": "Heat Resistance",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "hull",
+   "turret_zh": "底盘通用",
+   "turret_en": "Hulls",
+   "zh": "耐寒性",
+   "en": "Cold Resistance",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "hull",
+   "turret_zh": "底盘通用",
+   "turret_en": "Hulls",
+   "zh": "轻型结构",
+   "en": "Lightweight Construction",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "hull",
+   "turret_zh": "底盘通用",
+   "turret_en": "Hulls",
+   "zh": "重型结构",
+   "en": "Heavyweight Construction",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "hull",
+   "turret_zh": "底盘通用",
+   "turret_en": "Hulls",
+   "zh": "工程师",
+   "en": "Engineer",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "hull",
+   "turret_zh": "底盘通用",
+   "turret_en": "Hulls",
+   "zh": "抗热",
+   "en": "Heat Immunity",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "hull",
+   "turret_zh": "底盘通用",
+   "turret_en": "Hulls",
+   "zh": "抗寒",
+   "en": "Cold Immunity",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "hull",
+   "turret_zh": "底盘通用",
+   "turret_en": "Hulls",
+   "zh": "抗电磁脉冲",
+   "en": "EMP Immunity",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "hull",
+   "turret_zh": "底盘通用",
+   "turret_en": "Hulls",
+   "zh": "抗眩晕",
+   "en": "Stun Immunity",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "hull",
+   "turret_zh": "底盘通用",
+   "turret_en": "Hulls",
+   "zh": "攻强免疫",
+   "en": "AP Immunity",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "hull",
+   "turret_zh": "底盘通用",
+   "turret_en": "Hulls",
+   "zh": "抗干扰器",
+   "en": "Jammer Immunity",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "hull",
+   "turret_zh": "底盘通用",
+   "turret_en": "Hulls",
+   "zh": "驱动器",
+   "en": "Driver",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "hull",
+   "turret_zh": "底盘通用",
+   "turret_en": "Hulls",
+   "zh": "爆破手",
+   "en": "Blaster",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "hull",
+   "turret_zh": "底盘通用",
+   "turret_en": "Hulls",
+   "zh": "救生员",
+   "en": "Lifeguard",
+   "match": "order-fallback"
+  },
+  {
+   "category": "augment",
+   "part": "hull",
+   "turret_zh": "底盘通用",
+   "turret_en": "Hulls",
+   "zh": "工兵",
+   "en": "Miner",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "hull",
+   "turret_zh": "底盘通用",
+   "turret_en": "Hulls",
+   "zh": "榴弹兵",
+   "en": "Grenadier",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "hull",
+   "turret_zh": "底盘通用",
+   "turret_en": "Hulls",
+   "zh": "卓越",
+   "en": "Excelsior",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "hull",
+   "turret_zh": "底盘通用",
+   "turret_en": "Hulls",
+   "zh": "极端轻型结构",
+   "en": "Extreme Lightweight Construction",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "hull",
+   "turret_zh": "底盘通用",
+   "turret_en": "Hulls",
+   "zh": "凤凰",
+   "en": "Phoenix",
+   "match": "image-slug"
+  },
+  {
+   "category": "augment",
+   "part": "hull",
+   "turret_zh": "底盘通用",
+   "turret_en": "Hulls",
+   "zh": "特殊防护",
+   "en": "Special Protection",
+   "match": "image-slug"
+  }
+ ]
+}
